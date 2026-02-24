@@ -1,0 +1,2334 @@
+{
+  "meta": {
+    "title": "《大明王朝1566》人物关系网与派系树（重构版）",
+    "scope": "39 章主线关系"
+  },
+  "factionTree": {
+    "root": "皇权与天下秩序",
+    "nodes": [
+      {
+        "id": "imperial_core",
+        "name": "皇权核心",
+        "label": "皇帝、太子与近侍体系",
+        "children": [
+          "inner_court",
+          "grand_council"
+        ]
+      },
+      {
+        "id": "inner_court",
+        "name": "内廷系统",
+        "label": "司礼监、东厂、提刑与秉笔网络",
+        "children": [
+          "xili_jian",
+          "dong_chang",
+          "order_chain"
+        ]
+      },
+      {
+        "id": "grand_council",
+        "name": "内阁与六部系统",
+        "label": "财政法政与军政的中央决策核",
+        "children": [
+          "yanchan",
+          "qingliu",
+          "legal_line",
+          "military_line",
+          "regional_admin"
+        ]
+      },
+      {
+        "id": "regional_admin",
+        "name": "地方执行线",
+        "label": "淳安、建德、通州等县级衔接",
+        "children": [
+          "local_exec",
+          "logistics"
+        ]
+      },
+      {
+        "id": "xili_jian",
+        "name": "司礼监",
+        "label": "礼制与诏令传递节点"
+      },
+      {
+        "id": "dong_chang",
+        "name": "东厂",
+        "label": "押解、提讯与场域执行"
+      },
+      {
+        "id": "order_chain",
+        "name": "提刑/镇抚链",
+        "label": "诏狱执行与刑名执行"
+      },
+      {
+        "id": "yanchan",
+        "name": "严党",
+        "label": "严嵩—严世蕃主导"
+      },
+      {
+        "id": "qingliu",
+        "name": "清流/实务派",
+        "label": "徐阶—张居正—海瑞系"
+      },
+      {
+        "id": "legal_line",
+        "name": "法理审议线",
+        "label": "都察院、三法司"
+      },
+      {
+        "id": "military_line",
+        "name": "军政线",
+        "label": "兵部、地方军政与兵士"
+      },
+      {
+        "id": "local_exec",
+        "name": "地方执行",
+        "label": "淳安/建德/通州等县级政务与执法落地端",
+        "children": []
+      },
+      {
+        "id": "logistics",
+        "name": "后勤线",
+        "label": "军需、赈灾与商路输送支撑线",
+        "children": []
+      }
+    ]
+  },
+  "edges": [
+    {
+      "from": "jiajing",
+      "to": "lufang",
+      "type": "trustful",
+      "strength": 92,
+      "notes": "司礼监承接御前流程"
+    },
+    {
+      "from": "jiajing",
+      "to": "yansen",
+      "type": "dominant",
+      "strength": 88,
+      "notes": "首辅责任绑定"
+    },
+    {
+      "from": "jiajing",
+      "to": "yaowang",
+      "type": "succession",
+      "strength": 78
+    },
+    {
+      "from": "jiajing",
+      "to": "xujie",
+      "type": "coordination",
+      "strength": 66
+    },
+    {
+      "from": "jiajing",
+      "to": "hairei",
+      "type": "symbolic_tension",
+      "strength": 58
+    },
+    {
+      "from": "lufang",
+      "to": "fengbao",
+      "type": "command_chain",
+      "strength": 86
+    },
+    {
+      "from": "lufang",
+      "to": "chenhong",
+      "type": "command_chain",
+      "strength": 84
+    },
+    {
+      "from": "fengbao",
+      "to": "jiajing",
+      "type": "enforcement",
+      "strength": 70
+    },
+    {
+      "from": "yansen",
+      "to": "yan_shi",
+      "type": "family",
+      "strength": 95
+    },
+    {
+      "from": "yansen",
+      "to": "xujie",
+      "type": "competition",
+      "strength": 44
+    },
+    {
+      "from": "yansen",
+      "to": "hairei",
+      "type": "cross_pressure",
+      "strength": 58
+    },
+    {
+      "from": "yan_shi",
+      "to": "lufang",
+      "type": "political_pressure",
+      "strength": 60
+    },
+    {
+      "from": "xujie",
+      "to": "gaogong",
+      "type": "administrative",
+      "strength": 88
+    },
+    {
+      "from": "xujie",
+      "to": "yang_jinshui",
+      "type": "coordination",
+      "strength": 85
+    },
+    {
+      "from": "xujie",
+      "to": "hairei",
+      "type": "procedural",
+      "strength": 70
+    },
+    {
+      "from": "gaogong",
+      "to": "hairei",
+      "type": "procedural",
+      "strength": 82
+    },
+    {
+      "from": "gaogong",
+      "to": "jiajing",
+      "type": "institutional",
+      "strength": 66
+    },
+    {
+      "from": "gaogong",
+      "to": "yaowang",
+      "type": "policy",
+      "strength": 64
+    },
+    {
+      "from": "zhang_juzheng",
+      "to": "qijiating",
+      "type": "military",
+      "strength": 82
+    },
+    {
+      "from": "zhang_juzheng",
+      "to": "huzhongxian",
+      "type": "coordination",
+      "strength": 68
+    },
+    {
+      "from": "zhang_juzheng",
+      "to": "yaowang",
+      "type": "cross_pressure",
+      "strength": 52
+    },
+    {
+      "from": "huzhongxian",
+      "to": "tanglun",
+      "type": "administrative",
+      "strength": 71
+    },
+    {
+      "from": "tanglun",
+      "to": "hairei",
+      "type": "coordination",
+      "strength": 63
+    },
+    {
+      "from": "tanglun",
+      "to": "qijiating",
+      "type": "operational",
+      "strength": 60
+    },
+    {
+      "from": "huzhongxian",
+      "to": "yang_jinshui",
+      "type": "coordination",
+      "strength": 55
+    },
+    {
+      "from": "yang_jinshui",
+      "to": "zhang_juzheng",
+      "type": "coordination",
+      "strength": 56
+    },
+    {
+      "from": "yang_jinshui",
+      "to": "xujie",
+      "type": "coordination",
+      "strength": 74
+    },
+    {
+      "from": "wang_yong",
+      "to": "wang_yong_xi",
+      "type": "family",
+      "strength": 90
+    },
+    {
+      "from": "wang_yong_xi",
+      "to": "hairei",
+      "type": "cross_pressure",
+      "strength": 62
+    },
+    {
+      "from": "wang_yong_xi",
+      "to": "xujie",
+      "type": "coordination",
+      "strength": 55
+    },
+    {
+      "from": "ma_ningyuan",
+      "to": "huzhongxian",
+      "type": "administrative",
+      "strength": 58
+    },
+    {
+      "from": "ma_ningyuan",
+      "to": "chang_boxi",
+      "type": "administrative",
+      "strength": 61
+    },
+    {
+      "from": "ma_ningyuan",
+      "to": "zhang_zhiliang",
+      "type": "administrative",
+      "strength": 60
+    },
+    {
+      "from": "luo_longwen",
+      "to": "xujie",
+      "type": "coordination",
+      "strength": 48
+    },
+    {
+      "from": "gaohanwen",
+      "to": "tanglun",
+      "type": "operational",
+      "strength": 49
+    },
+    {
+      "from": "zhang_zhiliang",
+      "to": "gaohanwen",
+      "type": "coordination",
+      "strength": 52
+    },
+    {
+      "from": "zhao_zhengji",
+      "to": "zhang_juzheng",
+      "type": "coordination",
+      "strength": 63
+    },
+    {
+      "from": "zhao_zhengji",
+      "to": "yang_jinshui",
+      "type": "coordination",
+      "strength": 38
+    },
+    {
+      "from": "hairei",
+      "to": "lufang",
+      "type": "cross_pressure",
+      "strength": 72
+    },
+    {
+      "from": "hairei",
+      "to": "yaowang",
+      "type": "moral_alignment",
+      "strength": 61
+    },
+    {
+      "from": "hairei",
+      "to": "chenhong",
+      "type": "institutional",
+      "strength": 53
+    },
+    {
+      "from": "huang_jin",
+      "to": "chenhong",
+      "type": "coordination",
+      "strength": 64
+    },
+    {
+      "from": "huang_jin",
+      "to": "jiajing",
+      "type": "execution",
+      "strength": 67
+    },
+    {
+      "from": "shencheng",
+      "to": "hairei",
+      "type": "operational",
+      "strength": 75
+    },
+    {
+      "from": "shencheng",
+      "to": "huzhongxian",
+      "type": "coordination",
+      "strength": 57
+    },
+    {
+      "from": "chenhong",
+      "to": "fengbao",
+      "type": "operational",
+      "strength": 73
+    },
+    {
+      "from": "jiajing",
+      "to": "neige",
+      "type": "coordination",
+      "strength": 72
+    },
+    {
+      "from": "jiajing",
+      "to": "sanci",
+      "type": "coordination",
+      "strength": 70
+    },
+    {
+      "from": "jiajing",
+      "to": "tixingsi",
+      "type": "command_chain",
+      "strength": 68
+    },
+    {
+      "from": "jiajing",
+      "to": "qijiguan",
+      "type": "military",
+      "strength": 64
+    },
+    {
+      "from": "wang_yong",
+      "to": "tixingsi",
+      "type": "procedural",
+      "strength": 58
+    },
+    {
+      "from": "wang_yong_xi",
+      "to": "sanci",
+      "type": "procedural",
+      "strength": 53
+    },
+    {
+      "from": "sanci",
+      "to": "tixingsi",
+      "type": "workflow",
+      "strength": 74
+    },
+    {
+      "from": "tixingsi",
+      "to": "hairei",
+      "type": "enforcement",
+      "strength": 54
+    },
+    {
+      "from": "sanci",
+      "to": "hairei",
+      "type": "judicial_pressure",
+      "strength": 61
+    },
+    {
+      "from": "qijiguan",
+      "to": "hairei",
+      "type": "security_coordination",
+      "strength": 62
+    },
+    {
+      "from": "qijiguan",
+      "to": "lufang",
+      "type": "command_chain",
+      "strength": 52
+    },
+    {
+      "from": "chunan_yiyong",
+      "to": "chunan_jun",
+      "type": "coordination",
+      "strength": 60
+    },
+    {
+      "from": "chunan_minbing",
+      "to": "chunan_jun",
+      "type": "coordination",
+      "strength": 57
+    },
+    {
+      "from": "chunan_jun",
+      "to": "huzhongxian",
+      "type": "security_support",
+      "strength": 46
+    },
+    {
+      "from": "chunan_disaster",
+      "to": "hairei",
+      "type": "public_pressure",
+      "strength": -36
+    },
+    {
+      "from": "chenhong",
+      "to": "xujie",
+      "type": "co_occurrence",
+      "strength": 90,
+      "notes": "同场共现关系，出现于第21,25,29,30,32,35,36,37章"
+    },
+    {
+      "from": "jiajing",
+      "to": "yan_shi",
+      "type": "co_occurrence",
+      "strength": 76,
+      "notes": "同场共现关系，出现于第1,4,13,21,24,28章"
+    },
+    {
+      "from": "fengbao",
+      "to": "hairei",
+      "type": "co_occurrence",
+      "strength": 68,
+      "notes": "同场共现关系，出现于第11,26,30,31,33章"
+    },
+    {
+      "from": "chenhong",
+      "to": "jiajing",
+      "type": "co_occurrence",
+      "strength": 68,
+      "notes": "同场共现关系，出现于第21,32,36,38,39章"
+    },
+    {
+      "from": "lufang",
+      "to": "yansen",
+      "type": "co_occurrence",
+      "strength": 60,
+      "notes": "同场共现关系，出现于第1,4,13,29章"
+    },
+    {
+      "from": "huzhongxian",
+      "to": "qijiguan",
+      "type": "co_occurrence",
+      "strength": 60,
+      "notes": "同场共现关系，出现于第2,14,16,27章"
+    },
+    {
+      "from": "lufang",
+      "to": "zhang_juzheng",
+      "type": "co_occurrence",
+      "strength": 60,
+      "notes": "同场共现关系，出现于第13,18,28,29章"
+    },
+    {
+      "from": "hairei",
+      "to": "huang_jin",
+      "type": "co_occurrence",
+      "strength": 60,
+      "notes": "同场共现关系，出现于第18,23,38,39章"
+    },
+    {
+      "from": "chenhong",
+      "to": "zhang_juzheng",
+      "type": "co_occurrence",
+      "strength": 60,
+      "notes": "同场共现关系，出现于第21,23,29,35章"
+    },
+    {
+      "from": "lufang",
+      "to": "xujie",
+      "type": "co_occurrence",
+      "strength": 60,
+      "notes": "同场共现关系，出现于第24,29,32,36章"
+    },
+    {
+      "from": "huzhongxian",
+      "to": "yansen",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第2,4,19章"
+    },
+    {
+      "from": "tanglun",
+      "to": "yan_shi",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第3,20,22章"
+    },
+    {
+      "from": "hairei",
+      "to": "huzhongxian",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第7,16,19章"
+    },
+    {
+      "from": "hairei",
+      "to": "zhao_zhengji",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第7,33,35章"
+    },
+    {
+      "from": "hairei",
+      "to": "lisi_zhen",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第12,31,34章"
+    },
+    {
+      "from": "jiajing",
+      "to": "zhang_juzheng",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第13,21,28章"
+    },
+    {
+      "from": "yan_shi",
+      "to": "zhang_juzheng",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第13,21,28章"
+    },
+    {
+      "from": "qijiguan",
+      "to": "yang_jinshui",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第14,15,16章"
+    },
+    {
+      "from": "hairei",
+      "to": "yang_jinshui",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第15,16,23章"
+    },
+    {
+      "from": "hairei",
+      "to": "yan_shi",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第17,20,22章"
+    },
+    {
+      "from": "hairei",
+      "to": "zhang_juzheng",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第18,23,35章"
+    },
+    {
+      "from": "huang_jin",
+      "to": "zhang_juzheng",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第18,23,28章"
+    },
+    {
+      "from": "xujie",
+      "to": "yan_shi",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第21,22,24章"
+    },
+    {
+      "from": "xujie",
+      "to": "zhang_juzheng",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第21,29,35章"
+    },
+    {
+      "from": "chenhong",
+      "to": "yaowang",
+      "type": "co_occurrence",
+      "strength": 52,
+      "notes": "同场共现关系，出现于第25,31,39章"
+    },
+    {
+      "from": "jiajing",
+      "to": "yuqiang",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第1,38章"
+    },
+    {
+      "from": "huzhongxian",
+      "to": "yan_shi",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第3,4章"
+    },
+    {
+      "from": "yan_shi",
+      "to": "yang_jinshui",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第3,24章"
+    },
+    {
+      "from": "huzhongxian",
+      "to": "jiajing",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第4,27章"
+    },
+    {
+      "from": "gaohanwen",
+      "to": "hairei",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第6,26章"
+    },
+    {
+      "from": "hairei",
+      "to": "wang_yong",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第6,17章"
+    },
+    {
+      "from": "xujie",
+      "to": "zhao_zhengji",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第8,35章"
+    },
+    {
+      "from": "hairei",
+      "to": "qijiating",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第9,26章"
+    },
+    {
+      "from": "hairei",
+      "to": "tian_yulu",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第9,10章"
+    },
+    {
+      "from": "qijiguan",
+      "to": "tanglun",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第12,27章"
+    },
+    {
+      "from": "yansen",
+      "to": "zhang_juzheng",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第13,29章"
+    },
+    {
+      "from": "huang_jin",
+      "to": "lufang",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第18,28章"
+    },
+    {
+      "from": "tanglun",
+      "to": "yansen",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第19,22章"
+    },
+    {
+      "from": "huang_jin",
+      "to": "yaowang",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第25,39章"
+    },
+    {
+      "from": "hairei",
+      "to": "yuqiang",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第26,38章"
+    },
+    {
+      "from": "lisi_zhen",
+      "to": "yaowang",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第31,34章"
+    },
+    {
+      "from": "chenhong",
+      "to": "zhao_zhengji",
+      "type": "co_occurrence",
+      "strength": 44,
+      "notes": "同场共现关系，出现于第33,35章"
+    },
+    {
+      "from": "lufang",
+      "to": "yuqiang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第1章"
+    },
+    {
+      "from": "yan_shi",
+      "to": "yuqiang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第1章"
+    },
+    {
+      "from": "yansen",
+      "to": "yuqiang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第1章"
+    },
+    {
+      "from": "chang_boxi",
+      "to": "huzhongxian",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第2章"
+    },
+    {
+      "from": "chang_boxi",
+      "to": "qijiguan",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第2章"
+    },
+    {
+      "from": "chang_boxi",
+      "to": "yansen",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第2章"
+    },
+    {
+      "from": "chang_boxi",
+      "to": "zhang_zhiliang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第2章"
+    },
+    {
+      "from": "huzhongxian",
+      "to": "zhang_zhiliang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第2章"
+    },
+    {
+      "from": "ma_ningyuan",
+      "to": "qijiguan",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第2章"
+    },
+    {
+      "from": "ma_ningyuan",
+      "to": "yansen",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第2章"
+    },
+    {
+      "from": "qijiguan",
+      "to": "yansen",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第2章"
+    },
+    {
+      "from": "qijiguan",
+      "to": "zhang_zhiliang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第2章"
+    },
+    {
+      "from": "yansen",
+      "to": "zhang_zhiliang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第2章"
+    },
+    {
+      "from": "tanglun",
+      "to": "yang_jinshui",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第3章"
+    },
+    {
+      "from": "huzhongxian",
+      "to": "lufang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第4章"
+    },
+    {
+      "from": "gaogong",
+      "to": "huzhongxian",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第5章"
+    },
+    {
+      "from": "gaogong",
+      "to": "luo_longwen",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第5章"
+    },
+    {
+      "from": "gaogong",
+      "to": "zhang_juzheng",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第5章"
+    },
+    {
+      "from": "huzhongxian",
+      "to": "luo_longwen",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第5章"
+    },
+    {
+      "from": "huzhongxian",
+      "to": "yaowang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第5章"
+    },
+    {
+      "from": "luo_longwen",
+      "to": "yaowang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第5章"
+    },
+    {
+      "from": "luo_longwen",
+      "to": "zhang_juzheng",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第5章"
+    },
+    {
+      "from": "gaogong",
+      "to": "gaohanwen",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第6章"
+    },
+    {
+      "from": "gaogong",
+      "to": "wang_yong",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第6章"
+    },
+    {
+      "from": "gaogong",
+      "to": "wang_yong_xi",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第6章"
+    },
+    {
+      "from": "gaohanwen",
+      "to": "wang_yong",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第6章"
+    },
+    {
+      "from": "gaohanwen",
+      "to": "wang_yong_xi",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第6章"
+    },
+    {
+      "from": "hairei",
+      "to": "hetao_cai",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第7章"
+    },
+    {
+      "from": "hairei",
+      "to": "zheng_mi_chang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第7章"
+    },
+    {
+      "from": "hetao_cai",
+      "to": "huzhongxian",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第7章"
+    },
+    {
+      "from": "hetao_cai",
+      "to": "zhao_zhengji",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第7章"
+    },
+    {
+      "from": "hetao_cai",
+      "to": "zheng_mi_chang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第7章"
+    },
+    {
+      "from": "huzhongxian",
+      "to": "zhao_zhengji",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第7章"
+    },
+    {
+      "from": "huzhongxian",
+      "to": "zheng_mi_chang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第7章"
+    },
+    {
+      "from": "zhao_zhengji",
+      "to": "zheng_mi_chang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第7章"
+    },
+    {
+      "from": "yang_jinshui",
+      "to": "yansen",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第8章"
+    },
+    {
+      "from": "yansen",
+      "to": "zhao_zhengji",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第8章"
+    },
+    {
+      "from": "chunan_jun",
+      "to": "hairei",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第9章"
+    },
+    {
+      "from": "chunan_jun",
+      "to": "qijiating",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第9章"
+    },
+    {
+      "from": "chunan_jun",
+      "to": "tian_yulu",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第9章"
+    },
+    {
+      "from": "qijiating",
+      "to": "tian_yulu",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第9章"
+    },
+    {
+      "from": "shencheng",
+      "to": "tian_yulu",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第10章"
+    },
+    {
+      "from": "chunan_disaster",
+      "to": "fengbao",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第11章"
+    },
+    {
+      "from": "chunan_disaster",
+      "to": "shencheng",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第11章"
+    },
+    {
+      "from": "fengbao",
+      "to": "shencheng",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第11章"
+    },
+    {
+      "from": "lisi_zhen",
+      "to": "qijiguan",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第12章"
+    },
+    {
+      "from": "lisi_zhen",
+      "to": "tanglun",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第12章"
+    },
+    {
+      "from": "gaohanwen",
+      "to": "huzhongxian",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第14章"
+    },
+    {
+      "from": "gaohanwen",
+      "to": "qijiguan",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第14章"
+    },
+    {
+      "from": "gaohanwen",
+      "to": "yang_jinshui",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第14章"
+    },
+    {
+      "from": "gaohanwen",
+      "to": "zhang_juzheng",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第14章"
+    },
+    {
+      "from": "qijiguan",
+      "to": "zhang_juzheng",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第14章"
+    },
+    {
+      "from": "chunan_minbing",
+      "to": "hairei",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第15章"
+    },
+    {
+      "from": "chunan_minbing",
+      "to": "qijiguan",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第15章"
+    },
+    {
+      "from": "chunan_minbing",
+      "to": "yang_jinshui",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第15章"
+    },
+    {
+      "from": "wang_yong",
+      "to": "yan_shi",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第17章"
+    },
+    {
+      "from": "wang_yong_xi",
+      "to": "yan_shi",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第17章"
+    },
+    {
+      "from": "lufang",
+      "to": "tanglun",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第20章"
+    },
+    {
+      "from": "lufang",
+      "to": "yaowang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第20章"
+    },
+    {
+      "from": "tanglun",
+      "to": "yaowang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第20章"
+    },
+    {
+      "from": "yan_shi",
+      "to": "yaowang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第20章"
+    },
+    {
+      "from": "chenhong",
+      "to": "yan_shi",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第21章"
+    },
+    {
+      "from": "tanglun",
+      "to": "xujie",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第22章"
+    },
+    {
+      "from": "chenhong",
+      "to": "yang_jinshui",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第23章"
+    },
+    {
+      "from": "huang_jin",
+      "to": "yang_jinshui",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第23章"
+    },
+    {
+      "from": "jiajing",
+      "to": "yang_jinshui",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第24章"
+    },
+    {
+      "from": "lufang",
+      "to": "yang_jinshui",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第24章"
+    },
+    {
+      "from": "chenhong",
+      "to": "gaogong",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第25章"
+    },
+    {
+      "from": "gaogong",
+      "to": "huang_jin",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第25章"
+    },
+    {
+      "from": "huang_jin",
+      "to": "xujie",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第25章"
+    },
+    {
+      "from": "xujie",
+      "to": "yaowang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第25章"
+    },
+    {
+      "from": "fengbao",
+      "to": "gaohanwen",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第26章"
+    },
+    {
+      "from": "fengbao",
+      "to": "qijiating",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第26章"
+    },
+    {
+      "from": "fengbao",
+      "to": "yuqiang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第26章"
+    },
+    {
+      "from": "gaohanwen",
+      "to": "qijiating",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第26章"
+    },
+    {
+      "from": "gaohanwen",
+      "to": "yuqiang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第26章"
+    },
+    {
+      "from": "qijiating",
+      "to": "yuqiang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第26章"
+    },
+    {
+      "from": "huzhongxian",
+      "to": "qijiating",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第27章"
+    },
+    {
+      "from": "jiajing",
+      "to": "qijiating",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第27章"
+    },
+    {
+      "from": "jiajing",
+      "to": "tanglun",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第27章"
+    },
+    {
+      "from": "qijiating",
+      "to": "qijiguan",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第27章"
+    },
+    {
+      "from": "huang_jin",
+      "to": "yan_shi",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第28章"
+    },
+    {
+      "from": "chenhong",
+      "to": "yansen",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第29章"
+    },
+    {
+      "from": "fengbao",
+      "to": "xujie",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第30章"
+    },
+    {
+      "from": "chenhong",
+      "to": "lisi_zhen",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第31章"
+    },
+    {
+      "from": "fengbao",
+      "to": "lisi_zhen",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第31章"
+    },
+    {
+      "from": "fengbao",
+      "to": "yaowang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第31章"
+    },
+    {
+      "from": "fengbao",
+      "to": "zhao_zhengji",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第33章"
+    },
+    {
+      "from": "hairei",
+      "to": "liji",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第34章"
+    },
+    {
+      "from": "jiajing",
+      "to": "liji",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第34章"
+    },
+    {
+      "from": "jiajing",
+      "to": "lisi_zhen",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第34章"
+    },
+    {
+      "from": "liji",
+      "to": "lisi_zhen",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第34章"
+    },
+    {
+      "from": "liji",
+      "to": "yaowang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第34章"
+    },
+    {
+      "from": "chenhong",
+      "to": "neige",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第37章"
+    },
+    {
+      "from": "chenhong",
+      "to": "si_lijian",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第37章"
+    },
+    {
+      "from": "hairei",
+      "to": "neige",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第37章"
+    },
+    {
+      "from": "hairei",
+      "to": "si_lijian",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第37章"
+    },
+    {
+      "from": "neige",
+      "to": "si_lijian",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第37章"
+    },
+    {
+      "from": "neige",
+      "to": "xujie",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第37章"
+    },
+    {
+      "from": "si_lijian",
+      "to": "xujie",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第37章"
+    },
+    {
+      "from": "chenhong",
+      "to": "yuqiang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第38章"
+    },
+    {
+      "from": "huang_jin",
+      "to": "yuqiang",
+      "type": "co_occurrence",
+      "strength": 36,
+      "notes": "同场共现关系，出现于第38章"
+    }
+  ],
+  "stateTags": {
+    "high_tension": [
+      "严党-清流",
+      "内廷-六部",
+      "军需-赈灾",
+      "法理-皇权"
+    ],
+    "low_tension": [
+      "海瑞-地方百姓",
+      "张居正-军务执行",
+      "澄清派-部分地方官"
+    ],
+    "volatile": [
+      "诏狱-三法司",
+      "改稻为桑-军需",
+      "时辰节点-执行"
+    ]
+  },
+  "dynamicRules": {
+    "trust_gain_rule": "有据账目在御前先于情绪发言可提高对方对执行可信度。",
+    "risk_gain_rule": "连续3次否认既得利益会提高对方复仇性反制概率。",
+    "redemption_rule": "关键人物可通过‘减罪+赈灾/军需兑现’快速修复声誉。",
+    "tension_rule": "军需窗口与民生窗口同期开紧时，制度修复速度会下降，需优先分账。"
+  },
+  "characterNetwork": [
+    {
+      "id": "jiajing",
+      "name": "嘉靖",
+      "faction": "imperial_core",
+      "office": "皇帝"
+    },
+    {
+      "id": "yaowang",
+      "name": "裕王朱载垕",
+      "faction": "imperial_core",
+      "office": "太子"
+    },
+    {
+      "id": "yansen",
+      "name": "严嵩",
+      "faction": "yanchan",
+      "office": "内阁首辅"
+    },
+    {
+      "id": "yan_shi",
+      "name": "严世蕃",
+      "faction": "yanchan",
+      "office": "内阁阁老"
+    },
+    {
+      "id": "xujie",
+      "name": "徐阶",
+      "faction": "qingliu",
+      "office": "内阁次辅"
+    },
+    {
+      "id": "gaogong",
+      "name": "高拱",
+      "faction": "qingliu",
+      "office": "户部堂官"
+    },
+    {
+      "id": "zhang_juzheng",
+      "name": "张居正",
+      "faction": "qingliu",
+      "office": "兵部/户部堂官"
+    },
+    {
+      "id": "hairei",
+      "name": "海瑞",
+      "faction": "qingliu",
+      "office": "户部主事"
+    },
+    {
+      "id": "lufang",
+      "name": "吕芳",
+      "faction": "inner_court",
+      "office": "司礼监掌印"
+    },
+    {
+      "id": "fengbao",
+      "name": "冯保",
+      "faction": "inner_court",
+      "office": "东厂提督"
+    },
+    {
+      "id": "chenhong",
+      "name": "陈洪",
+      "faction": "inner_court",
+      "office": "秉笔太监"
+    },
+    {
+      "id": "huzhongxian",
+      "name": "胡宗宪",
+      "faction": "military_line",
+      "office": "巡抚"
+    },
+    {
+      "id": "tanglun",
+      "name": "谭纶",
+      "faction": "military_line",
+      "office": "巡抚/协同官"
+    },
+    {
+      "id": "qijiating",
+      "name": "齐大柱",
+      "faction": "military_line",
+      "office": "军功线索人"
+    },
+    {
+      "id": "ma_ningyuan",
+      "name": "马宁远",
+      "faction": "military_line",
+      "office": "杭州知府"
+    },
+    {
+      "id": "yang_jinshui",
+      "name": "杨金水",
+      "faction": "qingliu",
+      "office": "内阁文书衔接"
+    },
+    {
+      "id": "wang_yong",
+      "name": "王用",
+      "faction": "legal_line",
+      "office": "都察院御史"
+    },
+    {
+      "id": "wang_yong_xi",
+      "name": "王用汲",
+      "faction": "legal_line",
+      "office": "都察院御史"
+    },
+    {
+      "id": "luo_longwen",
+      "name": "罗龙文",
+      "faction": "qingliu",
+      "office": "翰林"
+    },
+    {
+      "id": "huang_jin",
+      "name": "黄锦",
+      "faction": "inner_court",
+      "office": "秉笔辅助"
+    },
+    {
+      "id": "shencheng",
+      "name": "沈一石",
+      "faction": "后勤线",
+      "office": "织造局与商路"
+    },
+    {
+      "id": "lisi_zhen",
+      "name": "李时珍",
+      "faction": "qingliu",
+      "office": "顾问"
+    },
+    {
+      "id": "chang_boxi",
+      "name": "常伯熙",
+      "faction": "地方执行",
+      "office": "淳安知县"
+    },
+    {
+      "id": "zhang_zhiliang",
+      "name": "张知良",
+      "faction": "地方执行",
+      "office": "建德知县"
+    },
+    {
+      "id": "gaohanwen",
+      "name": "高翰文",
+      "faction": "地方执行",
+      "office": "淳安/建德知县"
+    },
+    {
+      "id": "zhao_zhengji",
+      "name": "赵贞吉",
+      "faction": "qingliu",
+      "office": "户部军粮官员"
+    },
+    {
+      "id": "tian_yulu",
+      "name": "田有禄",
+      "faction": "地方执行",
+      "office": "淳安县丞"
+    },
+    {
+      "id": "yuqiang",
+      "name": "周云逸",
+      "faction": "inner_court",
+      "office": "钦天监监正"
+    },
+    {
+      "id": "neige",
+      "name": "内阁",
+      "faction": "grand_council",
+      "office": "中央议政机构"
+    },
+    {
+      "id": "sanci",
+      "name": "三法司",
+      "faction": "legal_line",
+      "office": "司法联审机构"
+    },
+    {
+      "id": "tixingsi",
+      "name": "提刑司",
+      "faction": "legal_line",
+      "office": "审讯执行机构"
+    },
+    {
+      "id": "si_lijian",
+      "name": "司礼监",
+      "faction": "inner_court",
+      "office": "内廷执行枢纽"
+    },
+    {
+      "id": "qijiguan",
+      "name": "戚继光",
+      "faction": "military_line",
+      "office": "兵部/沿海军官"
+    },
+    {
+      "id": "hetao_cai",
+      "name": "何茂才",
+      "faction": "地方执行",
+      "office": "淳安基层执行端"
+    },
+    {
+      "id": "zheng_mi_chang",
+      "name": "郑泌昌",
+      "faction": "地方执行",
+      "office": "淳安县级衔接官员"
+    },
+    {
+      "id": "liji",
+      "name": "李妃",
+      "faction": "imperial_core",
+      "office": "内廷"
+    },
+    {
+      "id": "chunan_jun",
+      "name": "淳安军",
+      "faction": "地方执行",
+      "office": "淳安驻军"
+    },
+    {
+      "id": "chunan_yiyong",
+      "name": "淳安义勇",
+      "faction": "地方执行",
+      "office": "民兵协助力量"
+    },
+    {
+      "id": "chunan_minbing",
+      "name": "淳安县民兵",
+      "faction": "地方执行",
+      "office": "地方征调民兵"
+    },
+    {
+      "id": "chunan_disaster",
+      "name": "淳安县灾民",
+      "faction": "地方执行",
+      "office": "灾区民众"
+    },
+    {
+      "id": "chunan_local_gov",
+      "name": "淳安地方官",
+      "faction": "地方执行",
+      "office": "淳安综合行政"
+    },
+    {
+      "id": "chunan_caoyi",
+      "name": "淳安差役",
+      "faction": "地方执行",
+      "office": "淳安执役伍"
+    },
+    {
+      "id": "xian_yasuo",
+      "name": "知县衙署",
+      "faction": "地方执行",
+      "office": "地方衙门执行处"
+    }
+  ],
+  "chapterRelationIndex": [
+    {
+      "chapter": 1,
+      "core_events": [
+        "雪象危机",
+        "御前听审前置",
+        "财务议程推演"
+      ],
+      "active_characters": [
+        "嘉靖",
+        "严嵩",
+        "严世蕃",
+        "吕芳",
+        "周云逸"
+      ]
+    },
+    {
+      "chapter": 2,
+      "core_events": [
+        "改稻为桑推进",
+        "淳安征发",
+        "地方抗拒"
+      ],
+      "active_characters": [
+        "胡宗宪",
+        "马宁远",
+        "常伯熙",
+        "张知良",
+        "戚继光",
+        "严嵩"
+      ]
+    },
+    {
+      "chapter": 3,
+      "core_events": [
+        "驳文往来",
+        "延期争执",
+        "淳安风险预警"
+      ],
+      "active_characters": [
+        "胡宗宪",
+        "严世蕃",
+        "谭纶",
+        "杨金水"
+      ]
+    },
+    {
+      "chapter": 4,
+      "core_events": [
+        "延缓与否",
+        "会同发言",
+        "财政压力扩大"
+      ],
+      "active_characters": [
+        "胡宗宪",
+        "严嵩",
+        "严世蕃",
+        "吕芳",
+        "嘉靖"
+      ]
+    },
+    {
+      "chapter": 5,
+      "core_events": [
+        "高拱与罗龙文",
+        "张居正会商",
+        "执行口径"
+      ],
+      "active_characters": [
+        "高拱",
+        "罗龙文",
+        "张居正",
+        "胡宗宪",
+        "裕王朱载垕"
+      ]
+    },
+    {
+      "chapter": 6,
+      "core_events": [
+        "海瑞入任淳安",
+        "改兼赈核查",
+        "账册核对"
+      ],
+      "active_characters": [
+        "海瑞",
+        "王用",
+        "王用汲",
+        "高拱",
+        "高翰文"
+      ]
+    },
+    {
+      "chapter": 7,
+      "core_events": [
+        "官员更替",
+        "上级书札",
+        "征发后果"
+      ],
+      "active_characters": [
+        "海瑞",
+        "赵贞吉",
+        "郑泌昌",
+        "何茂才",
+        "胡宗宪"
+      ]
+    },
+    {
+      "chapter": 8,
+      "core_events": [
+        "借粮调度",
+        "内阁协调",
+        "军需窗口"
+      ],
+      "active_characters": [
+        "严嵩",
+        "徐阶",
+        "杨金水",
+        "赵贞吉"
+      ]
+    },
+    {
+      "chapter": 9,
+      "core_events": [
+        "地方审讯",
+        "军队驻守",
+        "淳安控场"
+      ],
+      "active_characters": [
+        "海瑞",
+        "田有禄",
+        "齐大柱",
+        "淳安军"
+      ]
+    },
+    {
+      "chapter": 10,
+      "core_events": [
+        "账册查核",
+        "决口追责",
+        "签押房"
+      ],
+      "active_characters": [
+        "海瑞",
+        "田有禄",
+        "沈一石"
+      ]
+    },
+    {
+      "chapter": 11,
+      "core_events": [
+        "救灾粮抵达",
+        "赈灾与改制博弈",
+        "借粮对账"
+      ],
+      "active_characters": [
+        "海瑞",
+        "沈一石",
+        "冯保",
+        "淳安县灾民"
+      ]
+    },
+    {
+      "chapter": 12,
+      "core_events": [
+        "疑似倭寇",
+        "外乡案审问",
+        "太子系线索"
+      ],
+      "active_characters": [
+        "海瑞",
+        "谭纶",
+        "李时珍",
+        "戚继光"
+      ]
+    },
+    {
+      "chapter": 13,
+      "core_events": [
+        "御前会议",
+        "皇上追责",
+        "内阁自责"
+      ],
+      "active_characters": [
+        "嘉靖",
+        "严嵩",
+        "严世蕃",
+        "吕芳",
+        "张居正"
+      ]
+    },
+    {
+      "chapter": 14,
+      "core_events": [
+        "军功与账目",
+        "织造复核",
+        "淳安军需"
+      ],
+      "active_characters": [
+        "胡宗宪",
+        "戚继光",
+        "高翰文",
+        "张居正",
+        "杨金水"
+      ]
+    },
+    {
+      "chapter": 15,
+      "core_events": [
+        "抗倭压力",
+        "募兵与军粮",
+        "生丝征收"
+      ],
+      "active_characters": [
+        "海瑞",
+        "戚继光",
+        "杨金水",
+        "淳安县民兵"
+      ]
+    },
+    {
+      "chapter": 16,
+      "core_events": [
+        "军务复核",
+        "军饷与账目",
+        "地方稳定"
+      ],
+      "active_characters": [
+        "海瑞",
+        "胡宗宪",
+        "杨金水",
+        "戚继光"
+      ]
+    },
+    {
+      "chapter": 17,
+      "core_events": [
+        "议场拉扯",
+        "军需红线",
+        "言官压力"
+      ],
+      "active_characters": [
+        "海瑞",
+        "王用",
+        "王用汲",
+        "严世蕃"
+      ]
+    },
+    {
+      "chapter": 18,
+      "core_events": [
+        "提刑执行",
+        "军纪与法理",
+        "淳安回传"
+      ],
+      "active_characters": [
+        "海瑞",
+        "吕芳",
+        "张居正",
+        "黄锦"
+      ]
+    },
+    {
+      "chapter": 19,
+      "core_events": [
+        "地方争议再升级",
+        "会场辩论",
+        "法理归位"
+      ],
+      "active_characters": [
+        "海瑞",
+        "谭纶",
+        "胡宗宪",
+        "严嵩"
+      ]
+    },
+    {
+      "chapter": 20,
+      "core_events": [
+        "内廷重组",
+        "案件时序",
+        "皇权执行"
+      ],
+      "active_characters": [
+        "海瑞",
+        "吕芳",
+        "严世蕃",
+        "谭纶",
+        "裕王朱载垕"
+      ]
+    },
+    {
+      "chapter": 21,
+      "core_events": [
+        "兵部窗口",
+        "军需预算",
+        "清流-严党对峙"
+      ],
+      "active_characters": [
+        "陈洪",
+        "张居正",
+        "徐阶",
+        "严世蕃",
+        "嘉靖"
+      ]
+    },
+    {
+      "chapter": 22,
+      "core_events": [
+        "改制复议",
+        "审议推进",
+        "地方与中央再对齐"
+      ],
+      "active_characters": [
+        "谭纶",
+        "严嵩",
+        "海瑞",
+        "严世蕃",
+        "徐阶"
+      ]
+    },
+    {
+      "chapter": 23,
+      "core_events": [
+        "诏狱预置",
+        "军功切入",
+        "程序压缩"
+      ],
+      "active_characters": [
+        "黄锦",
+        "海瑞",
+        "陈洪",
+        "杨金水",
+        "张居正"
+      ]
+    },
+    {
+      "chapter": 24,
+      "core_events": [
+        "军需复核",
+        "御前命令",
+        "清流-严党再博弈"
+      ],
+      "active_characters": [
+        "嘉靖",
+        "吕芳",
+        "杨金水",
+        "徐阶",
+        "严世蕃"
+      ]
+    },
+    {
+      "chapter": 25,
+      "core_events": [
+        "淹机制",
+        "高拱案处理",
+        "放归与否"
+      ],
+      "active_characters": [
+        "黄锦",
+        "高拱",
+        "裕王朱载垕",
+        "徐阶",
+        "陈洪"
+      ]
+    },
+    {
+      "chapter": 26,
+      "core_events": [
+        "海瑞辞官",
+        "军功案件复燃",
+        "地方执行压力"
+      ],
+      "active_characters": [
+        "海瑞",
+        "冯保",
+        "周云逸",
+        "齐大柱",
+        "高翰文"
+      ]
+    },
+    {
+      "chapter": 27,
+      "core_events": [
+        "齐大柱军功线",
+        "兵部争议",
+        "严党体系受压"
+      ],
+      "active_characters": [
+        "谭纶",
+        "齐大柱",
+        "胡宗宪",
+        "嘉靖",
+        "戚继光"
+      ]
+    },
+    {
+      "chapter": 28,
+      "core_events": [
+        "兵部资金",
+        "军务窗口",
+        "内廷协调"
+      ],
+      "active_characters": [
+        "张居正",
+        "嘉靖",
+        "黄锦",
+        "吕芳",
+        "严世蕃"
+      ]
+    },
+    {
+      "chapter": 29,
+      "core_events": [
+        "提刑镇抚同步",
+        "会前动作",
+        "时机争夺"
+      ],
+      "active_characters": [
+        "陈洪",
+        "张居正",
+        "严嵩",
+        "徐阶",
+        "吕芳"
+      ]
+    },
+    {
+      "chapter": 30,
+      "core_events": [
+        "海瑞入户部",
+        "文书监控",
+        "会审准备"
+      ],
+      "active_characters": [
+        "海瑞",
+        "冯保",
+        "陈洪",
+        "徐阶"
+      ]
+    },
+    {
+      "chapter": 31,
+      "core_events": [
+        "皇权承继准备",
+        "家内稳定",
+        "权力姿态展示"
+      ],
+      "active_characters": [
+        "裕王朱载垕",
+        "陈洪",
+        "李时珍",
+        "冯保",
+        "海瑞"
+      ]
+    },
+    {
+      "chapter": 32,
+      "core_events": [
+        "镇抚执行",
+        "军饷与法度边界",
+        "命令分层"
+      ],
+      "active_characters": [
+        "海瑞",
+        "吕芳",
+        "陈洪",
+        "徐阶",
+        "嘉靖"
+      ]
+    },
+    {
+      "chapter": 33,
+      "core_events": [
+        "通州赈灾",
+        "海瑞调度",
+        "军需与民生分线"
+      ],
+      "active_characters": [
+        "海瑞",
+        "赵贞吉",
+        "冯保",
+        "陈洪"
+      ]
+    },
+    {
+      "chapter": 34,
+      "core_events": [
+        "大兴饥荒陈述",
+        "裕王认错",
+        "制度修复承诺"
+      ],
+      "active_characters": [
+        "海瑞",
+        "裕王朱载垕",
+        "嘉靖",
+        "李时珍",
+        "李妃"
+      ]
+    },
+    {
+      "chapter": 35,
+      "core_events": [
+        "预算补表",
+        "会商闭环",
+        "朝局窗口"
+      ],
+      "active_characters": [
+        "徐阶",
+        "张居正",
+        "海瑞",
+        "赵贞吉",
+        "陈洪"
+      ]
+    },
+    {
+      "chapter": 36,
+      "core_events": [
+        "皇帝阅案",
+        "时序威慑",
+        "会场秩序"
+      ],
+      "active_characters": [
+        "嘉靖",
+        "海瑞",
+        "陈洪",
+        "吕芳",
+        "徐阶"
+      ]
+    },
+    {
+      "chapter": 37,
+      "core_events": [
+        "三法司会同",
+        "会同论罪",
+        "口径统一"
+      ],
+      "active_characters": [
+        "陈洪",
+        "徐阶",
+        "海瑞",
+        "内阁",
+        "司礼监"
+      ]
+    },
+    {
+      "chapter": 38,
+      "core_events": [
+        "三刻时辰红线",
+        "黄锦送旨",
+        "赦免窗口"
+      ],
+      "active_characters": [
+        "嘉靖",
+        "黄锦",
+        "陈洪",
+        "海瑞",
+        "周云逸"
+      ]
+    },
+    {
+      "chapter": 39,
+      "core_events": [
+        "海瑞赦免",
+        "楚王庄田还田",
+        "交接叙事"
+      ],
+      "active_characters": [
+        "嘉靖",
+        "海瑞",
+        "裕王朱载垕",
+        "黄锦",
+        "陈洪"
+      ]
+    }
+  ]
+}

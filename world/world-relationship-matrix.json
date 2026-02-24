@@ -1,0 +1,6445 @@
+{
+  "meta": {
+    "title": "《大明王朝1566》人物关系网与派系树（重构版）",
+    "scope": "39 章主线关系",
+    "nodes": [
+      "jiajing",
+      "yaowang",
+      "yansen",
+      "yan_shi",
+      "xujie",
+      "gaogong",
+      "zhang_juzheng",
+      "hairei",
+      "lufang",
+      "fengbao",
+      "chenhong",
+      "huzhongxian",
+      "tanglun",
+      "qijiating",
+      "ma_ningyuan",
+      "yang_jinshui",
+      "wang_yong",
+      "wang_yong_xi",
+      "luo_longwen",
+      "huang_jin",
+      "shencheng",
+      "lisi_zhen",
+      "chang_boxi",
+      "zhang_zhiliang",
+      "gaohanwen",
+      "zhao_zhengji",
+      "tian_yulu",
+      "yuqiang",
+      "neige",
+      "sanci",
+      "tixingsi",
+      "si_lijian",
+      "qijiguan",
+      "hetao_cai",
+      "zheng_mi_chang",
+      "liji",
+      "chunan_jun",
+      "chunan_yiyong",
+      "chunan_minbing",
+      "chunan_disaster",
+      "chunan_local_gov",
+      "chunan_caoyi",
+      "xian_yasuo"
+    ]
+  },
+  "matrix_by_id": [
+    {
+      "id": "chang_boxi",
+      "name": "常伯熙",
+      "faction": "地方执行",
+      "links": {
+        "ma_ningyuan": {
+          "weight": 61,
+          "types": [
+            "administrative"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "huzhongxian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiguan": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "yansen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_zhiliang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "chenhong",
+      "name": "陈洪",
+      "faction": "inner_court",
+      "links": {
+        "lufang": {
+          "weight": 84,
+          "types": [
+            "command_chain"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 53,
+          "types": [
+            "institutional"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "huang_jin": {
+          "weight": 64,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "fengbao": {
+          "weight": 73,
+          "types": [
+            "operational"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "xujie": {
+          "weight": 90,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第21,25,29,30,32,35,36,37章"
+          ],
+          "co_count_hint": 1
+        },
+        "jiajing": {
+          "weight": 68,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第21,32,36,38,39章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_juzheng": {
+          "weight": 60,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第21,23,29,35章"
+          ],
+          "co_count_hint": 1
+        },
+        "yaowang": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第25,31,39章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhao_zhengji": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第33,35章"
+          ],
+          "co_count_hint": 1
+        },
+        "yan_shi": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第21章"
+          ],
+          "co_count_hint": 1
+        },
+        "yang_jinshui": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第23章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaogong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第25章"
+          ],
+          "co_count_hint": 1
+        },
+        "yansen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第29章"
+          ],
+          "co_count_hint": 1
+        },
+        "lisi_zhen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第31章"
+          ],
+          "co_count_hint": 1
+        },
+        "neige": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        },
+        "si_lijian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        },
+        "yuqiang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第38章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "chunan_caoyi",
+      "name": "淳安差役",
+      "faction": "地方执行",
+      "links": {}
+    },
+    {
+      "id": "chunan_disaster",
+      "name": "淳安县灾民",
+      "faction": "地方执行",
+      "links": {
+        "hairei": {
+          "weight": -36,
+          "types": [
+            "public_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "fengbao": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第11章"
+          ],
+          "co_count_hint": 1
+        },
+        "shencheng": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第11章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "chunan_jun",
+      "name": "淳安军",
+      "faction": "地方执行",
+      "links": {
+        "chunan_yiyong": {
+          "weight": 60,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "chunan_minbing": {
+          "weight": 57,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "huzhongxian": {
+          "weight": 46,
+          "types": [
+            "security_support"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第9章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiating": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第9章"
+          ],
+          "co_count_hint": 1
+        },
+        "tian_yulu": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第9章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "chunan_local_gov",
+      "name": "淳安地方官",
+      "faction": "地方执行",
+      "links": {}
+    },
+    {
+      "id": "chunan_minbing",
+      "name": "淳安县民兵",
+      "faction": "地方执行",
+      "links": {
+        "chunan_jun": {
+          "weight": 57,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第15章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiguan": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第15章"
+          ],
+          "co_count_hint": 1
+        },
+        "yang_jinshui": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第15章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "chunan_yiyong",
+      "name": "淳安义勇",
+      "faction": "地方执行",
+      "links": {
+        "chunan_jun": {
+          "weight": 60,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        }
+      }
+    },
+    {
+      "id": "fengbao",
+      "name": "冯保",
+      "faction": "inner_court",
+      "links": {
+        "lufang": {
+          "weight": 86,
+          "types": [
+            "command_chain"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "jiajing": {
+          "weight": 70,
+          "types": [
+            "enforcement"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "chenhong": {
+          "weight": 73,
+          "types": [
+            "operational"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 68,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第11,26,30,31,33章"
+          ],
+          "co_count_hint": 1
+        },
+        "chunan_disaster": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第11章"
+          ],
+          "co_count_hint": 1
+        },
+        "shencheng": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第11章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaohanwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiating": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26章"
+          ],
+          "co_count_hint": 1
+        },
+        "yuqiang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26章"
+          ],
+          "co_count_hint": 1
+        },
+        "xujie": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第30章"
+          ],
+          "co_count_hint": 1
+        },
+        "lisi_zhen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第31章"
+          ],
+          "co_count_hint": 1
+        },
+        "yaowang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第31章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhao_zhengji": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第33章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "gaogong",
+      "name": "高拱",
+      "faction": "qingliu",
+      "links": {
+        "xujie": {
+          "weight": 88,
+          "types": [
+            "administrative"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 82,
+          "types": [
+            "procedural"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "jiajing": {
+          "weight": 66,
+          "types": [
+            "institutional"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "yaowang": {
+          "weight": 64,
+          "types": [
+            "policy"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "huzhongxian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        },
+        "luo_longwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_juzheng": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaohanwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6章"
+          ],
+          "co_count_hint": 1
+        },
+        "wang_yong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6章"
+          ],
+          "co_count_hint": 1
+        },
+        "wang_yong_xi": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6章"
+          ],
+          "co_count_hint": 1
+        },
+        "chenhong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第25章"
+          ],
+          "co_count_hint": 1
+        },
+        "huang_jin": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第25章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "gaohanwen",
+      "name": "高翰文",
+      "faction": "地方执行",
+      "links": {
+        "tanglun": {
+          "weight": 49,
+          "types": [
+            "operational"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "zhang_zhiliang": {
+          "weight": 52,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6,26章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaogong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6章"
+          ],
+          "co_count_hint": 1
+        },
+        "wang_yong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6章"
+          ],
+          "co_count_hint": 1
+        },
+        "wang_yong_xi": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6章"
+          ],
+          "co_count_hint": 1
+        },
+        "huzhongxian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第14章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiguan": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第14章"
+          ],
+          "co_count_hint": 1
+        },
+        "yang_jinshui": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第14章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_juzheng": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第14章"
+          ],
+          "co_count_hint": 1
+        },
+        "fengbao": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiating": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26章"
+          ],
+          "co_count_hint": 1
+        },
+        "yuqiang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "hairei",
+      "name": "海瑞",
+      "faction": "qingliu",
+      "links": {
+        "jiajing": {
+          "weight": 58,
+          "types": [
+            "symbolic_tension"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "yansen": {
+          "weight": 58,
+          "types": [
+            "cross_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "xujie": {
+          "weight": 70,
+          "types": [
+            "procedural"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "gaogong": {
+          "weight": 82,
+          "types": [
+            "procedural"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "tanglun": {
+          "weight": 63,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "wang_yong_xi": {
+          "weight": 62,
+          "types": [
+            "cross_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "lufang": {
+          "weight": 72,
+          "types": [
+            "cross_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "yaowang": {
+          "weight": 61,
+          "types": [
+            "moral_alignment"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "chenhong": {
+          "weight": 53,
+          "types": [
+            "institutional"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "shencheng": {
+          "weight": 75,
+          "types": [
+            "operational"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "tixingsi": {
+          "weight": 54,
+          "types": [
+            "enforcement"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "sanci": {
+          "weight": 61,
+          "types": [
+            "judicial_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "qijiguan": {
+          "weight": 62,
+          "types": [
+            "security_coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "chunan_disaster": {
+          "weight": -36,
+          "types": [
+            "public_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "fengbao": {
+          "weight": 68,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第11,26,30,31,33章"
+          ],
+          "co_count_hint": 1
+        },
+        "huang_jin": {
+          "weight": 60,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第18,23,38,39章"
+          ],
+          "co_count_hint": 1
+        },
+        "huzhongxian": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7,16,19章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhao_zhengji": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7,33,35章"
+          ],
+          "co_count_hint": 1
+        },
+        "lisi_zhen": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第12,31,34章"
+          ],
+          "co_count_hint": 1
+        },
+        "yang_jinshui": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第15,16,23章"
+          ],
+          "co_count_hint": 1
+        },
+        "yan_shi": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第17,20,22章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_juzheng": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第18,23,35章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaohanwen": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6,26章"
+          ],
+          "co_count_hint": 1
+        },
+        "wang_yong": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6,17章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiating": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第9,26章"
+          ],
+          "co_count_hint": 1
+        },
+        "tian_yulu": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第9,10章"
+          ],
+          "co_count_hint": 1
+        },
+        "yuqiang": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26,38章"
+          ],
+          "co_count_hint": 1
+        },
+        "hetao_cai": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "zheng_mi_chang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "chunan_jun": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第9章"
+          ],
+          "co_count_hint": 1
+        },
+        "chunan_minbing": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第15章"
+          ],
+          "co_count_hint": 1
+        },
+        "liji": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第34章"
+          ],
+          "co_count_hint": 1
+        },
+        "neige": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        },
+        "si_lijian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "hetao_cai",
+      "name": "何茂才",
+      "faction": "地方执行",
+      "links": {
+        "hairei": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "huzhongxian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhao_zhengji": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "zheng_mi_chang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "huang_jin",
+      "name": "黄锦",
+      "faction": "inner_court",
+      "links": {
+        "chenhong": {
+          "weight": 64,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "jiajing": {
+          "weight": 67,
+          "types": [
+            "execution"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 60,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第18,23,38,39章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_juzheng": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第18,23,28章"
+          ],
+          "co_count_hint": 1
+        },
+        "lufang": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第18,28章"
+          ],
+          "co_count_hint": 1
+        },
+        "yaowang": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第25,39章"
+          ],
+          "co_count_hint": 1
+        },
+        "yang_jinshui": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第23章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaogong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第25章"
+          ],
+          "co_count_hint": 1
+        },
+        "xujie": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第25章"
+          ],
+          "co_count_hint": 1
+        },
+        "yan_shi": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第28章"
+          ],
+          "co_count_hint": 1
+        },
+        "yuqiang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第38章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "huzhongxian",
+      "name": "胡宗宪",
+      "faction": "military_line",
+      "links": {
+        "zhang_juzheng": {
+          "weight": 68,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "tanglun": {
+          "weight": 71,
+          "types": [
+            "administrative"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "yang_jinshui": {
+          "weight": 55,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "ma_ningyuan": {
+          "weight": 58,
+          "types": [
+            "administrative"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "shencheng": {
+          "weight": 57,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "chunan_jun": {
+          "weight": 46,
+          "types": [
+            "security_support"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "qijiguan": {
+          "weight": 60,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2,14,16,27章"
+          ],
+          "co_count_hint": 1
+        },
+        "yansen": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2,4,19章"
+          ],
+          "co_count_hint": 1
+        },
+        "hairei": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7,16,19章"
+          ],
+          "co_count_hint": 1
+        },
+        "yan_shi": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第3,4章"
+          ],
+          "co_count_hint": 1
+        },
+        "jiajing": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第4,27章"
+          ],
+          "co_count_hint": 1
+        },
+        "chang_boxi": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_zhiliang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "lufang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第4章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaogong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        },
+        "luo_longwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        },
+        "yaowang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        },
+        "hetao_cai": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhao_zhengji": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "zheng_mi_chang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaohanwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第14章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiating": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第27章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "jiajing",
+      "name": "嘉靖",
+      "faction": "imperial_core",
+      "links": {
+        "lufang": {
+          "weight": 92,
+          "types": [
+            "trustful"
+          ],
+          "co_occurrence_notes": [
+            "司礼监承接御前流程"
+          ],
+          "co_count_hint": 1
+        },
+        "yansen": {
+          "weight": 88,
+          "types": [
+            "dominant"
+          ],
+          "co_occurrence_notes": [
+            "首辅责任绑定"
+          ],
+          "co_count_hint": 1
+        },
+        "yaowang": {
+          "weight": 78,
+          "types": [
+            "succession"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "xujie": {
+          "weight": 66,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 58,
+          "types": [
+            "symbolic_tension"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "fengbao": {
+          "weight": 70,
+          "types": [
+            "enforcement"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "gaogong": {
+          "weight": 66,
+          "types": [
+            "institutional"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "huang_jin": {
+          "weight": 67,
+          "types": [
+            "execution"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "neige": {
+          "weight": 72,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "sanci": {
+          "weight": 70,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "tixingsi": {
+          "weight": 68,
+          "types": [
+            "command_chain"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "qijiguan": {
+          "weight": 64,
+          "types": [
+            "military"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "yan_shi": {
+          "weight": 76,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第1,4,13,21,24,28章"
+          ],
+          "co_count_hint": 1
+        },
+        "chenhong": {
+          "weight": 68,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第21,32,36,38,39章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_juzheng": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第13,21,28章"
+          ],
+          "co_count_hint": 1
+        },
+        "yuqiang": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第1,38章"
+          ],
+          "co_count_hint": 1
+        },
+        "huzhongxian": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第4,27章"
+          ],
+          "co_count_hint": 1
+        },
+        "yang_jinshui": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第24章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiating": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第27章"
+          ],
+          "co_count_hint": 1
+        },
+        "tanglun": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第27章"
+          ],
+          "co_count_hint": 1
+        },
+        "liji": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第34章"
+          ],
+          "co_count_hint": 1
+        },
+        "lisi_zhen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第34章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "liji",
+      "name": "李妃",
+      "faction": "imperial_core",
+      "links": {
+        "hairei": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第34章"
+          ],
+          "co_count_hint": 1
+        },
+        "jiajing": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第34章"
+          ],
+          "co_count_hint": 1
+        },
+        "lisi_zhen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第34章"
+          ],
+          "co_count_hint": 1
+        },
+        "yaowang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第34章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "lisi_zhen",
+      "name": "李时珍",
+      "faction": "qingliu",
+      "links": {
+        "hairei": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第12,31,34章"
+          ],
+          "co_count_hint": 1
+        },
+        "yaowang": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第31,34章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiguan": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第12章"
+          ],
+          "co_count_hint": 1
+        },
+        "tanglun": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第12章"
+          ],
+          "co_count_hint": 1
+        },
+        "chenhong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第31章"
+          ],
+          "co_count_hint": 1
+        },
+        "fengbao": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第31章"
+          ],
+          "co_count_hint": 1
+        },
+        "jiajing": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第34章"
+          ],
+          "co_count_hint": 1
+        },
+        "liji": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第34章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "lufang",
+      "name": "吕芳",
+      "faction": "inner_court",
+      "links": {
+        "jiajing": {
+          "weight": 92,
+          "types": [
+            "trustful"
+          ],
+          "co_occurrence_notes": [
+            "司礼监承接御前流程"
+          ],
+          "co_count_hint": 1
+        },
+        "fengbao": {
+          "weight": 86,
+          "types": [
+            "command_chain"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "chenhong": {
+          "weight": 84,
+          "types": [
+            "command_chain"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "yan_shi": {
+          "weight": 60,
+          "types": [
+            "political_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 72,
+          "types": [
+            "cross_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "qijiguan": {
+          "weight": 52,
+          "types": [
+            "command_chain"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "yansen": {
+          "weight": 60,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第1,4,13,29章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_juzheng": {
+          "weight": 60,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第13,18,28,29章"
+          ],
+          "co_count_hint": 1
+        },
+        "xujie": {
+          "weight": 60,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第24,29,32,36章"
+          ],
+          "co_count_hint": 1
+        },
+        "huang_jin": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第18,28章"
+          ],
+          "co_count_hint": 1
+        },
+        "yuqiang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第1章"
+          ],
+          "co_count_hint": 1
+        },
+        "huzhongxian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第4章"
+          ],
+          "co_count_hint": 1
+        },
+        "tanglun": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第20章"
+          ],
+          "co_count_hint": 1
+        },
+        "yaowang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第20章"
+          ],
+          "co_count_hint": 1
+        },
+        "yang_jinshui": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第24章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "luo_longwen",
+      "name": "罗龙文",
+      "faction": "qingliu",
+      "links": {
+        "xujie": {
+          "weight": 48,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "gaogong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        },
+        "huzhongxian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        },
+        "yaowang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_juzheng": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "ma_ningyuan",
+      "name": "马宁远",
+      "faction": "military_line",
+      "links": {
+        "huzhongxian": {
+          "weight": 58,
+          "types": [
+            "administrative"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "chang_boxi": {
+          "weight": 61,
+          "types": [
+            "administrative"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "zhang_zhiliang": {
+          "weight": 60,
+          "types": [
+            "administrative"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "qijiguan": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "yansen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "neige",
+      "name": "内阁",
+      "faction": "grand_council",
+      "links": {
+        "jiajing": {
+          "weight": 72,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "chenhong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        },
+        "hairei": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        },
+        "si_lijian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        },
+        "xujie": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "qijiating",
+      "name": "齐大柱",
+      "faction": "military_line",
+      "links": {
+        "zhang_juzheng": {
+          "weight": 82,
+          "types": [
+            "military"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "tanglun": {
+          "weight": 60,
+          "types": [
+            "operational"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第9,26章"
+          ],
+          "co_count_hint": 1
+        },
+        "chunan_jun": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第9章"
+          ],
+          "co_count_hint": 1
+        },
+        "tian_yulu": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第9章"
+          ],
+          "co_count_hint": 1
+        },
+        "fengbao": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaohanwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26章"
+          ],
+          "co_count_hint": 1
+        },
+        "yuqiang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26章"
+          ],
+          "co_count_hint": 1
+        },
+        "huzhongxian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第27章"
+          ],
+          "co_count_hint": 1
+        },
+        "jiajing": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第27章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiguan": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第27章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "qijiguan",
+      "name": "戚继光",
+      "faction": "military_line",
+      "links": {
+        "jiajing": {
+          "weight": 64,
+          "types": [
+            "military"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 62,
+          "types": [
+            "security_coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "lufang": {
+          "weight": 52,
+          "types": [
+            "command_chain"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "huzhongxian": {
+          "weight": 60,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2,14,16,27章"
+          ],
+          "co_count_hint": 1
+        },
+        "yang_jinshui": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第14,15,16章"
+          ],
+          "co_count_hint": 1
+        },
+        "tanglun": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第12,27章"
+          ],
+          "co_count_hint": 1
+        },
+        "chang_boxi": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "ma_ningyuan": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "yansen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_zhiliang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "lisi_zhen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第12章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaohanwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第14章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_juzheng": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第14章"
+          ],
+          "co_count_hint": 1
+        },
+        "chunan_minbing": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第15章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiating": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第27章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "sanci",
+      "name": "三法司",
+      "faction": "legal_line",
+      "links": {
+        "jiajing": {
+          "weight": 70,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "wang_yong_xi": {
+          "weight": 53,
+          "types": [
+            "procedural"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "tixingsi": {
+          "weight": 74,
+          "types": [
+            "workflow"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 61,
+          "types": [
+            "judicial_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        }
+      }
+    },
+    {
+      "id": "shencheng",
+      "name": "沈一石",
+      "faction": "后勤线",
+      "links": {
+        "hairei": {
+          "weight": 75,
+          "types": [
+            "operational"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "huzhongxian": {
+          "weight": 57,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "tian_yulu": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第10章"
+          ],
+          "co_count_hint": 1
+        },
+        "chunan_disaster": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第11章"
+          ],
+          "co_count_hint": 1
+        },
+        "fengbao": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第11章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "si_lijian",
+      "name": "司礼监",
+      "faction": "inner_court",
+      "links": {
+        "chenhong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        },
+        "hairei": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        },
+        "neige": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        },
+        "xujie": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "tanglun",
+      "name": "谭纶",
+      "faction": "military_line",
+      "links": {
+        "huzhongxian": {
+          "weight": 71,
+          "types": [
+            "administrative"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 63,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "qijiating": {
+          "weight": 60,
+          "types": [
+            "operational"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "gaohanwen": {
+          "weight": 49,
+          "types": [
+            "operational"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "yan_shi": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第3,20,22章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiguan": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第12,27章"
+          ],
+          "co_count_hint": 1
+        },
+        "yansen": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第19,22章"
+          ],
+          "co_count_hint": 1
+        },
+        "yang_jinshui": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第3章"
+          ],
+          "co_count_hint": 1
+        },
+        "lisi_zhen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第12章"
+          ],
+          "co_count_hint": 1
+        },
+        "lufang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第20章"
+          ],
+          "co_count_hint": 1
+        },
+        "yaowang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第20章"
+          ],
+          "co_count_hint": 1
+        },
+        "xujie": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第22章"
+          ],
+          "co_count_hint": 1
+        },
+        "jiajing": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第27章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "tian_yulu",
+      "name": "田有禄",
+      "faction": "地方执行",
+      "links": {
+        "hairei": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第9,10章"
+          ],
+          "co_count_hint": 1
+        },
+        "chunan_jun": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第9章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiating": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第9章"
+          ],
+          "co_count_hint": 1
+        },
+        "shencheng": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第10章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "tixingsi",
+      "name": "提刑司",
+      "faction": "legal_line",
+      "links": {
+        "jiajing": {
+          "weight": 68,
+          "types": [
+            "command_chain"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "wang_yong": {
+          "weight": 58,
+          "types": [
+            "procedural"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "sanci": {
+          "weight": 74,
+          "types": [
+            "workflow"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 54,
+          "types": [
+            "enforcement"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        }
+      }
+    },
+    {
+      "id": "wang_yong",
+      "name": "王用",
+      "faction": "legal_line",
+      "links": {
+        "wang_yong_xi": {
+          "weight": 90,
+          "types": [
+            "family"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "tixingsi": {
+          "weight": 58,
+          "types": [
+            "procedural"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6,17章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaogong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaohanwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6章"
+          ],
+          "co_count_hint": 1
+        },
+        "yan_shi": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第17章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "wang_yong_xi",
+      "name": "王用汲",
+      "faction": "legal_line",
+      "links": {
+        "wang_yong": {
+          "weight": 90,
+          "types": [
+            "family"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 62,
+          "types": [
+            "cross_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "xujie": {
+          "weight": 55,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "sanci": {
+          "weight": 53,
+          "types": [
+            "procedural"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "gaogong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaohanwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第6章"
+          ],
+          "co_count_hint": 1
+        },
+        "yan_shi": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第17章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "xian_yasuo",
+      "name": "知县衙署",
+      "faction": "地方执行",
+      "links": {}
+    },
+    {
+      "id": "xujie",
+      "name": "徐阶",
+      "faction": "qingliu",
+      "links": {
+        "jiajing": {
+          "weight": 66,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "yansen": {
+          "weight": 44,
+          "types": [
+            "competition"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "gaogong": {
+          "weight": 88,
+          "types": [
+            "administrative"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "yang_jinshui": {
+          "weight": 85,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 70,
+          "types": [
+            "procedural"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "wang_yong_xi": {
+          "weight": 55,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "luo_longwen": {
+          "weight": 48,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "chenhong": {
+          "weight": 90,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第21,25,29,30,32,35,36,37章"
+          ],
+          "co_count_hint": 1
+        },
+        "lufang": {
+          "weight": 60,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第24,29,32,36章"
+          ],
+          "co_count_hint": 1
+        },
+        "yan_shi": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第21,22,24章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_juzheng": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第21,29,35章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhao_zhengji": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第8,35章"
+          ],
+          "co_count_hint": 1
+        },
+        "tanglun": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第22章"
+          ],
+          "co_count_hint": 1
+        },
+        "huang_jin": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第25章"
+          ],
+          "co_count_hint": 1
+        },
+        "yaowang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第25章"
+          ],
+          "co_count_hint": 1
+        },
+        "fengbao": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第30章"
+          ],
+          "co_count_hint": 1
+        },
+        "neige": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        },
+        "si_lijian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第37章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "yan_shi",
+      "name": "严世蕃",
+      "faction": "yanchan",
+      "links": {
+        "yansen": {
+          "weight": 95,
+          "types": [
+            "family"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "lufang": {
+          "weight": 60,
+          "types": [
+            "political_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "jiajing": {
+          "weight": 76,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第1,4,13,21,24,28章"
+          ],
+          "co_count_hint": 1
+        },
+        "tanglun": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第3,20,22章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_juzheng": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第13,21,28章"
+          ],
+          "co_count_hint": 1
+        },
+        "hairei": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第17,20,22章"
+          ],
+          "co_count_hint": 1
+        },
+        "xujie": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第21,22,24章"
+          ],
+          "co_count_hint": 1
+        },
+        "huzhongxian": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第3,4章"
+          ],
+          "co_count_hint": 1
+        },
+        "yang_jinshui": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第3,24章"
+          ],
+          "co_count_hint": 1
+        },
+        "yuqiang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第1章"
+          ],
+          "co_count_hint": 1
+        },
+        "wang_yong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第17章"
+          ],
+          "co_count_hint": 1
+        },
+        "wang_yong_xi": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第17章"
+          ],
+          "co_count_hint": 1
+        },
+        "yaowang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第20章"
+          ],
+          "co_count_hint": 1
+        },
+        "chenhong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第21章"
+          ],
+          "co_count_hint": 1
+        },
+        "huang_jin": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第28章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "yang_jinshui",
+      "name": "杨金水",
+      "faction": "qingliu",
+      "links": {
+        "xujie": {
+          "weight": 85,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "huzhongxian": {
+          "weight": 55,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "zhang_juzheng": {
+          "weight": 56,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "zhao_zhengji": {
+          "weight": 38,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "qijiguan": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第14,15,16章"
+          ],
+          "co_count_hint": 1
+        },
+        "hairei": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第15,16,23章"
+          ],
+          "co_count_hint": 1
+        },
+        "yan_shi": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第3,24章"
+          ],
+          "co_count_hint": 1
+        },
+        "tanglun": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第3章"
+          ],
+          "co_count_hint": 1
+        },
+        "yansen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第8章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaohanwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第14章"
+          ],
+          "co_count_hint": 1
+        },
+        "chunan_minbing": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第15章"
+          ],
+          "co_count_hint": 1
+        },
+        "chenhong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第23章"
+          ],
+          "co_count_hint": 1
+        },
+        "huang_jin": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第23章"
+          ],
+          "co_count_hint": 1
+        },
+        "jiajing": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第24章"
+          ],
+          "co_count_hint": 1
+        },
+        "lufang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第24章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "yansen",
+      "name": "严嵩",
+      "faction": "yanchan",
+      "links": {
+        "jiajing": {
+          "weight": 88,
+          "types": [
+            "dominant"
+          ],
+          "co_occurrence_notes": [
+            "首辅责任绑定"
+          ],
+          "co_count_hint": 1
+        },
+        "yan_shi": {
+          "weight": 95,
+          "types": [
+            "family"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "xujie": {
+          "weight": 44,
+          "types": [
+            "competition"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 58,
+          "types": [
+            "cross_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "lufang": {
+          "weight": 60,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第1,4,13,29章"
+          ],
+          "co_count_hint": 1
+        },
+        "huzhongxian": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2,4,19章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_juzheng": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第13,29章"
+          ],
+          "co_count_hint": 1
+        },
+        "tanglun": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第19,22章"
+          ],
+          "co_count_hint": 1
+        },
+        "yuqiang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第1章"
+          ],
+          "co_count_hint": 1
+        },
+        "chang_boxi": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "ma_ningyuan": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiguan": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhang_zhiliang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "yang_jinshui": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第8章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhao_zhengji": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第8章"
+          ],
+          "co_count_hint": 1
+        },
+        "chenhong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第29章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "yaowang",
+      "name": "裕王朱载垕",
+      "faction": "imperial_core",
+      "links": {
+        "jiajing": {
+          "weight": 78,
+          "types": [
+            "succession"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "gaogong": {
+          "weight": 64,
+          "types": [
+            "policy"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "zhang_juzheng": {
+          "weight": 52,
+          "types": [
+            "cross_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 61,
+          "types": [
+            "moral_alignment"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "chenhong": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第25,31,39章"
+          ],
+          "co_count_hint": 1
+        },
+        "huang_jin": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第25,39章"
+          ],
+          "co_count_hint": 1
+        },
+        "lisi_zhen": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第31,34章"
+          ],
+          "co_count_hint": 1
+        },
+        "huzhongxian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        },
+        "luo_longwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        },
+        "lufang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第20章"
+          ],
+          "co_count_hint": 1
+        },
+        "tanglun": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第20章"
+          ],
+          "co_count_hint": 1
+        },
+        "yan_shi": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第20章"
+          ],
+          "co_count_hint": 1
+        },
+        "xujie": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第25章"
+          ],
+          "co_count_hint": 1
+        },
+        "fengbao": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第31章"
+          ],
+          "co_count_hint": 1
+        },
+        "liji": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第34章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "yuqiang",
+      "name": "周云逸",
+      "faction": "inner_court",
+      "links": {
+        "jiajing": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第1,38章"
+          ],
+          "co_count_hint": 1
+        },
+        "hairei": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26,38章"
+          ],
+          "co_count_hint": 1
+        },
+        "lufang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第1章"
+          ],
+          "co_count_hint": 1
+        },
+        "yan_shi": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第1章"
+          ],
+          "co_count_hint": 1
+        },
+        "yansen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第1章"
+          ],
+          "co_count_hint": 1
+        },
+        "fengbao": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaohanwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiating": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第26章"
+          ],
+          "co_count_hint": 1
+        },
+        "chenhong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第38章"
+          ],
+          "co_count_hint": 1
+        },
+        "huang_jin": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第38章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "zhang_juzheng",
+      "name": "张居正",
+      "faction": "qingliu",
+      "links": {
+        "qijiating": {
+          "weight": 82,
+          "types": [
+            "military"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "huzhongxian": {
+          "weight": 68,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "yaowang": {
+          "weight": 52,
+          "types": [
+            "cross_pressure"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "yang_jinshui": {
+          "weight": 56,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "zhao_zhengji": {
+          "weight": 63,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "lufang": {
+          "weight": 60,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第13,18,28,29章"
+          ],
+          "co_count_hint": 1
+        },
+        "chenhong": {
+          "weight": 60,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第21,23,29,35章"
+          ],
+          "co_count_hint": 1
+        },
+        "jiajing": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第13,21,28章"
+          ],
+          "co_count_hint": 1
+        },
+        "yan_shi": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第13,21,28章"
+          ],
+          "co_count_hint": 1
+        },
+        "hairei": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第18,23,35章"
+          ],
+          "co_count_hint": 1
+        },
+        "huang_jin": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第18,23,28章"
+          ],
+          "co_count_hint": 1
+        },
+        "xujie": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第21,29,35章"
+          ],
+          "co_count_hint": 1
+        },
+        "yansen": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第13,29章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaogong": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        },
+        "luo_longwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第5章"
+          ],
+          "co_count_hint": 1
+        },
+        "gaohanwen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第14章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiguan": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第14章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "zhang_zhiliang",
+      "name": "张知良",
+      "faction": "地方执行",
+      "links": {
+        "ma_ningyuan": {
+          "weight": 60,
+          "types": [
+            "administrative"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "gaohanwen": {
+          "weight": 52,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "chang_boxi": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "huzhongxian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "qijiguan": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        },
+        "yansen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第2章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "zhao_zhengji",
+      "name": "赵贞吉",
+      "faction": "qingliu",
+      "links": {
+        "zhang_juzheng": {
+          "weight": 63,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "yang_jinshui": {
+          "weight": 38,
+          "types": [
+            "coordination"
+          ],
+          "co_occurrence_notes": [],
+          "co_count_hint": 0
+        },
+        "hairei": {
+          "weight": 52,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7,33,35章"
+          ],
+          "co_count_hint": 1
+        },
+        "xujie": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第8,35章"
+          ],
+          "co_count_hint": 1
+        },
+        "chenhong": {
+          "weight": 44,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第33,35章"
+          ],
+          "co_count_hint": 1
+        },
+        "hetao_cai": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "huzhongxian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "zheng_mi_chang": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "yansen": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第8章"
+          ],
+          "co_count_hint": 1
+        },
+        "fengbao": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第33章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    },
+    {
+      "id": "zheng_mi_chang",
+      "name": "郑泌昌",
+      "faction": "地方执行",
+      "links": {
+        "hairei": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "hetao_cai": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "huzhongxian": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        },
+        "zhao_zhengji": {
+          "weight": 36,
+          "types": [
+            "co_occurrence"
+          ],
+          "co_occurrence_notes": [
+            "同场共现关系，出现于第7章"
+          ],
+          "co_count_hint": 1
+        }
+      }
+    }
+  ],
+  "symmetric_pairs": [
+    {
+      "from": "chang_boxi",
+      "to": "huzhongxian",
+      "from_name": "常伯熙",
+      "to_name": "胡宗宪",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chang_boxi",
+      "to": "ma_ningyuan",
+      "from_name": "常伯熙",
+      "to_name": "马宁远",
+      "weight": 61,
+      "types": [
+        "administrative"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "chang_boxi",
+      "to": "qijiguan",
+      "from_name": "常伯熙",
+      "to_name": "戚继光",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chang_boxi",
+      "to": "yansen",
+      "from_name": "常伯熙",
+      "to_name": "严嵩",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chang_boxi",
+      "to": "zhang_zhiliang",
+      "from_name": "常伯熙",
+      "to_name": "张知良",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chenhong",
+      "to": "fengbao",
+      "from_name": "陈洪",
+      "to_name": "冯保",
+      "weight": 73,
+      "types": [
+        "operational"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "chenhong",
+      "to": "gaogong",
+      "from_name": "陈洪",
+      "to_name": "高拱",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chenhong",
+      "to": "hairei",
+      "from_name": "陈洪",
+      "to_name": "海瑞",
+      "weight": 53,
+      "types": [
+        "institutional"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "chenhong",
+      "to": "huang_jin",
+      "from_name": "陈洪",
+      "to_name": "黄锦",
+      "weight": 64,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "chenhong",
+      "to": "jiajing",
+      "from_name": "陈洪",
+      "to_name": "嘉靖",
+      "weight": 68,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chenhong",
+      "to": "lisi_zhen",
+      "from_name": "陈洪",
+      "to_name": "李时珍",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chenhong",
+      "to": "lufang",
+      "from_name": "陈洪",
+      "to_name": "吕芳",
+      "weight": 84,
+      "types": [
+        "command_chain"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "chenhong",
+      "to": "neige",
+      "from_name": "陈洪",
+      "to_name": "内阁",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chenhong",
+      "to": "si_lijian",
+      "from_name": "陈洪",
+      "to_name": "司礼监",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chenhong",
+      "to": "xujie",
+      "from_name": "陈洪",
+      "to_name": "徐阶",
+      "weight": 90,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chenhong",
+      "to": "yan_shi",
+      "from_name": "陈洪",
+      "to_name": "严世蕃",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chenhong",
+      "to": "yang_jinshui",
+      "from_name": "陈洪",
+      "to_name": "杨金水",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chenhong",
+      "to": "yansen",
+      "from_name": "陈洪",
+      "to_name": "严嵩",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chenhong",
+      "to": "yaowang",
+      "from_name": "陈洪",
+      "to_name": "裕王朱载垕",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chenhong",
+      "to": "yuqiang",
+      "from_name": "陈洪",
+      "to_name": "周云逸",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chenhong",
+      "to": "zhang_juzheng",
+      "from_name": "陈洪",
+      "to_name": "张居正",
+      "weight": 60,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chenhong",
+      "to": "zhao_zhengji",
+      "from_name": "陈洪",
+      "to_name": "赵贞吉",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chunan_disaster",
+      "to": "fengbao",
+      "from_name": "淳安县灾民",
+      "to_name": "冯保",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chunan_disaster",
+      "to": "hairei",
+      "from_name": "淳安县灾民",
+      "to_name": "海瑞",
+      "weight": -36,
+      "types": [
+        "public_pressure"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "chunan_disaster",
+      "to": "shencheng",
+      "from_name": "淳安县灾民",
+      "to_name": "沈一石",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chunan_jun",
+      "to": "chunan_minbing",
+      "from_name": "淳安军",
+      "to_name": "淳安县民兵",
+      "weight": 57,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "chunan_jun",
+      "to": "chunan_yiyong",
+      "from_name": "淳安军",
+      "to_name": "淳安义勇",
+      "weight": 60,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "chunan_jun",
+      "to": "hairei",
+      "from_name": "淳安军",
+      "to_name": "海瑞",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chunan_jun",
+      "to": "huzhongxian",
+      "from_name": "淳安军",
+      "to_name": "胡宗宪",
+      "weight": 46,
+      "types": [
+        "security_support"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "chunan_jun",
+      "to": "qijiating",
+      "from_name": "淳安军",
+      "to_name": "齐大柱",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chunan_jun",
+      "to": "tian_yulu",
+      "from_name": "淳安军",
+      "to_name": "田有禄",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chunan_minbing",
+      "to": "hairei",
+      "from_name": "淳安县民兵",
+      "to_name": "海瑞",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chunan_minbing",
+      "to": "qijiguan",
+      "from_name": "淳安县民兵",
+      "to_name": "戚继光",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "chunan_minbing",
+      "to": "yang_jinshui",
+      "from_name": "淳安县民兵",
+      "to_name": "杨金水",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "fengbao",
+      "to": "gaohanwen",
+      "from_name": "冯保",
+      "to_name": "高翰文",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "fengbao",
+      "to": "hairei",
+      "from_name": "冯保",
+      "to_name": "海瑞",
+      "weight": 68,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "fengbao",
+      "to": "jiajing",
+      "from_name": "冯保",
+      "to_name": "嘉靖",
+      "weight": 70,
+      "types": [
+        "enforcement"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "fengbao",
+      "to": "lisi_zhen",
+      "from_name": "冯保",
+      "to_name": "李时珍",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "fengbao",
+      "to": "lufang",
+      "from_name": "冯保",
+      "to_name": "吕芳",
+      "weight": 86,
+      "types": [
+        "command_chain"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "fengbao",
+      "to": "qijiating",
+      "from_name": "冯保",
+      "to_name": "齐大柱",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "fengbao",
+      "to": "shencheng",
+      "from_name": "冯保",
+      "to_name": "沈一石",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "fengbao",
+      "to": "xujie",
+      "from_name": "冯保",
+      "to_name": "徐阶",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "fengbao",
+      "to": "yaowang",
+      "from_name": "冯保",
+      "to_name": "裕王朱载垕",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "fengbao",
+      "to": "yuqiang",
+      "from_name": "冯保",
+      "to_name": "周云逸",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "fengbao",
+      "to": "zhao_zhengji",
+      "from_name": "冯保",
+      "to_name": "赵贞吉",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaogong",
+      "to": "gaohanwen",
+      "from_name": "高拱",
+      "to_name": "高翰文",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaogong",
+      "to": "hairei",
+      "from_name": "高拱",
+      "to_name": "海瑞",
+      "weight": 82,
+      "types": [
+        "procedural"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "gaogong",
+      "to": "huang_jin",
+      "from_name": "高拱",
+      "to_name": "黄锦",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaogong",
+      "to": "huzhongxian",
+      "from_name": "高拱",
+      "to_name": "胡宗宪",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaogong",
+      "to": "jiajing",
+      "from_name": "高拱",
+      "to_name": "嘉靖",
+      "weight": 66,
+      "types": [
+        "institutional"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "gaogong",
+      "to": "luo_longwen",
+      "from_name": "高拱",
+      "to_name": "罗龙文",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaogong",
+      "to": "wang_yong",
+      "from_name": "高拱",
+      "to_name": "王用",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaogong",
+      "to": "wang_yong_xi",
+      "from_name": "高拱",
+      "to_name": "王用汲",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaogong",
+      "to": "xujie",
+      "from_name": "高拱",
+      "to_name": "徐阶",
+      "weight": 88,
+      "types": [
+        "administrative"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "gaogong",
+      "to": "yaowang",
+      "from_name": "高拱",
+      "to_name": "裕王朱载垕",
+      "weight": 64,
+      "types": [
+        "policy"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "gaogong",
+      "to": "zhang_juzheng",
+      "from_name": "高拱",
+      "to_name": "张居正",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaohanwen",
+      "to": "hairei",
+      "from_name": "高翰文",
+      "to_name": "海瑞",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaohanwen",
+      "to": "huzhongxian",
+      "from_name": "高翰文",
+      "to_name": "胡宗宪",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaohanwen",
+      "to": "qijiating",
+      "from_name": "高翰文",
+      "to_name": "齐大柱",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaohanwen",
+      "to": "qijiguan",
+      "from_name": "高翰文",
+      "to_name": "戚继光",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaohanwen",
+      "to": "tanglun",
+      "from_name": "高翰文",
+      "to_name": "谭纶",
+      "weight": 49,
+      "types": [
+        "operational"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "gaohanwen",
+      "to": "wang_yong",
+      "from_name": "高翰文",
+      "to_name": "王用",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaohanwen",
+      "to": "wang_yong_xi",
+      "from_name": "高翰文",
+      "to_name": "王用汲",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaohanwen",
+      "to": "yang_jinshui",
+      "from_name": "高翰文",
+      "to_name": "杨金水",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaohanwen",
+      "to": "yuqiang",
+      "from_name": "高翰文",
+      "to_name": "周云逸",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaohanwen",
+      "to": "zhang_juzheng",
+      "from_name": "高翰文",
+      "to_name": "张居正",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "gaohanwen",
+      "to": "zhang_zhiliang",
+      "from_name": "高翰文",
+      "to_name": "张知良",
+      "weight": 52,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "hairei",
+      "to": "hetao_cai",
+      "from_name": "海瑞",
+      "to_name": "何茂才",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "huang_jin",
+      "from_name": "海瑞",
+      "to_name": "黄锦",
+      "weight": 60,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "huzhongxian",
+      "from_name": "海瑞",
+      "to_name": "胡宗宪",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "jiajing",
+      "from_name": "海瑞",
+      "to_name": "嘉靖",
+      "weight": 58,
+      "types": [
+        "symbolic_tension"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "hairei",
+      "to": "liji",
+      "from_name": "海瑞",
+      "to_name": "李妃",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "lisi_zhen",
+      "from_name": "海瑞",
+      "to_name": "李时珍",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "lufang",
+      "from_name": "海瑞",
+      "to_name": "吕芳",
+      "weight": 72,
+      "types": [
+        "cross_pressure"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "hairei",
+      "to": "neige",
+      "from_name": "海瑞",
+      "to_name": "内阁",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "qijiating",
+      "from_name": "海瑞",
+      "to_name": "齐大柱",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "qijiguan",
+      "from_name": "海瑞",
+      "to_name": "戚继光",
+      "weight": 62,
+      "types": [
+        "security_coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "hairei",
+      "to": "sanci",
+      "from_name": "海瑞",
+      "to_name": "三法司",
+      "weight": 61,
+      "types": [
+        "judicial_pressure"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "hairei",
+      "to": "shencheng",
+      "from_name": "海瑞",
+      "to_name": "沈一石",
+      "weight": 75,
+      "types": [
+        "operational"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "hairei",
+      "to": "si_lijian",
+      "from_name": "海瑞",
+      "to_name": "司礼监",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "tanglun",
+      "from_name": "海瑞",
+      "to_name": "谭纶",
+      "weight": 63,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "hairei",
+      "to": "tian_yulu",
+      "from_name": "海瑞",
+      "to_name": "田有禄",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "tixingsi",
+      "from_name": "海瑞",
+      "to_name": "提刑司",
+      "weight": 54,
+      "types": [
+        "enforcement"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "hairei",
+      "to": "wang_yong",
+      "from_name": "海瑞",
+      "to_name": "王用",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "wang_yong_xi",
+      "from_name": "海瑞",
+      "to_name": "王用汲",
+      "weight": 62,
+      "types": [
+        "cross_pressure"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "hairei",
+      "to": "xujie",
+      "from_name": "海瑞",
+      "to_name": "徐阶",
+      "weight": 70,
+      "types": [
+        "procedural"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "hairei",
+      "to": "yan_shi",
+      "from_name": "海瑞",
+      "to_name": "严世蕃",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "yang_jinshui",
+      "from_name": "海瑞",
+      "to_name": "杨金水",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "yansen",
+      "from_name": "海瑞",
+      "to_name": "严嵩",
+      "weight": 58,
+      "types": [
+        "cross_pressure"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "hairei",
+      "to": "yaowang",
+      "from_name": "海瑞",
+      "to_name": "裕王朱载垕",
+      "weight": 61,
+      "types": [
+        "moral_alignment"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "hairei",
+      "to": "yuqiang",
+      "from_name": "海瑞",
+      "to_name": "周云逸",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "zhang_juzheng",
+      "from_name": "海瑞",
+      "to_name": "张居正",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "zhao_zhengji",
+      "from_name": "海瑞",
+      "to_name": "赵贞吉",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hairei",
+      "to": "zheng_mi_chang",
+      "from_name": "海瑞",
+      "to_name": "郑泌昌",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hetao_cai",
+      "to": "huzhongxian",
+      "from_name": "何茂才",
+      "to_name": "胡宗宪",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hetao_cai",
+      "to": "zhao_zhengji",
+      "from_name": "何茂才",
+      "to_name": "赵贞吉",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "hetao_cai",
+      "to": "zheng_mi_chang",
+      "from_name": "何茂才",
+      "to_name": "郑泌昌",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huang_jin",
+      "to": "jiajing",
+      "from_name": "黄锦",
+      "to_name": "嘉靖",
+      "weight": 67,
+      "types": [
+        "execution"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "huang_jin",
+      "to": "lufang",
+      "from_name": "黄锦",
+      "to_name": "吕芳",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huang_jin",
+      "to": "xujie",
+      "from_name": "黄锦",
+      "to_name": "徐阶",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huang_jin",
+      "to": "yan_shi",
+      "from_name": "黄锦",
+      "to_name": "严世蕃",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huang_jin",
+      "to": "yang_jinshui",
+      "from_name": "黄锦",
+      "to_name": "杨金水",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huang_jin",
+      "to": "yaowang",
+      "from_name": "黄锦",
+      "to_name": "裕王朱载垕",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huang_jin",
+      "to": "yuqiang",
+      "from_name": "黄锦",
+      "to_name": "周云逸",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huang_jin",
+      "to": "zhang_juzheng",
+      "from_name": "黄锦",
+      "to_name": "张居正",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huzhongxian",
+      "to": "jiajing",
+      "from_name": "胡宗宪",
+      "to_name": "嘉靖",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huzhongxian",
+      "to": "lufang",
+      "from_name": "胡宗宪",
+      "to_name": "吕芳",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huzhongxian",
+      "to": "luo_longwen",
+      "from_name": "胡宗宪",
+      "to_name": "罗龙文",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huzhongxian",
+      "to": "ma_ningyuan",
+      "from_name": "胡宗宪",
+      "to_name": "马宁远",
+      "weight": 58,
+      "types": [
+        "administrative"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "huzhongxian",
+      "to": "qijiating",
+      "from_name": "胡宗宪",
+      "to_name": "齐大柱",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huzhongxian",
+      "to": "qijiguan",
+      "from_name": "胡宗宪",
+      "to_name": "戚继光",
+      "weight": 60,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huzhongxian",
+      "to": "shencheng",
+      "from_name": "胡宗宪",
+      "to_name": "沈一石",
+      "weight": 57,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "huzhongxian",
+      "to": "tanglun",
+      "from_name": "胡宗宪",
+      "to_name": "谭纶",
+      "weight": 71,
+      "types": [
+        "administrative"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "huzhongxian",
+      "to": "yan_shi",
+      "from_name": "胡宗宪",
+      "to_name": "严世蕃",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huzhongxian",
+      "to": "yang_jinshui",
+      "from_name": "胡宗宪",
+      "to_name": "杨金水",
+      "weight": 55,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "huzhongxian",
+      "to": "yansen",
+      "from_name": "胡宗宪",
+      "to_name": "严嵩",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huzhongxian",
+      "to": "yaowang",
+      "from_name": "胡宗宪",
+      "to_name": "裕王朱载垕",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huzhongxian",
+      "to": "zhang_juzheng",
+      "from_name": "胡宗宪",
+      "to_name": "张居正",
+      "weight": 68,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "huzhongxian",
+      "to": "zhang_zhiliang",
+      "from_name": "胡宗宪",
+      "to_name": "张知良",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huzhongxian",
+      "to": "zhao_zhengji",
+      "from_name": "胡宗宪",
+      "to_name": "赵贞吉",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "huzhongxian",
+      "to": "zheng_mi_chang",
+      "from_name": "胡宗宪",
+      "to_name": "郑泌昌",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "jiajing",
+      "to": "liji",
+      "from_name": "嘉靖",
+      "to_name": "李妃",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "jiajing",
+      "to": "lisi_zhen",
+      "from_name": "嘉靖",
+      "to_name": "李时珍",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "jiajing",
+      "to": "lufang",
+      "from_name": "嘉靖",
+      "to_name": "吕芳",
+      "weight": 92,
+      "types": [
+        "trustful"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "jiajing",
+      "to": "neige",
+      "from_name": "嘉靖",
+      "to_name": "内阁",
+      "weight": 72,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "jiajing",
+      "to": "qijiating",
+      "from_name": "嘉靖",
+      "to_name": "齐大柱",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "jiajing",
+      "to": "qijiguan",
+      "from_name": "嘉靖",
+      "to_name": "戚继光",
+      "weight": 64,
+      "types": [
+        "military"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "jiajing",
+      "to": "sanci",
+      "from_name": "嘉靖",
+      "to_name": "三法司",
+      "weight": 70,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "jiajing",
+      "to": "tanglun",
+      "from_name": "嘉靖",
+      "to_name": "谭纶",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "jiajing",
+      "to": "tixingsi",
+      "from_name": "嘉靖",
+      "to_name": "提刑司",
+      "weight": 68,
+      "types": [
+        "command_chain"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "jiajing",
+      "to": "xujie",
+      "from_name": "嘉靖",
+      "to_name": "徐阶",
+      "weight": 66,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "jiajing",
+      "to": "yan_shi",
+      "from_name": "嘉靖",
+      "to_name": "严世蕃",
+      "weight": 76,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "jiajing",
+      "to": "yang_jinshui",
+      "from_name": "嘉靖",
+      "to_name": "杨金水",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "jiajing",
+      "to": "yansen",
+      "from_name": "嘉靖",
+      "to_name": "严嵩",
+      "weight": 88,
+      "types": [
+        "dominant"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "jiajing",
+      "to": "yaowang",
+      "from_name": "嘉靖",
+      "to_name": "裕王朱载垕",
+      "weight": 78,
+      "types": [
+        "succession"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "jiajing",
+      "to": "yuqiang",
+      "from_name": "嘉靖",
+      "to_name": "周云逸",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "jiajing",
+      "to": "zhang_juzheng",
+      "from_name": "嘉靖",
+      "to_name": "张居正",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "liji",
+      "to": "lisi_zhen",
+      "from_name": "李妃",
+      "to_name": "李时珍",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "liji",
+      "to": "yaowang",
+      "from_name": "李妃",
+      "to_name": "裕王朱载垕",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "lisi_zhen",
+      "to": "qijiguan",
+      "from_name": "李时珍",
+      "to_name": "戚继光",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "lisi_zhen",
+      "to": "tanglun",
+      "from_name": "李时珍",
+      "to_name": "谭纶",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "lisi_zhen",
+      "to": "yaowang",
+      "from_name": "李时珍",
+      "to_name": "裕王朱载垕",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "lufang",
+      "to": "qijiguan",
+      "from_name": "吕芳",
+      "to_name": "戚继光",
+      "weight": 52,
+      "types": [
+        "command_chain"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "lufang",
+      "to": "tanglun",
+      "from_name": "吕芳",
+      "to_name": "谭纶",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "lufang",
+      "to": "xujie",
+      "from_name": "吕芳",
+      "to_name": "徐阶",
+      "weight": 60,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "lufang",
+      "to": "yan_shi",
+      "from_name": "吕芳",
+      "to_name": "严世蕃",
+      "weight": 60,
+      "types": [
+        "political_pressure"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "lufang",
+      "to": "yang_jinshui",
+      "from_name": "吕芳",
+      "to_name": "杨金水",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "lufang",
+      "to": "yansen",
+      "from_name": "吕芳",
+      "to_name": "严嵩",
+      "weight": 60,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "lufang",
+      "to": "yaowang",
+      "from_name": "吕芳",
+      "to_name": "裕王朱载垕",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "lufang",
+      "to": "yuqiang",
+      "from_name": "吕芳",
+      "to_name": "周云逸",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "lufang",
+      "to": "zhang_juzheng",
+      "from_name": "吕芳",
+      "to_name": "张居正",
+      "weight": 60,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "luo_longwen",
+      "to": "xujie",
+      "from_name": "罗龙文",
+      "to_name": "徐阶",
+      "weight": 48,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "luo_longwen",
+      "to": "yaowang",
+      "from_name": "罗龙文",
+      "to_name": "裕王朱载垕",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "luo_longwen",
+      "to": "zhang_juzheng",
+      "from_name": "罗龙文",
+      "to_name": "张居正",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "ma_ningyuan",
+      "to": "qijiguan",
+      "from_name": "马宁远",
+      "to_name": "戚继光",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "ma_ningyuan",
+      "to": "yansen",
+      "from_name": "马宁远",
+      "to_name": "严嵩",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "ma_ningyuan",
+      "to": "zhang_zhiliang",
+      "from_name": "马宁远",
+      "to_name": "张知良",
+      "weight": 60,
+      "types": [
+        "administrative"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "neige",
+      "to": "si_lijian",
+      "from_name": "内阁",
+      "to_name": "司礼监",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "neige",
+      "to": "xujie",
+      "from_name": "内阁",
+      "to_name": "徐阶",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "qijiating",
+      "to": "qijiguan",
+      "from_name": "齐大柱",
+      "to_name": "戚继光",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "qijiating",
+      "to": "tanglun",
+      "from_name": "齐大柱",
+      "to_name": "谭纶",
+      "weight": 60,
+      "types": [
+        "operational"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "qijiating",
+      "to": "tian_yulu",
+      "from_name": "齐大柱",
+      "to_name": "田有禄",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "qijiating",
+      "to": "yuqiang",
+      "from_name": "齐大柱",
+      "to_name": "周云逸",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "qijiating",
+      "to": "zhang_juzheng",
+      "from_name": "齐大柱",
+      "to_name": "张居正",
+      "weight": 82,
+      "types": [
+        "military"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "qijiguan",
+      "to": "tanglun",
+      "from_name": "戚继光",
+      "to_name": "谭纶",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "qijiguan",
+      "to": "yang_jinshui",
+      "from_name": "戚继光",
+      "to_name": "杨金水",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "qijiguan",
+      "to": "yansen",
+      "from_name": "戚继光",
+      "to_name": "严嵩",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "qijiguan",
+      "to": "zhang_juzheng",
+      "from_name": "戚继光",
+      "to_name": "张居正",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "qijiguan",
+      "to": "zhang_zhiliang",
+      "from_name": "戚继光",
+      "to_name": "张知良",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "sanci",
+      "to": "tixingsi",
+      "from_name": "三法司",
+      "to_name": "提刑司",
+      "weight": 74,
+      "types": [
+        "workflow"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "sanci",
+      "to": "wang_yong_xi",
+      "from_name": "三法司",
+      "to_name": "王用汲",
+      "weight": 53,
+      "types": [
+        "procedural"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "shencheng",
+      "to": "tian_yulu",
+      "from_name": "沈一石",
+      "to_name": "田有禄",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "si_lijian",
+      "to": "xujie",
+      "from_name": "司礼监",
+      "to_name": "徐阶",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "tanglun",
+      "to": "xujie",
+      "from_name": "谭纶",
+      "to_name": "徐阶",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "tanglun",
+      "to": "yan_shi",
+      "from_name": "谭纶",
+      "to_name": "严世蕃",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "tanglun",
+      "to": "yang_jinshui",
+      "from_name": "谭纶",
+      "to_name": "杨金水",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "tanglun",
+      "to": "yansen",
+      "from_name": "谭纶",
+      "to_name": "严嵩",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "tanglun",
+      "to": "yaowang",
+      "from_name": "谭纶",
+      "to_name": "裕王朱载垕",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "tixingsi",
+      "to": "wang_yong",
+      "from_name": "提刑司",
+      "to_name": "王用",
+      "weight": 58,
+      "types": [
+        "procedural"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "wang_yong",
+      "to": "wang_yong_xi",
+      "from_name": "王用",
+      "to_name": "王用汲",
+      "weight": 90,
+      "types": [
+        "family"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "wang_yong",
+      "to": "yan_shi",
+      "from_name": "王用",
+      "to_name": "严世蕃",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "wang_yong_xi",
+      "to": "xujie",
+      "from_name": "王用汲",
+      "to_name": "徐阶",
+      "weight": 55,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "wang_yong_xi",
+      "to": "yan_shi",
+      "from_name": "王用汲",
+      "to_name": "严世蕃",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "xujie",
+      "to": "yan_shi",
+      "from_name": "徐阶",
+      "to_name": "严世蕃",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "xujie",
+      "to": "yang_jinshui",
+      "from_name": "徐阶",
+      "to_name": "杨金水",
+      "weight": 85,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "xujie",
+      "to": "yansen",
+      "from_name": "徐阶",
+      "to_name": "严嵩",
+      "weight": 44,
+      "types": [
+        "competition"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "xujie",
+      "to": "yaowang",
+      "from_name": "徐阶",
+      "to_name": "裕王朱载垕",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "xujie",
+      "to": "zhang_juzheng",
+      "from_name": "徐阶",
+      "to_name": "张居正",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "xujie",
+      "to": "zhao_zhengji",
+      "from_name": "徐阶",
+      "to_name": "赵贞吉",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "yan_shi",
+      "to": "yang_jinshui",
+      "from_name": "严世蕃",
+      "to_name": "杨金水",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "yan_shi",
+      "to": "yansen",
+      "from_name": "严世蕃",
+      "to_name": "严嵩",
+      "weight": 95,
+      "types": [
+        "family"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "yan_shi",
+      "to": "yaowang",
+      "from_name": "严世蕃",
+      "to_name": "裕王朱载垕",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "yan_shi",
+      "to": "yuqiang",
+      "from_name": "严世蕃",
+      "to_name": "周云逸",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "yan_shi",
+      "to": "zhang_juzheng",
+      "from_name": "严世蕃",
+      "to_name": "张居正",
+      "weight": 52,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "yang_jinshui",
+      "to": "yansen",
+      "from_name": "杨金水",
+      "to_name": "严嵩",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "yang_jinshui",
+      "to": "zhang_juzheng",
+      "from_name": "杨金水",
+      "to_name": "张居正",
+      "weight": 56,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "yang_jinshui",
+      "to": "zhao_zhengji",
+      "from_name": "杨金水",
+      "to_name": "赵贞吉",
+      "weight": 38,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "yansen",
+      "to": "yuqiang",
+      "from_name": "严嵩",
+      "to_name": "周云逸",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "yansen",
+      "to": "zhang_juzheng",
+      "from_name": "严嵩",
+      "to_name": "张居正",
+      "weight": 44,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "yansen",
+      "to": "zhang_zhiliang",
+      "from_name": "严嵩",
+      "to_name": "张知良",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "yansen",
+      "to": "zhao_zhengji",
+      "from_name": "严嵩",
+      "to_name": "赵贞吉",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    },
+    {
+      "from": "yaowang",
+      "to": "zhang_juzheng",
+      "from_name": "裕王朱载垕",
+      "to_name": "张居正",
+      "weight": 52,
+      "types": [
+        "cross_pressure"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "zhang_juzheng",
+      "to": "zhao_zhengji",
+      "from_name": "张居正",
+      "to_name": "赵贞吉",
+      "weight": 63,
+      "types": [
+        "coordination"
+      ],
+      "edge_count": 0
+    },
+    {
+      "from": "zhao_zhengji",
+      "to": "zheng_mi_chang",
+      "from_name": "赵贞吉",
+      "to_name": "郑泌昌",
+      "weight": 36,
+      "types": [
+        "co_occurrence"
+      ],
+      "edge_count": 1
+    }
+  ]
+}

@@ -1,0 +1,683 @@
+{
+  "meta": {
+    "title": "《大明王朝1566》事实型世界观SKU（逐章重建版）",
+    "source_scope": "基于《大明王朝1566：全2册》全书逐段提取",
+    "core_setting": {
+      "dynasty": "明",
+      "reign": "嘉靖后期至隆庆初",
+      "start_year": "嘉靖四十年（1555）",
+      "end_year": "嘉靖四十五年冬（1567）",
+      "capital": "北京（京师）",
+      "secondary_capital": "南京",
+      "state_type": "皇权主导下的官僚帝国",
+      "core_tension": "财政亏空、党争撕裂、边防压力与皇权合法性重构"
+    }
+  },
+  "factSKU": {
+  "personnel": [
+      {
+        "id": "jiajing",
+        "name": "嘉靖",
+        "role": "皇帝",
+        "rank": "一品",
+        "office": "皇帝",
+        "faction": "皇权核心",
+        "traits": ["高压节制", "重仪式秩序", "善于以程序化施压"],
+        "goals": ["维持君权连续性", "把控财政与军务关键决策", "降低政局外泄风险"],
+        "constraints": ["晚年健康下滑", "依赖内廷与中下层秩序节点", "难以承受持续公开失误"]
+      },
+      {
+        "id": "yaowang",
+        "name": "裕王朱载垕",
+        "role": "储君",
+        "rank": "王爵",
+        "office": "太子",
+        "faction": "皇室继承轴",
+        "traits": ["观望中的仲裁者", "偏向制度修复", "善于平衡人事"],
+        "goals": ["为交接保序", "避免继位之初政局崩坏", "建立可执行财政秩序"],
+        "constraints": ["继承尚未完全合法化", "需在清流与内廷间择位", "缺少独立军权"]
+      },
+      {
+        "id": "yansen",
+        "name": "严嵩",
+        "role": "首辅",
+        "rank": "一品",
+        "office": "内阁首辅",
+        "faction": "严党",
+        "traits": ["擅长权重重分配", "流程导向", "强调执行一致性"],
+        "goals": ["维持议政主导地位", "压缩清流突破口", "让财务与军务分歧不失控"],
+        "constraints": ["家族与门生集团易外部反噬", "账面失准会直接触发清算", "官场议价成本上升"]
+      },
+      {
+        "id": "yan_shi",
+        "name": "严世蕃",
+        "role": "次辅",
+        "rank": "一品",
+        "office": "内阁阁员",
+        "faction": "严党",
+        "traits": ["高强度行政控制", "善用程序与辞令", "对手记忆强"],
+        "goals": ["保住严党制度利益", "在财政听审中守住话语", "遏制地方替代性改革"],
+        "constraints": ["反对势力将其人格化", "决策失败会连坐", "越权易被界定为擅权"]
+      },
+      {
+        "id": "xujie",
+        "name": "徐阶",
+        "role": "次辅",
+        "rank": "一品",
+        "office": "内阁次辅",
+        "faction": "清流-实务派",
+        "traits": ["技术性治理", "偏重文书秩序", "抗压能力高"],
+        "goals": ["修补预算口径", "给制度留出口子", "在党争中降低失序"],
+        "constraints": ["易被双重身份夹击", "改革节奏与皇权节奏难同步"]
+      },
+      {
+        "id": "gaogong",
+        "name": "高拱",
+        "role": "翰林/枢机",
+        "rank": "二品",
+        "office": "户部与内阁间协作",
+        "faction": "清流-实务派",
+        "traits": ["账目拆解能力", "重视应急赈灾"],
+        "goals": ["以书卷化方式减缓政治摩擦", "把灾区需求可视化"],
+        "constraints": ["缺少独立军权", "改革成果易被政治定性为反对"]
+      },
+      {
+        "id": "zhang_juzheng",
+        "name": "张居正",
+        "role": "兵部/户部议政",
+        "rank": "二品",
+        "office": "兵部堂官与财政协调官",
+        "faction": "清流-实务改革",
+        "traits": ["以结果为先", "强调数据闭环", "可承担高压任务"],
+        "goals": ["重建军饷与军储", "把灾后账务拉回可执行状态", "分流朝廷高压中的财务冲突"],
+        "constraints": ["短期阻力高", "需要贵族与内阁双授权", "执行端难以同步"]
+      },
+      {
+        "id": "lufang",
+        "name": "吕芳",
+        "role": "司礼监掌印太监",
+        "rank": "高位内廷",
+        "office": "司礼监",
+        "faction": "内廷节点",
+        "traits": ["流程转换枢纽", "能操控场景节奏", "对边界事项警觉"],
+        "goals": ["维护皇权场域秩序", "把内外奏书在内廷口径统一", "减少朝堂冲击波"],
+        "constraints": ["一旦错算最易入罪", "执行细节可被清算", "难以长期背书高风险决策"]
+      },
+      {
+        "id": "fengbao",
+        "name": "冯保",
+        "role": "东厂提督太监",
+        "rank": "内廷高级",
+        "office": "东厂",
+        "faction": "内廷执法",
+        "traits": ["执行力强", "信息回路清晰", "保留人情缓冲"],
+        "goals": ["执行皇意与诏令", "在危机点提供行动支撑"],
+        "constraints": ["执行后处于舆论锋口", "对诏狱程序依赖皇命", "无法长期替代制度改革"]
+      },
+      {
+        "id": "si_lijian",
+        "name": "司礼监",
+        "role": "礼仪调度与文书中枢",
+        "rank": "内廷枢机",
+        "office": "司礼监",
+        "faction": "内廷节点",
+        "traits": ["流程协同强", "善于将军令转化为现场动作", "能统一文牍-执行口径"],
+        "goals": ["减少中央命令落地误差", "稳住执行节奏与场域秩序"],
+        "constraints": ["边界模糊易被权力竞争内卷", "错一拍易牵连大员"]
+      },
+      {
+        "id": "neige",
+        "name": "内阁",
+        "role": "中央议政机构",
+        "rank": "高位枢纽",
+        "office": "内阁衙门",
+        "faction": "皇权核心",
+        "traits": ["制度编排强", "会商节奏意识高", "对文书归口有绝对先后性要求"],
+        "goals": ["让政务议程可执行", "把财务、军务、司法窗口统一到可控节奏"],
+        "constraints": ["任何一环失配都会放大党争成本", "在舆论与实务之间常被同时要求表态"]
+      },
+      {
+        "id": "hairei",
+        "name": "海瑞",
+        "role": "户部主事（后转户部）",
+        "rank": "六品",
+        "office": "户部",
+        "faction": "清流/言官",
+        "traits": ["道德硬核", "账本意识强", "临场威慑强"],
+        "goals": ["用可核实数字约束权力", "保民生不受失序吞噬", "限制军政与财务挪用"],
+        "constraints": ["缺少强部直属军权", "高频被定为‘离经’", "生存成本高"]
+      },
+      {
+        "id": "qijiating",
+        "name": "齐大柱",
+        "role": "知县下属/军功承接者（事件核心）",
+        "rank": "地方军职",
+        "office": "兵勇参与者",
+        "faction": "军功网络",
+        "traits": ["有军功资本", "可被动员为诉讼突破口", "关系张力高"],
+        "goals": ["保住军功名誉", "避免牵连亲属与官场关系"],
+        "constraints": ["军功可被抹去", "审讯与报恩风险并行"]
+      },
+      {
+        "id": "huzhongxian",
+        "name": "胡宗宪",
+        "role": "巡抚",
+        "rank": "二品",
+        "office": "南直隶/地方巡抚",
+        "faction": "地方执行线",
+        "traits": ["重视风险预判", "对军政和民间连锁反应敏感"],
+        "goals": ["防止淳安社会性崩解", "保住地方军供给", "保住个人与制度信誉"],
+        "constraints": ["被党争标签化", "一旦被撤，局面立即失去缓冲" ]
+      },
+      {
+        "id": "tanglun",
+        "name": "谭纶",
+        "role": "巡抚/都察巡审相关",
+        "rank": "二品",
+        "office": "监察与协同执行",
+        "faction": "地方中枢",
+        "traits": ["灵活组织关系", "会同处理敏感案件"],
+        "goals": ["通过程序修复军政事故", "在党争中保留可回身空间"],
+        "constraints": ["既要负责军民，又要承担政治代价"]
+      },
+      {
+        "id": "yang_jinshui",
+        "name": "杨金水",
+        "role": "内阁枢纽/文书负责人",
+        "rank": "二品",
+        "office": "内阁文牍",
+        "faction": "清流行政线",
+        "traits": ["会审文书强", "能在内阁中协调信息"],
+        "goals": ["维持文书连续性", "把军需与财政衔接住"],
+        "constraints": ["会审压力下常陷入立场误判", "需快速在多方命令间穿针"]
+      },
+      {
+        "id": "chenhong",
+        "name": "陈洪",
+        "role": "司礼监秉笔/执行协调",
+        "rank": "内廷高位",
+        "office": "司礼监秉笔",
+        "faction": "内廷线",
+        "traits": ["执行命令快", "擅长调度提刑与镇抚司", "对节奏敏感"],
+        "goals": ["把诏令变为可执行动作", "维持内廷执行信誉"],
+        "constraints": ["文书错位会引发连坐", "过度执行与过慢皆被怀疑"]
+      },
+      {
+        "id": "yuqiang",
+        "name": "周云逸",
+        "role": "钦天监监正",
+        "rank": "官僚技术线",
+        "office": "钦天监",
+        "faction": "御前技术服务",
+        "traits": ["谨慎记录天文与时辰", "对程序时限敏感"],
+        "goals": ["保证时辰、礼制不被乱用", "保全技术可靠性"],
+        "constraints": ["天象解读常被政治化"]
+      },
+      {
+        "id": "lisi_zhen",
+        "name": "李时珍",
+        "role": "学术文士/顾问",
+        "rank": "七品以上文士",
+        "office": "翰林相关",
+        "faction": "清流咨询",
+        "traits": ["修辞与义理表达强", "擅于政治辩辞重写"],
+        "goals": ["在辩论中重建道德秩序", "为清议提供文本支撑"],
+        "constraints": ["言论常被反向扣帽"]
+      },
+      {
+        "id": "shencheng",
+        "name": "沈一石",
+        "role": "织造与商贸枢纽人",
+        "rank": "商户",
+        "office": "织造局合作方",
+        "faction": "商贸节点",
+        "traits": ["账面与仓储理解强", "擅长跨部门斡旋"],
+        "goals": ["通过买粮和织造维系贸易链", "在政策摇摆中保留生意并控制风险"],
+        "constraints": ["易被政治争斗定义为推诿或掩护" ]
+      },
+      {
+        "id": "ma_ningyuan",
+        "name": "马宁远",
+        "role": "总督辖区知府",
+        "rank": "三品",
+        "office": "浙江知府（执行改稻为桑）",
+        "faction": "严党",
+        "traits": ["推进硬执行", "擅用武力镇压", "对地方反馈耐受低"],
+        "goals": ["确保改稻为桑执行不断线", "压制基层反弹与聚众对抗"],
+        "constraints": ["地方灾荒与民怨抬升", "文书追责可反噬个人"]
+      },
+      {
+        "id": "chang_boxi",
+        "name": "常伯熙",
+        "role": "知县",
+        "rank": "五品",
+        "office": "淳安县知县",
+        "faction": "地方执行",
+        "traits": ["乡政执行导向", "对命令合规性敏感"],
+        "goals": ["稳定乡镇征发秩序", "控制失序情绪扩散"],
+        "constraints": ["乡里财政与灾情双重压力", "上级压力与基层抗议同在"]
+      },
+      {
+        "id": "zhang_zhiliang",
+        "name": "张知良",
+        "role": "知县",
+        "rank": "五品",
+        "office": "建德知县",
+        "faction": "地方执行",
+        "traits": ["执行链条执行者", "容易在文书口径中失焦"],
+        "goals": ["完成征发、募赋与治安任务", "维持县域政治平衡"],
+        "constraints": ["中央压力变化快", "粮源与民怨易连锁失控"]
+      },
+      {
+        "id": "gaohanwen",
+        "name": "高翰文",
+        "role": "地方官员",
+        "rank": "五品",
+        "office": "淳安军赋与民政衔接",
+        "faction": "地方执行",
+        "traits": ["军政对接强", "会讲辩词"],
+        "goals": ["协调军政与地方民生", "争取执行窗口"],
+        "constraints": ["容易被卷入军功、军需与言官冲突"]
+      },
+      {
+        "id": "luo_longwen",
+        "name": "罗龙文",
+        "role": "翰林学士",
+        "rank": "二品",
+        "office": "翰林/内阁",
+        "faction": "清流/实务派",
+        "traits": ["文案转译快", "在危机中偏好妥协式折中"],
+        "goals": ["把分歧转译为行政可执行建议", "保住会商连续性"],
+        "constraints": ["党争框架下易遭扣帽", "缺失强军背景"]
+      },
+      {
+        "id": "zhao_zhengji",
+        "name": "赵贞吉",
+        "role": "户部军粮主事",
+        "rank": "五品",
+        "office": "户部",
+        "faction": "清流/实务派",
+        "traits": ["军粮调配快", "处理危机节点能力强"],
+        "goals": ["保障军粮输送", "在灾荒期开辟临时仓道"],
+        "constraints": ["军需与赈灾窗口并发冲突", "账册差错成本高"]
+      },
+      {
+        "id": "tian_yulu",
+        "name": "田有禄",
+        "role": "县丞",
+        "rank": "五品",
+        "office": "淳安衙署",
+        "faction": "地方执行",
+        "traits": ["基层文书/刑名执行者", "响应上级命令快"],
+        "goals": ["压住县衙现场秩序", "把问供流程标准化"],
+        "constraints": ["现场法律风险集中", "易承担人命和治安连带责任"]
+      },
+      {
+        "id": "qijiguan",
+        "name": "戚继光",
+        "role": "将领",
+        "rank": "二品",
+        "office": "兵部/沿海防务",
+        "faction": "军政线",
+        "traits": ["军纪观念强", "擅长整合沿海兵力", "对边防窗口与后勤同步敏感"],
+        "goals": ["稳住海防主力", "避免兵饷拖延导致军纪失守", "把反倭与内政压力分离"],
+        "constraints": ["兵站预算波动高", "边防压力会挤压地方治理资源", "中央账目与前线真实需给常常错位"]
+      },
+      {
+        "id": "huang_jin",
+        "name": "黄锦",
+        "role": "内廷秉笔",
+        "rank": "内廷高位",
+        "office": "司礼监/内廷执行链",
+        "faction": "内廷节点",
+        "traits": ["擅长窗口调度", "时限执行意识强", "可在法理叙事中快速切换行动位点"],
+        "goals": ["压缩执行时滞", "在危机时提供可追溯执行口径", "保持皇权面子与秩序同步"],
+        "constraints": ["时辰错判会引发反噬", "过度强硬易造成民间恐惧", "需同时抑制内外舆情"]
+      },
+      {
+        "id": "liji",
+        "name": "李妃",
+        "role": "后妃",
+        "rank": "皇室亲属",
+        "office": "内廷",
+        "faction": "皇权核心",
+        "traits": ["善于弥合面子与内府压力", "擅引入家庭伦理解释", "可影响皇子与太子情绪预期"],
+        "goals": ["稳定皇室对外叙事", "在危机期减少皇帝人格受损", "为承继期争取舆情缓冲"],
+        "constraints": ["个人影响易受政治派系工具化", "无法直接抵消制度性财政压力"]
+      },
+      {
+        "id": "wang_yong",
+        "name": "王用",
+        "role": "御史",
+        "rank": "五品",
+        "office": "都察院",
+        "faction": "法理审议线",
+        "traits": ["程序纪律感强", "擅用法条压制对方失措", "对延误与拖延反应敏感"],
+        "goals": ["推动法理节点前置", "保留清议压力道德正当性", "在审议中固定问责边界"],
+        "constraints": ["高压环境下可被贴标签", "对上层反制路径估算有限", "被迫时难有实操执行权"]
+      },
+      {
+        "id": "wang_yong_xi",
+        "name": "王用汲",
+        "role": "御史",
+        "rank": "五品",
+        "office": "都察院",
+        "faction": "法理审议线",
+        "traits": ["文本解读强", "会同会场节奏", "擅于把口径转为议题工具"],
+        "goals": ["抓住关键时点推动程序修复", "提高审理可追责性", "减少行政口径借口"],
+        "constraints": ["在高压局面易被边缘化", "对军需与民生冲突缺乏弹性"]
+      },
+      {
+        "id": "hetao_cai",
+        "name": "何茂才",
+        "role": "地方军政衔接者",
+        "rank": "五品",
+        "office": "淳安基层行政端",
+        "faction": "地方执行",
+        "traits": ["执行链中枢", "抗风险经验偏强", "熟悉县域文书与军需摩擦"],
+        "goals": ["防止地方失序向上层反噬", "保持兵农秩序可控", "保住替代性责任缓冲"],
+        "constraints": ["更替后责任常被重写", "文书追责窗口窄", "同一事件参与人被异化风险高"]
+      },
+      {
+        "id": "zheng_mi_chang",
+        "name": "郑泌昌",
+        "role": "地方官员",
+        "rank": "五品",
+        "office": "县级替代执行端",
+        "faction": "地方执行",
+        "traits": ["换档接续快", "应急处置偏行政", "对上层命令高度敏感"],
+        "goals": ["降低更替带来的执行真空", "防止连带问责扩大", "在政治波动中保位"],
+        "constraints": ["任命短期化导致权威不足", "地方事件可快速失控", "容易被党争框架重定义"]
+      },
+      {
+        "id": "sanci",
+        "name": "三法司",
+        "role": "司法联合机构",
+        "rank": "联合审判机构",
+        "office": "联合会审体系",
+        "faction": "法理审议线",
+        "traits": ["会同定罪", "口径统一", "跨部门追责衔接"],
+        "goals": ["提高定罪与处置一致性", "控制程序时序与可追溯性", "降低并行裁决摩擦"],
+        "constraints": ["处理时滞放大政治风险", "高压环境下易被工具化", "口径误差会直接触发逆转"]
+      },
+      {
+        "id": "tixingsi",
+        "name": "提刑司",
+        "role": "司法执行机构",
+        "rank": "司法执行",
+        "office": "调查押解与移送",
+        "faction": "法理审议线",
+        "traits": ["会审前置筛查", "衔接问责流程", "快速执行压力高"],
+        "goals": ["确保移送与处置链路清晰", "在时限节点内推进程序", "减少审理失焦与反噬"],
+        "constraints": ["文书不清会导致回退", "时辰约束明显", "财政压力可间接拖慢执行"]
+      },
+      {
+        "id": "chunan_yiyong",
+        "name": "淳安义勇",
+        "role": "地方武装群体",
+        "rank": "地方编制",
+        "office": "淳安县民兵联动体系",
+        "faction": "地方执行",
+        "traits": ["征募速度快", "纪律稳定性波动", "灾荒与征发压力下参与执行"],
+        "goals": ["维持地方秩序", "协助征发与治安", "降低外部兵力占用"],
+        "constraints": ["情绪传导快", "军需短缺导致退缩"]
+      },
+      {
+        "id": "chunan_jun",
+        "name": "淳安军",
+        "role": "地区军力",
+        "rank": "地方军职",
+        "office": "淳安驻军",
+        "faction": "军政线",
+        "traits": ["镇场能力强", "军需依赖高", "受财政波动影响大"],
+        "goals": ["维持边地秩序", "支持征发执行", "保障军需通道安全"],
+        "constraints": ["薪饷延误导致纪律风险", "军令与文书脱节时成本上升"]
+      },
+      {
+        "id": "chunan_minbing",
+        "name": "淳安县民兵",
+        "role": "地方武装群体",
+        "rank": "地方征调",
+        "office": "地方征调民兵体系",
+        "faction": "地方执行",
+        "traits": ["动员速度快", "军政边界模糊", "与本地灾情同步紧密"],
+        "goals": ["补足兵力缺口", "保障局部治安", "减少征发阻滞"],
+        "constraints": ["组织持续性弱", "补贴与军粮压力高"]
+      },
+      {
+        "id": "chunan_disaster",
+        "name": "淳安县灾民",
+        "role": "受灾群体",
+        "rank": "群体",
+        "office": "淳安县城乡",
+        "faction": "地方执行",
+        "traits": ["反馈快速", "生计压力直接", "易触发舆情扩散"],
+        "goals": ["争取赈济", "降低征发过载", "恢复生产秩序"],
+        "constraints": ["饥荒期易聚集抗议", "易被卷入政争议程"]
+      },
+      {
+        "id": "chunan_local_gov",
+        "name": "淳安地方官",
+        "role": "地方治理网络",
+        "rank": "地方编制",
+        "office": "淳安府县行政链",
+        "faction": "地方执行",
+        "traits": ["任务转达快", "压力集中", "连坐风险高"],
+        "goals": ["平衡军需与民生", "减少县域失序", "稳住上承下达链路"],
+        "constraints": ["替代性问责高", "政局变化快"]
+      },
+      {
+        "id": "chunan_caoyi",
+        "name": "淳安差役",
+        "role": "基层执行群体",
+        "rank": "基层编制",
+        "office": "淳安县差役体系",
+        "faction": "地方执行",
+        "traits": ["低层命令执行力", "账册留痕不足", "任务边界可扩散"],
+        "goals": ["按令完成现场任务", "减少个人连坐", "保住基本生计"],
+        "constraints": ["上层政策翻修频繁", "口头指令与文书不一致"]
+      },
+      {
+        "id": "xian_yasuo",
+        "name": "知县衙署",
+        "role": "基层行政场域",
+        "rank": "地方程序节点",
+        "office": "县衙执行机关",
+        "faction": "地方执行",
+        "traits": ["问供与文书并行", "承压极高", "对现场秩序直接影响"],
+        "goals": ["维持衙门秩序", "压平短期冲突", "把现场转为可审计记录"],
+        "constraints": ["法理与军务窗口冲突", "编制有限"]
+      }
+    ],
+    "offices": [
+      { "office": "皇帝", "rank": "最高权威", "influence": "生杀予夺、最终裁决与命令合法化" },
+      { "office": "内阁首辅", "rank": "一品", "influence": "拟奏、分解案由、联络六部" },
+      { "office": "次辅/内阁成员", "rank": "一品", "influence": "协调各部口径、推动议题落地" },
+      { "office": "户部尚书/堂官", "rank": "二品", "influence": "国库入账、军饷、赈灾、税银转移" },
+      { "office": "兵部", "rank": "二品", "influence": "军器、饷银、征发和军功评定" },
+      { "office": "工部", "rank": "二品", "influence": "工事、运转、军需设施支持" },
+      { "office": "通政司", "rank": "三品", "influence": "文书流转、奏牍归档" },
+      { "office": "都察院", "rank": "三品", "influence": "督察弹劾、纠察地方与文书合规" },
+      { "office": "司礼监", "rank": "高位内廷", "influence": "御前礼仪、信息中转、诏令传达与执行节点" },
+      { "office": "东厂/提刑", "rank": "军政执行", "influence": "押解、审讯、场景性威慑执行" },
+      { "office": "镇抚司", "rank": "司法执行", "influence": "大要会同后执行打击与审罚" },
+      { "office": "巡抚", "rank": "二品", "influence": "地方军民合一、税赋与治安一体化" },
+      { "office": "知府/知县", "rank": "二三品", "influence": "落地征税、征发、基层秩序" }
+    ],
+    "fiscal": {
+      "key_figures": {
+        "two_capitals_revenue": 4536700,
+        "budget_approved_initial": 3980000,
+        "actual_spending": 5380000,
+        "calculated_deficit": 1400000,
+        "measurement_unit": "万两银子"
+      },
+      "notes": [
+        "亏空在御前每轮听审中反复公开，形成政局再分配的主导变量。",
+        "军饷、赈灾、丝绸作坊订单和工部运维是最易互相吞没的四类支出。",
+        "边贸、海运与军工单据一旦错配，短期可“补上账”，长期会放大政治信誉断裂。"
+      ],
+      "sample_items": [
+        {
+          "item": "改稻为桑补贴与监督",
+          "estimated_gain_if_controlled": "亩产结构重排提升中长期税基",
+          "systemic_risk": "未配套赈灾与借贷会触发停工和抗拒"
+        },
+        {
+          "item": "三十余舰海防体系建设",
+          "stated_cost": "约三百多万两",
+          "systemic_risk": "军需与商运复用时账目不透明且易生挪用"
+        },
+        {
+          "item": "赈灾借粮机制",
+          "mechanism": "通州-沿江-灾县链路按时限回流",
+          "risk": "地方未还时会转入税征压力"
+        },
+        {
+          "item": "淳安修冶与堤防",
+          "risk": "工程征发与军役混用导致民生断炊",
+          "mitigation": "以审计口径替代口头承诺"
+        }
+      ]
+    },
+    "campaigns": [
+      {
+        "id": "snow_ritual_crisis",
+        "name": "雪象政治风险与御前节律",
+        "type": "政治稳定",
+        "fronts": ["朝廷合法性", "内阁-内廷关系", "舆论情绪"],
+        "outcome": "强化会场节奏作为权威来源，但也把财务风险推向公开化。"
+      },
+      {
+        "id": "finance_audit",
+        "name": "年度财政听审与批红",
+        "type": "财务治理",
+        "fronts": ["户部复核", "六部入账", "司礼监会签"],
+        "outcome": "形成了超支可见化与责任分担竞争，催生连锁清算。"
+      },
+      {
+        "id": "sann_reform",
+        "name": "改稻为桑推行与淳安爆点",
+        "type": "结构改革",
+        "fronts": ["征发口径", "民生承压", "地方治理成本"],
+        "outcome": "既有财政预期，又生成长期社会摩擦和党争工具。"
+      },
+      {
+        "id": "eastern_front",
+        "name": "东南海防与商贸重配",
+        "type": "军事与经济联动",
+        "fronts": ["倭寇压力", "军需供给", "海运商路"],
+        "outcome": "未形成完整双账时，短期战争胜负依赖临时征拨。"
+      },
+      {
+        "id": "judicial_pressure",
+        "name": "诏狱会审与淹奏机制",
+        "type": "司法政治",
+        "fronts": ["三法司会审", "东厂执行", "内廷宣示"],
+        "outcome": "以程序延迟、限时审限与示范性处置，重构言官生死。"
+      },
+      {
+        "id": "transition",
+        "name": "皇权交替与制度修复窗口",
+        "type": "继承治理",
+        "fronts": ["皇室过渡", "旧案清算", "财政缓解承诺"],
+        "outcome": "形成以赦免与还田为标志的过渡性修复起点。"
+      }
+    ],
+    "battleCampaigns": [
+      {
+        "id": "anti_wokou_series",
+        "name": "东南抗倭与沿海军运保供",
+        "period": "嘉靖三十九年至四十年",
+        "location": "浙江沿海与沿江军港",
+        "actors": ["戚继光", "地方征发体系", "户部军需组"],
+        "outcome": "军需常态化优先后，军粮与地方粮道长期受压，形成财政挤兑。",
+        "tactics": ["海军轮换部署", "军需分级优先", "海运线路标识与护航"]
+      },
+      {
+        "id": "hydraulic_risk_chain",
+        "name": "淳安治水与改稻试验失衡",
+        "period": "嘉靖三十九年",
+        "location": "新安江流域/淳安",
+        "actors": ["地方官僚", "淳安户口系统", "军政输送节点"],
+        "outcome": "堤防与征发矛盾并行后，灾区与军用口径发生失衡，触发问责链条。",
+        "tactics": ["堤防修复", "借粮缓冲", "征发缓停"]
+      },
+      {
+        "id": "imperial_trial_pressure",
+        "name": "诏狱会审压力链",
+        "period": "嘉靖四十年前后",
+        "location": "北镇抚司、诏狱、大内",
+        "actors": ["嘉靖", "内廷", "三法司", "言官群体"],
+        "outcome": "以时辰与奏疏节奏为关键变量进行压迫，最终以赦免修复社会秩序。",
+        "tactics": ["时限传旨", "先立威后复位", "会审口径统一"]
+      }
+    ],
+    "locations": [
+      { "name": "北京", "type": "政务中枢", "role": "御前程序与诏令执行" },
+      { "name": "南京", "type": "留都与工农业节点", "role": "军需与纺织资源协调" },
+      { "name": "淳安", "type": "高风险县域", "role": "改稻为桑、赈灾与军征发核心试验场" },
+      { "name": "新安江流域", "type": "水利-农业", "role": "堤防、灾荒与征收压力焦点" },
+      { "name": "浙江沿海", "type": "防务与贸易", "role": "倭患、军需和海运交叉点" },
+      { "name": "辽东及北边", "type": "边塞", "role": "军饷与谈判压力来源" },
+      { "name": "西苑", "type": "御前会场", "role": "决策节奏与礼制权威场" }
+    ],
+    "chapterChronicle": [
+      { "chapter": 1, "title": "第一章", "line_start": 19, "line_end": 398, "line_count": 380, "phase": "雪象危机与御前定盘", "dominant_themes": ["财政与预算", "宫廷礼制", "政治合法性", "程序权力"], "core_characters": ["嘉靖", "严嵩", "严世蕃", "吕芳", "周云逸"], "critical_events": ["雪象预期与祈请", "御前财政听审前置", "内阁-司礼监归责拉锯", "官场斋戒与禁令执行"], "risk_tags": ["合法性", "财务", "党争"] },
+      { "chapter": 2, "title": "第二章", "line_start": 399, "line_end": 772, "line_count": 374, "phase": "改稻为桑推进与基层挤压", "dominant_themes": ["财政与预算", "军务", "民生", "地方执行"], "core_characters": ["胡宗宪", "马宁远", "常伯熙", "张知良", "戚继光", "严嵩"], "critical_events": ["淳安新安江沿岸征发", "新安江堤防阻塞", "军民对抗", "改稻为桑冲突扩大"], "risk_tags": ["军务", "民生", "财政"] },
+      { "chapter": 3, "title": "第三章", "line_start": 773, "line_end": 1170, "line_count": 398, "phase": "反对者被边缘化的开端", "dominant_themes": ["法理", "财政", "军务", "党争"], "core_characters": ["胡宗宪", "严世蕃", "谭纶", "杨金水", "严嵩"], "critical_events": ["内阁驳疏", "胡宗宪提交延缓请求", "征发后果预警", "中央干预语气升级"], "risk_tags": ["财政", "党争", "民生"] },
+      { "chapter": 4, "title": "第四章", "line_start": 1171, "line_end": 1562, "line_count": 392, "phase": "地方危机与官场对抗", "dominant_themes": ["财政", "法理", "军务", "地方稳定"], "core_characters": ["胡宗宪", "严嵩", "严世蕃", "杨金水", "吕芳"], "critical_events": ["延期请求与驳回", "淳安改种时间线硬化", "农收断裂风险公开化", "地方官请求粮贷"], "risk_tags": ["财政", "法理", "军务"] },
+      { "chapter": 5, "title": "第五章", "line_start": 1563, "line_end": 1923, "line_count": 361, "phase": "执行责任窗口", "dominant_themes": ["党争", "财政", "军务", "执行", "民生"], "core_characters": ["高拱", "罗龙文", "张居正", "胡宗宪", "裕王"], "critical_events": ["新任人员誓约", "高拱与张居正协调", "淳安执行边界商议", "以限期绑定政策"], "risk_tags": ["财政", "军务", "党争"] },
+      { "chapter": 6, "title": "第六章", "line_start": 1924, "line_end": 2422, "line_count": 499, "phase": "县域问责化", "dominant_themes": ["法理", "财政", "军务", "民生"], "core_characters": ["海瑞", "王用", "王用汲", "高拱", "海瑞"], "critical_events": ["海瑞入淳安", "以账册追问堵坝", "地方征发-借粮口径" , "对‘以改兼赈’的实质质疑"], "risk_tags": ["法理", "财政", "人事"] },
+      { "chapter": 7, "title": "第七章", "line_start": 2423, "line_end": 2857, "line_count": 435, "phase": "人事接力后的系统失真", "dominant_themes": ["党争", "行政", "财务", "军务"], "core_characters": ["海瑞", "郑泌昌", "何茂才", "高拱", "胡宗宪"], "critical_events": ["知县更替后责任争议", "中央信件集中到淳安", "财政口径与地方执行分裂", "预感金蝉脱壳式转移"], "risk_tags": ["财政", "党争", "军务"] },
+      { "chapter": 8, "title": "第八章", "line_start": 2858, "line_end": 3230, "line_count": 373, "phase": "军需借粮与短线缓和", "dominant_themes": ["军务", "法理", "财政"], "core_characters": ["严嵩", "徐阶", "杨金水", "赵贞吉", "严世蕃"], "critical_events": ["严嵩-徐阶协调借粮", "应急军粮口径", "内阁人事传递线", "军需优先争辩"], "risk_tags": ["军务", "财政", "制度"] },
+      { "chapter": 9, "title": "第九章", "line_start": 3231, "line_end": 3634, "line_count": 404, "phase": "地方秩序与司法前段", "dominant_themes": ["军务", "法理", "民生"], "core_characters": ["海瑞", "田有禄", "齐大柱", "淳安军", "高翰文"], "critical_events": ["大堂审案", "兵力驻守下的问讯", "被疑者处置", "地方官权威重建"], "risk_tags": ["军务", "法理", "民生"] },
+      { "chapter": 10, "title": "第十章", "line_start": 3635, "line_end": 4083, "line_count": 449, "phase": "账册追问与灾患起点", "dominant_themes": ["财政", "法理", "军务", "民生"], "core_characters": ["海瑞", "淳安差役", "沈一石", "知县衙署"], "critical_events": ["签押房核账", "大堤决口原因追问", "沿河运输核对", "海瑞加码审计"], "risk_tags": ["财政", "法理", "军务"] },
+      { "chapter": 11, "title": "第十一章", "line_start": 4084, "line_end": 4604, "line_count": 521, "phase": "灾区资金与商贸博弈", "dominant_themes": ["军务", "财政", "法理", "民生"], "core_characters": ["海瑞", "沈一石", "淳安县灾民", "冯保", "海瑞"], "critical_events": ["粮船抵达", "救灾与改制口径冲突", "商帮账单与借粮核查", "海瑞判断风险升级"], "risk_tags": ["财政", "民生", "军务"] },
+      { "chapter": 12, "title": "第十二章", "line_start": 4605, "line_end": 4987, "line_count": 383, "phase": "治安名目与边防恐惧", "dominant_themes": ["军务", "法理", "党争", "民生"], "core_characters": ["海瑞", "谭纶", "李时珍", "海瑞", "戚继光"], "critical_events": ["外乡人疑似倭寇", "冤案审理延缓", "太子线索被提及", "地方防控收紧"], "risk_tags": ["法理", "军务", "党争"] },
+      { "chapter": 13, "title": "第十三章", "line_start": 4988, "line_end": 5355, "line_count": 368, "phase": "御前问责重演", "dominant_themes": ["党争", "法理", "财政"], "core_characters": ["嘉靖", "严嵩", "严世蕃", "吕芳", "张居正", "徐阶"], "critical_events": ["内阁不议朝局但仍被追问", "御前权责归因", "群臣面向皇权沉默", "会议秩序维持失败预兆"], "risk_tags": ["合法性", "党争", "财政"] },
+      { "chapter": 14, "title": "第十四章", "line_start": 5356, "line_end": 5818, "line_count": 463, "phase": "军事账外推与社会预演", "dominant_themes": ["军务", "财政", "法理", "民生"], "core_characters": ["胡宗宪", "戚继光", "高翰文", "张居正", "海瑞"], "critical_events": ["军功与征税口径", "高额丝绸订单复核", "海瑞继续追问清单", "边防压力影响内务"], "risk_tags": ["军务", "财政", "党争"] },
+      { "chapter": 15, "title": "第十五章", "line_start": 5819, "line_end": 6232, "line_count": 414, "phase": "军需窗口冲击", "dominant_themes": ["军务", "财政", "民生"], "core_characters": ["海瑞", "戚继光", "杨金水", "淳安义勇"], "critical_events": ["前线军情通报", "大规模征兵呼声", "生丝/军需转运命令", "军政与灾区冲突扩大"], "risk_tags": ["军务", "财政", "民生"] },
+      { "chapter": 16, "title": "第十六章", "line_start": 6233, "line_end": 6604, "line_count": 372, "phase": "基层兵粮与制度再平衡", "dominant_themes": ["军务", "财政", "法理"], "core_characters": ["海瑞", "胡宗宪", "戚继光", "高拱", "杨金水"], "critical_events": ["军需复核", "地方兵粮执行", "边境压力下的账务冲突", "海瑞继续提出底线"], "risk_tags": ["财政", "军务", "党争"] },
+      { "chapter": 17, "title": "第十七章", "line_start": 6605, "line_end": 7087, "line_count": 483, "phase": "制度程序下的对撞", "dominant_themes": ["法理", "财政", "军务", "党争"], "core_characters": ["海瑞", "杨金水", "王用", "王用汲", "严世蕃"], "critical_events": ["会审前置", "边界性军政指令", "海瑞言辞激化", "地方执行窗口再次缩小"], "risk_tags": ["法理", "军务", "党争"] },
+      { "chapter": 18, "title": "第十八章", "line_start": 7088, "line_end": 7472, "line_count": 385, "phase": "内廷节奏对县治反噬", "dominant_themes": ["军务", "法理", "民生"], "core_characters": ["海瑞", "吕芳", "张居正", "黄锦", "严世蕃"], "critical_events": ["提刑执行节奏", "地方与内廷信息错配", "执法与人命风险上升", "诏令与审讯并行"], "risk_tags": ["法理", "军务", "合法性"] },
+      { "chapter": 19, "title": "第十九章", "line_start": 7473, "line_end": 7778, "line_count": 306, "phase": "党争对账单的二次定义", "dominant_themes": ["财政", "法理", "军务", "党争"], "core_characters": ["海瑞", "谭纶", "胡宗宪", "严世蕃"], "critical_events": ["对账继续", "军民纠纷回流朝堂", "清流被定性压力上升", "程序解释替代事实处理"], "risk_tags": ["财政", "党争", "法理"] },
+      { "chapter": 20, "title": "第二十章", "line_start": 7779, "line_end": 8078, "line_count": 300, "phase": "内廷线重置", "dominant_themes": ["内廷", "军务", "法理", "党争"], "core_characters": ["海瑞", "吕芳", "严世蕃", "谭纶", "裕王"], "critical_events": ["内廷权力重组", "案件推进时序调整", "审讯队列优先序列", "清流与严党继续对峙"], "risk_tags": ["合法性", "法理", "军务"] },
+      { "chapter": 21, "title": "第二十一章", "line_start": 8079, "line_end": 8396, "line_count": 318, "phase": "军政预算焦灼", "dominant_themes": ["财政", "军务", "党争", "法理"], "core_characters": ["陈洪", "张居正", "徐阶", "严世蕃", "嘉靖"], "critical_events": ["兵部与户部协调", "军需优先级重估", "清流派对账单压力提升", "内阁-内廷协调争先"], "risk_tags": ["财政", "军务", "党争"] },
+      { "chapter": 22, "title": "第二十二章", "line_start": 8397, "line_end": 8692, "line_count": 296, "phase": "清流-严党拉锯", "dominant_themes": ["财政", "法理", "党争", "军务"], "core_characters": ["谭纶", "严嵩", "海瑞", "严世蕃", "张居正"], "critical_events": ["改稻节点再审", "军需与人事绑定", "内阁成员站位变化", "审议焦点转向程序"] , "risk_tags": ["财政", "党争", "法理"] },
+      { "chapter": 23, "title": "第二十三章", "line_start": 8693, "line_end": 9090, "line_count": 398, "phase": "诏狱影子的初步落地", "dominant_themes": ["法理", "财政", "党争", "军务"], "core_characters": ["黄锦", "海瑞", "陈洪", "杨金水", "张居正"], "critical_events": ["诏狱程序预置", "军功、财务与法理并行", "舆论对立加深", "角色联盟再定义"], "risk_tags": ["法理", "党争", "军务"] },
+      { "chapter": 24, "title": "第二十四章", "line_start": 9091, "line_end": 9564, "line_count": 474, "phase": "朝堂与地方同步压制", "dominant_themes": ["财政", "军务", "法理", "党争"], "core_characters": ["嘉靖", "吕芳", "徐阶", "杨金水", "严世蕃"], "critical_events": ["内阁-内廷联合调度", "军民账目交叉核查", "群臣面向皇权排位", "改革窗口逐步收紧"], "risk_tags": ["财政", "法理", "军务"] },
+      { "chapter": 25, "title": "第二十五章", "line_start": 9565, "line_end": 9890, "line_count": 326, "phase": "‘淹’与释放并存", "dominant_themes": ["法理", "财政", "党争", "程序"], "core_characters": ["黄锦", "高拱", "裕王", "徐阶", "陈洪"], "critical_events": ["高拱案卷重转", "奏疏留中争议", "审理窗口被拉长", "放人与放回同框执行"], "risk_tags": ["法理", "党争", "程序"] },
+      { "chapter": 26, "title": "第二十六章", "line_start": 9891, "line_end": 10440, "line_count": 550, "phase": "海瑞边缘化与辞呈", "dominant_themes": ["党争", "法理", "财政", "民生"], "core_characters": ["海瑞", "冯保", "高拱", "周云逸", "淳安地方官"], "critical_events": ["海瑞辞官", "地方税丝压力", "齐大柱等案件收紧", "淳安法务重新加码"], "risk_tags": ["人事", "法理", "民生"] },
+      { "chapter": 27, "title": "第二十七章", "line_start": 10441, "line_end": 10867, "line_count": 427, "phase": "军功与冤案博弈", "dominant_themes": ["军务", "法理", "党争", "财政"], "core_characters": ["谭纶", "齐大柱", "胡宗宪", "嘉靖", "戚继光"], "critical_events": ["齐大柱案件引入兵部", "军功账与诬陷链拉起", "地方反压向中央", "清流尝试逆推严党"], "risk_tags": ["军务", "法理", "党争"] },
+      { "chapter": 28, "title": "第二十八章", "line_start": 10868, "line_end": 11266, "line_count": 399, "phase": "兵部与财务缠斗", "dominant_themes": ["军务", "财政", "党争", "程序"], "core_characters": ["张居正", "嘉靖", "黄锦", "吕芳", "严世蕃"], "critical_events": ["兵部银票调配", "军需执行渠道暗探", "内廷与部院协调", "账面追踪争端"], "risk_tags": ["军务", "财政", "党争"] },
+      { "chapter": 29, "title": "第二十九章", "line_start": 11267, "line_end": 11639, "line_count": 373, "phase": "前奏性重磅执行", "dominant_themes": ["法理", "军务", "程序", "党争"], "core_characters": ["张居正", "严嵩", "陈洪", "徐阶", "吕芳"], "critical_events": ["提刑司与镇抚司会齐", "执行节奏提前", "皇帝先行征询", "案件推进节奏压顶"], "risk_tags": ["法理", "党争", "军务"] },
+      { "chapter": 30, "title": "第三十章", "line_start": 11640, "line_end": 12052, "line_count": 413, "phase": "海瑞文牍身份显露", "dominant_themes": ["法理", "财政", "党争", "程序"], "core_characters": ["海瑞", "冯保", "陈洪", "提刑司", "徐阶"], "critical_events": ["海瑞转任户部", "提刑系统关注其文书", "法庭话语权重定义", "后续会审窗口开启"], "risk_tags": ["法理", "财政", "党争"] },
+      { "chapter": 31, "title": "第三十一章", "line_start": 12053, "line_end": 12464, "line_count": 412, "phase": "太子侧重稳定", "dominant_themes": ["继承", "法理", "财政", "军务"], "core_characters": ["裕王", "陈洪", "李时珍", "冯保", "海瑞"], "critical_events": ["裕王府应对", "健康与承接叙事", "政务情绪回稳", "后续清算预备"], "risk_tags": ["继承", "财务", "稳定"] },
+      { "chapter": 32, "title": "第三十二章", "line_start": 12465, "line_end": 12812, "line_count": 348, "phase": "命令链正式重构", "dominant_themes": ["内廷", "军务", "法理", "党争"], "core_characters": ["海瑞", "吕芳", "陈洪", "徐阶", "嘉靖"], "critical_events": ["提刑与镇抚司再分工", "军政执行边界重写", "威慑示范与程序复位", "舆情与执行压力并存"], "risk_tags": ["法理", "军务", "党争"] },
+      { "chapter": 33, "title": "第三十三章", "line_start": 12813, "line_end": 13195, "line_count": 383, "phase": "赈灾临门", "dominant_themes": ["财政", "民生", "军务", "程序"], "core_characters": ["海瑞", "赵贞吉", "冯保", "陈洪"], "critical_events": ["通州军粮调拨", "大兴粥棚", "海瑞临场调度", "军用与民生粮线短期拆分"], "risk_tags": ["财政", "民生", "军务"] },
+      { "chapter": 34, "title": "第三十四章", "line_start": 13196, "line_end": 13607, "line_count": 412, "phase": "大兴危机的道德突破", "dominant_themes": ["军务", "财政", "法理", "继承"], "core_characters": ["海瑞", "裕王", "嘉靖", "李时珍", "李妃"], "critical_events": ["大兴灾景与辩辞", "海瑞陈词重申治民", "裕王认领内阁过失", "皇权面子与实务压力碰撞"], "risk_tags": ["合法性", "财政", "党争"] },
+      { "chapter": 35, "title": "第三十五章", "line_start": 13608, "line_end": 13968, "line_count": 361, "phase": "预算收口与政治缓冲", "dominant_themes": ["财政", "法理", "党争", "程序"], "core_characters": ["徐阶", "海瑞", "张居正", "陈洪", "赵贞吉"], "critical_events": ["缺口补报", "临时会商", "银票追缴与缺额确认", "党争再分档"], "risk_tags": ["财政", "党争", "法理"] },
+      { "chapter": 36, "title": "第三十六章", "line_start": 13969, "line_end": 14328, "line_count": 360, "phase": "皇帝读取档案", "dominant_themes": ["法理", "内廷", "军务", "生存"], "core_characters": ["嘉靖", "海瑞", "陈洪", "吕芳", "徐阶"], "critical_events": ["天时天象叙事被检视", "帝阅案", "军政审慎与威慑同步", "海瑞被聚焦为关键节点"], "risk_tags": ["法理", "宫廷", "生存"] },
+      { "chapter": 37, "title": "第三十七章", "line_start": 14329, "line_end": 14682, "line_count": 354, "phase": "三法司会同前夕", "dominant_themes": ["法理", "党争", "官僚执行"], "core_characters": ["陈洪", "徐阶", "海瑞", "吕芳", "三法司"], "critical_events": ["三法司边界确认", "驳本与议词汇总", "内阁与司礼监联合论罪", "定罪路径进入公开口径"], "risk_tags": ["法理", "党争", "军务"] },
+      { "chapter": 38, "title": "第三十八章", "line_start": 14683, "line_end": 14937, "line_count": 255, "phase": "时辰红线", "dominant_themes": ["法理", "天文", "军纪", "党争"], "core_characters": ["嘉靖", "黄锦", "陈洪", "海瑞", "周云逸"], "critical_events": ["限时赦免机制", "诏狱时辰约束", "执行端边缘化冲突", "政治转圜窗口出现"], "risk_tags": ["法理", "军纪", "制度"] },
+      { "chapter": 39, "title": "第三十九章", "line_start": 14938, "line_end": 15221, "line_count": 284, "phase": "赦免与转向", "dominant_themes": ["继承", "法理", "财政", "改革"], "core_characters": ["嘉靖", "裕王", "海瑞", "黄锦", "陈洪"], "critical_events": ["海瑞赦免", "楚王庄田还田", "财政和军政信号修复", "隆庆过渡叙事落地"], "risk_tags": ["继承", "法理", "财政"] }
+    ],
+    "campaignTimeline": [
+      { "campaign_id": "snow_ritual_crisis", "active_chapters": [1,2,3,9,10,13,14,26,33,35,38], "first_appearance": 1, "last_appearance": 38 },
+      { "campaign_id": "imperial_audit", "active_chapters": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39], "first_appearance": 1, "last_appearance": 39 },
+      { "campaign_id": "sann_reform", "active_chapters": [2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39], "first_appearance": 2, "last_appearance": 39 },
+      { "campaign_id": "frontier_maritime", "active_chapters": [2,3,4,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,30,33,34,35,37,38], "first_appearance": 2, "last_appearance": 39 },
+      { "campaign_id": "judicial_hearing", "active_chapters": [1,7,8,11,14,15,17,18,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39], "first_appearance": 1, "last_appearance": 39 },
+      { "campaign_id": "succession_pivot", "active_chapters": [31,32,33,34,35,36,37,38,39], "first_appearance": 31, "last_appearance": 39 }
+    ],
+    "campaignIndex": [
+      { "id": "snow_ritual_crisis", "name": "雪象危机", "description": "天象缺席与皇权稳定被政治化，影响会议节奏。", "state_vars": ["皇权威望", "朝堂稳定", "群众预期"] },
+      { "id": "imperial_audit", "name": "御前财政听审", "description": "户部、内阁、司礼监三端对账并进入批红窗口。", "state_vars": ["国库", "军需", "赈灾"] },
+      { "id": "sann_reform", "name": "改稻为桑", "description": "以财政结构优化名义推进，实际触发基层抗拒。", "state_vars": ["税基", "赋役压力", "执行合法性"] },
+      { "id": "judicial_hearing", "name": "诏狱与会审", "description": "以程序化先后顺序定义“有罪/有言”边界。", "state_vars": ["司法威慑", "政治平衡", "人才风险"] },
+      { "id": "frontier_maritime", "name": "东南军需", "description": "倭患压力下的船只、军粮与工商业联动。", "state_vars": ["军备", "商贸", "边境压力"] },
+      { "id": "succession_pivot", "name": "皇权交替", "description": "由个体皇权向继承秩序过渡的清算窗口。", "state_vars": ["政权连续性", "法理修复", "改革起点"] }
+    ]
+  }
+}

@@ -1,0 +1,4186 @@
+{
+  "meta": {
+    "title": "《大明王朝1566》人物关系网与派系树（重构版）",
+    "scope": "39 章主线关系"
+  },
+  "changes": [
+    {
+      "chapter": 1,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yansen",
+          "from_name": "严世蕃",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "yan_shi",
+          "to": "yuqiang",
+          "from_name": "严世蕃",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "yansen",
+          "to": "yuqiang",
+          "from_name": "严嵩",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "lufang",
+          "to": "yan_shi",
+          "from_name": "吕芳",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "lufang",
+          "to": "yansen",
+          "from_name": "吕芳",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "lufang",
+          "to": "yuqiang",
+          "from_name": "吕芳",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "jiajing",
+          "to": "yan_shi",
+          "from_name": "嘉靖",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "jiajing",
+          "to": "yansen",
+          "from_name": "嘉靖",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "jiajing",
+          "to": "yuqiang",
+          "from_name": "嘉靖",
+          "to_name": "周云逸"
+        }
+      ],
+      "dropped_pairs_vs_prev": [],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 2,
+      "active_count": 6,
+      "added_pairs_vs_prev": [
+        {
+          "from": "yansen",
+          "to": "zhang_zhiliang",
+          "from_name": "严嵩",
+          "to_name": "张知良"
+        },
+        {
+          "from": "chang_boxi",
+          "to": "yansen",
+          "from_name": "常伯熙",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "chang_boxi",
+          "to": "zhang_zhiliang",
+          "from_name": "常伯熙",
+          "to_name": "张知良"
+        },
+        {
+          "from": "chang_boxi",
+          "to": "qijiguan",
+          "from_name": "常伯熙",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "chang_boxi",
+          "to": "huzhongxian",
+          "from_name": "常伯熙",
+          "to_name": "胡宗宪"
+        },
+        {
+          "from": "chang_boxi",
+          "to": "ma_ningyuan",
+          "from_name": "常伯熙",
+          "to_name": "马宁远"
+        },
+        {
+          "from": "qijiguan",
+          "to": "yansen",
+          "from_name": "戚继光",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "qijiguan",
+          "to": "zhang_zhiliang",
+          "from_name": "戚继光",
+          "to_name": "张知良"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yansen",
+          "from_name": "胡宗宪",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "zhang_zhiliang",
+          "from_name": "胡宗宪",
+          "to_name": "张知良"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "qijiguan",
+          "from_name": "胡宗宪",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "ma_ningyuan",
+          "from_name": "胡宗宪",
+          "to_name": "马宁远"
+        },
+        {
+          "from": "ma_ningyuan",
+          "to": "yansen",
+          "from_name": "马宁远",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "ma_ningyuan",
+          "to": "zhang_zhiliang",
+          "from_name": "马宁远",
+          "to_name": "张知良"
+        },
+        {
+          "from": "ma_ningyuan",
+          "to": "qijiguan",
+          "from_name": "马宁远",
+          "to_name": "戚继光"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yansen",
+          "from_name": "严世蕃",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "yan_shi",
+          "to": "yuqiang",
+          "from_name": "严世蕃",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "yansen",
+          "to": "yuqiang",
+          "from_name": "严嵩",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "lufang",
+          "to": "yan_shi",
+          "from_name": "吕芳",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "lufang",
+          "to": "yansen",
+          "from_name": "吕芳",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "lufang",
+          "to": "yuqiang",
+          "from_name": "吕芳",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "jiajing",
+          "to": "yan_shi",
+          "from_name": "嘉靖",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "jiajing",
+          "to": "yansen",
+          "from_name": "嘉靖",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "jiajing",
+          "to": "yuqiang",
+          "from_name": "嘉靖",
+          "to_name": "周云逸"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 15,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 3,
+      "active_count": 4,
+      "added_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yang_jinshui",
+          "from_name": "严世蕃",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yan_shi",
+          "from_name": "胡宗宪",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yang_jinshui",
+          "from_name": "胡宗宪",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "tanglun",
+          "from_name": "胡宗宪",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "tanglun",
+          "to": "yan_shi",
+          "from_name": "谭纶",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "tanglun",
+          "to": "yang_jinshui",
+          "from_name": "谭纶",
+          "to_name": "杨金水"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "yansen",
+          "to": "zhang_zhiliang",
+          "from_name": "严嵩",
+          "to_name": "张知良"
+        },
+        {
+          "from": "chang_boxi",
+          "to": "yansen",
+          "from_name": "常伯熙",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "chang_boxi",
+          "to": "zhang_zhiliang",
+          "from_name": "常伯熙",
+          "to_name": "张知良"
+        },
+        {
+          "from": "chang_boxi",
+          "to": "qijiguan",
+          "from_name": "常伯熙",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "chang_boxi",
+          "to": "huzhongxian",
+          "from_name": "常伯熙",
+          "to_name": "胡宗宪"
+        },
+        {
+          "from": "chang_boxi",
+          "to": "ma_ningyuan",
+          "from_name": "常伯熙",
+          "to_name": "马宁远"
+        },
+        {
+          "from": "qijiguan",
+          "to": "yansen",
+          "from_name": "戚继光",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "qijiguan",
+          "to": "zhang_zhiliang",
+          "from_name": "戚继光",
+          "to_name": "张知良"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yansen",
+          "from_name": "胡宗宪",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "zhang_zhiliang",
+          "from_name": "胡宗宪",
+          "to_name": "张知良"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "qijiguan",
+          "from_name": "胡宗宪",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "ma_ningyuan",
+          "from_name": "胡宗宪",
+          "to_name": "马宁远"
+        },
+        {
+          "from": "ma_ningyuan",
+          "to": "yansen",
+          "from_name": "马宁远",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "ma_ningyuan",
+          "to": "zhang_zhiliang",
+          "from_name": "马宁远",
+          "to_name": "张知良"
+        },
+        {
+          "from": "ma_ningyuan",
+          "to": "qijiguan",
+          "from_name": "马宁远",
+          "to_name": "戚继光"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 6,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 4,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yansen",
+          "from_name": "严世蕃",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "lufang",
+          "to": "yan_shi",
+          "from_name": "吕芳",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "lufang",
+          "to": "yansen",
+          "from_name": "吕芳",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "jiajing",
+          "to": "yan_shi",
+          "from_name": "嘉靖",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "jiajing",
+          "to": "yansen",
+          "from_name": "嘉靖",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yansen",
+          "from_name": "胡宗宪",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "lufang",
+          "from_name": "胡宗宪",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "jiajing",
+          "from_name": "胡宗宪",
+          "to_name": "嘉靖"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yang_jinshui",
+          "from_name": "严世蕃",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yang_jinshui",
+          "from_name": "胡宗宪",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "tanglun",
+          "from_name": "胡宗宪",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "tanglun",
+          "to": "yan_shi",
+          "from_name": "谭纶",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "tanglun",
+          "to": "yang_jinshui",
+          "from_name": "谭纶",
+          "to_name": "杨金水"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 1,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 5,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "luo_longwen",
+          "to": "zhang_juzheng",
+          "from_name": "罗龙文",
+          "to_name": "张居正"
+        },
+        {
+          "from": "luo_longwen",
+          "to": "yaowang",
+          "from_name": "罗龙文",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "zhang_juzheng",
+          "from_name": "胡宗宪",
+          "to_name": "张居正"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "luo_longwen",
+          "from_name": "胡宗宪",
+          "to_name": "罗龙文"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yaowang",
+          "from_name": "胡宗宪",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "yaowang",
+          "to": "zhang_juzheng",
+          "from_name": "裕王朱载垕",
+          "to_name": "张居正"
+        },
+        {
+          "from": "gaogong",
+          "to": "zhang_juzheng",
+          "from_name": "高拱",
+          "to_name": "张居正"
+        },
+        {
+          "from": "gaogong",
+          "to": "luo_longwen",
+          "from_name": "高拱",
+          "to_name": "罗龙文"
+        },
+        {
+          "from": "gaogong",
+          "to": "huzhongxian",
+          "from_name": "高拱",
+          "to_name": "胡宗宪"
+        },
+        {
+          "from": "gaogong",
+          "to": "yaowang",
+          "from_name": "高拱",
+          "to_name": "裕王朱载垕"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yansen",
+          "from_name": "严世蕃",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "lufang",
+          "to": "yan_shi",
+          "from_name": "吕芳",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "lufang",
+          "to": "yansen",
+          "from_name": "吕芳",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "jiajing",
+          "to": "yan_shi",
+          "from_name": "嘉靖",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "jiajing",
+          "to": "yansen",
+          "from_name": "嘉靖",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yan_shi",
+          "from_name": "胡宗宪",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yansen",
+          "from_name": "胡宗宪",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "lufang",
+          "from_name": "胡宗宪",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "jiajing",
+          "from_name": "胡宗宪",
+          "to_name": "嘉靖"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 6,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "hairei",
+          "to": "wang_yong",
+          "from_name": "海瑞",
+          "to_name": "王用"
+        },
+        {
+          "from": "hairei",
+          "to": "wang_yong_xi",
+          "from_name": "海瑞",
+          "to_name": "王用汲"
+        },
+        {
+          "from": "wang_yong",
+          "to": "wang_yong_xi",
+          "from_name": "王用",
+          "to_name": "王用汲"
+        },
+        {
+          "from": "gaogong",
+          "to": "hairei",
+          "from_name": "高拱",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "gaogong",
+          "to": "wang_yong",
+          "from_name": "高拱",
+          "to_name": "王用"
+        },
+        {
+          "from": "gaogong",
+          "to": "wang_yong_xi",
+          "from_name": "高拱",
+          "to_name": "王用汲"
+        },
+        {
+          "from": "gaogong",
+          "to": "gaohanwen",
+          "from_name": "高拱",
+          "to_name": "高翰文"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "hairei",
+          "from_name": "高翰文",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "wang_yong",
+          "from_name": "高翰文",
+          "to_name": "王用"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "wang_yong_xi",
+          "from_name": "高翰文",
+          "to_name": "王用汲"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "luo_longwen",
+          "to": "zhang_juzheng",
+          "from_name": "罗龙文",
+          "to_name": "张居正"
+        },
+        {
+          "from": "luo_longwen",
+          "to": "yaowang",
+          "from_name": "罗龙文",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "zhang_juzheng",
+          "from_name": "胡宗宪",
+          "to_name": "张居正"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "luo_longwen",
+          "from_name": "胡宗宪",
+          "to_name": "罗龙文"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yaowang",
+          "from_name": "胡宗宪",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "yaowang",
+          "to": "zhang_juzheng",
+          "from_name": "裕王朱载垕",
+          "to_name": "张居正"
+        },
+        {
+          "from": "gaogong",
+          "to": "zhang_juzheng",
+          "from_name": "高拱",
+          "to_name": "张居正"
+        },
+        {
+          "from": "gaogong",
+          "to": "luo_longwen",
+          "from_name": "高拱",
+          "to_name": "罗龙文"
+        },
+        {
+          "from": "gaogong",
+          "to": "huzhongxian",
+          "from_name": "高拱",
+          "to_name": "胡宗宪"
+        },
+        {
+          "from": "gaogong",
+          "to": "yaowang",
+          "from_name": "高拱",
+          "to_name": "裕王朱载垕"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 7,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "hetao_cai",
+          "to": "huzhongxian",
+          "from_name": "何茂才",
+          "to_name": "胡宗宪"
+        },
+        {
+          "from": "hetao_cai",
+          "to": "zhao_zhengji",
+          "from_name": "何茂才",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "hetao_cai",
+          "to": "zheng_mi_chang",
+          "from_name": "何茂才",
+          "to_name": "郑泌昌"
+        },
+        {
+          "from": "hairei",
+          "to": "hetao_cai",
+          "from_name": "海瑞",
+          "to_name": "何茂才"
+        },
+        {
+          "from": "hairei",
+          "to": "huzhongxian",
+          "from_name": "海瑞",
+          "to_name": "胡宗宪"
+        },
+        {
+          "from": "hairei",
+          "to": "zhao_zhengji",
+          "from_name": "海瑞",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "hairei",
+          "to": "zheng_mi_chang",
+          "from_name": "海瑞",
+          "to_name": "郑泌昌"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "zhao_zhengji",
+          "from_name": "胡宗宪",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "zheng_mi_chang",
+          "from_name": "胡宗宪",
+          "to_name": "郑泌昌"
+        },
+        {
+          "from": "zhao_zhengji",
+          "to": "zheng_mi_chang",
+          "from_name": "赵贞吉",
+          "to_name": "郑泌昌"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "hairei",
+          "to": "wang_yong",
+          "from_name": "海瑞",
+          "to_name": "王用"
+        },
+        {
+          "from": "hairei",
+          "to": "wang_yong_xi",
+          "from_name": "海瑞",
+          "to_name": "王用汲"
+        },
+        {
+          "from": "wang_yong",
+          "to": "wang_yong_xi",
+          "from_name": "王用",
+          "to_name": "王用汲"
+        },
+        {
+          "from": "gaogong",
+          "to": "hairei",
+          "from_name": "高拱",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "gaogong",
+          "to": "wang_yong",
+          "from_name": "高拱",
+          "to_name": "王用"
+        },
+        {
+          "from": "gaogong",
+          "to": "wang_yong_xi",
+          "from_name": "高拱",
+          "to_name": "王用汲"
+        },
+        {
+          "from": "gaogong",
+          "to": "gaohanwen",
+          "from_name": "高拱",
+          "to_name": "高翰文"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "hairei",
+          "from_name": "高翰文",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "wang_yong",
+          "from_name": "高翰文",
+          "to_name": "王用"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "wang_yong_xi",
+          "from_name": "高翰文",
+          "to_name": "王用汲"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 8,
+      "active_count": 4,
+      "added_pairs_vs_prev": [
+        {
+          "from": "yansen",
+          "to": "zhao_zhengji",
+          "from_name": "严嵩",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "xujie",
+          "to": "yansen",
+          "from_name": "徐阶",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "xujie",
+          "to": "yang_jinshui",
+          "from_name": "徐阶",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "xujie",
+          "to": "zhao_zhengji",
+          "from_name": "徐阶",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "yang_jinshui",
+          "to": "yansen",
+          "from_name": "杨金水",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "yang_jinshui",
+          "to": "zhao_zhengji",
+          "from_name": "杨金水",
+          "to_name": "赵贞吉"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "hetao_cai",
+          "to": "huzhongxian",
+          "from_name": "何茂才",
+          "to_name": "胡宗宪"
+        },
+        {
+          "from": "hetao_cai",
+          "to": "zhao_zhengji",
+          "from_name": "何茂才",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "hetao_cai",
+          "to": "zheng_mi_chang",
+          "from_name": "何茂才",
+          "to_name": "郑泌昌"
+        },
+        {
+          "from": "hairei",
+          "to": "hetao_cai",
+          "from_name": "海瑞",
+          "to_name": "何茂才"
+        },
+        {
+          "from": "hairei",
+          "to": "huzhongxian",
+          "from_name": "海瑞",
+          "to_name": "胡宗宪"
+        },
+        {
+          "from": "hairei",
+          "to": "zhao_zhengji",
+          "from_name": "海瑞",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "hairei",
+          "to": "zheng_mi_chang",
+          "from_name": "海瑞",
+          "to_name": "郑泌昌"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "zhao_zhengji",
+          "from_name": "胡宗宪",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "zheng_mi_chang",
+          "from_name": "胡宗宪",
+          "to_name": "郑泌昌"
+        },
+        {
+          "from": "zhao_zhengji",
+          "to": "zheng_mi_chang",
+          "from_name": "赵贞吉",
+          "to_name": "郑泌昌"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 6,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 9,
+      "active_count": 4,
+      "added_pairs_vs_prev": [
+        {
+          "from": "hairei",
+          "to": "tian_yulu",
+          "from_name": "海瑞",
+          "to_name": "田有禄"
+        },
+        {
+          "from": "hairei",
+          "to": "qijiating",
+          "from_name": "海瑞",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "chunan_jun",
+          "to": "hairei",
+          "from_name": "淳安军",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "chunan_jun",
+          "to": "tian_yulu",
+          "from_name": "淳安军",
+          "to_name": "田有禄"
+        },
+        {
+          "from": "chunan_jun",
+          "to": "qijiating",
+          "from_name": "淳安军",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "qijiating",
+          "to": "tian_yulu",
+          "from_name": "齐大柱",
+          "to_name": "田有禄"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "yansen",
+          "to": "zhao_zhengji",
+          "from_name": "严嵩",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "xujie",
+          "to": "yansen",
+          "from_name": "徐阶",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "xujie",
+          "to": "yang_jinshui",
+          "from_name": "徐阶",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "xujie",
+          "to": "zhao_zhengji",
+          "from_name": "徐阶",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "yang_jinshui",
+          "to": "yansen",
+          "from_name": "杨金水",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "yang_jinshui",
+          "to": "zhao_zhengji",
+          "from_name": "杨金水",
+          "to_name": "赵贞吉"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 6,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 10,
+      "active_count": 3,
+      "added_pairs_vs_prev": [
+        {
+          "from": "shencheng",
+          "to": "tian_yulu",
+          "from_name": "沈一石",
+          "to_name": "田有禄"
+        },
+        {
+          "from": "hairei",
+          "to": "shencheng",
+          "from_name": "海瑞",
+          "to_name": "沈一石"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "hairei",
+          "to": "qijiating",
+          "from_name": "海瑞",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "chunan_jun",
+          "to": "hairei",
+          "from_name": "淳安军",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "chunan_jun",
+          "to": "tian_yulu",
+          "from_name": "淳安军",
+          "to_name": "田有禄"
+        },
+        {
+          "from": "chunan_jun",
+          "to": "qijiating",
+          "from_name": "淳安军",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "qijiating",
+          "to": "tian_yulu",
+          "from_name": "齐大柱",
+          "to_name": "田有禄"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 3,
+        "existing_edges_within_chapter": 1,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 11,
+      "active_count": 4,
+      "added_pairs_vs_prev": [
+        {
+          "from": "fengbao",
+          "to": "shencheng",
+          "from_name": "冯保",
+          "to_name": "沈一石"
+        },
+        {
+          "from": "fengbao",
+          "to": "hairei",
+          "from_name": "冯保",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "chunan_disaster",
+          "to": "fengbao",
+          "from_name": "淳安县灾民",
+          "to_name": "冯保"
+        },
+        {
+          "from": "chunan_disaster",
+          "to": "shencheng",
+          "from_name": "淳安县灾民",
+          "to_name": "沈一石"
+        },
+        {
+          "from": "chunan_disaster",
+          "to": "hairei",
+          "from_name": "淳安县灾民",
+          "to_name": "海瑞"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "shencheng",
+          "to": "tian_yulu",
+          "from_name": "沈一石",
+          "to_name": "田有禄"
+        },
+        {
+          "from": "hairei",
+          "to": "tian_yulu",
+          "from_name": "海瑞",
+          "to_name": "田有禄"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 6,
+        "existing_edges_within_chapter": 1,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 12,
+      "active_count": 4,
+      "added_pairs_vs_prev": [
+        {
+          "from": "qijiguan",
+          "to": "tanglun",
+          "from_name": "戚继光",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "lisi_zhen",
+          "to": "qijiguan",
+          "from_name": "李时珍",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "lisi_zhen",
+          "to": "tanglun",
+          "from_name": "李时珍",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "hairei",
+          "to": "qijiguan",
+          "from_name": "海瑞",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "hairei",
+          "to": "lisi_zhen",
+          "from_name": "海瑞",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "hairei",
+          "to": "tanglun",
+          "from_name": "海瑞",
+          "to_name": "谭纶"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "fengbao",
+          "to": "shencheng",
+          "from_name": "冯保",
+          "to_name": "沈一石"
+        },
+        {
+          "from": "fengbao",
+          "to": "hairei",
+          "from_name": "冯保",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "hairei",
+          "to": "shencheng",
+          "from_name": "海瑞",
+          "to_name": "沈一石"
+        },
+        {
+          "from": "chunan_disaster",
+          "to": "fengbao",
+          "from_name": "淳安县灾民",
+          "to_name": "冯保"
+        },
+        {
+          "from": "chunan_disaster",
+          "to": "shencheng",
+          "from_name": "淳安县灾民",
+          "to_name": "沈一石"
+        },
+        {
+          "from": "chunan_disaster",
+          "to": "hairei",
+          "from_name": "淳安县灾民",
+          "to_name": "海瑞"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 6,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 13,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yansen",
+          "from_name": "严世蕃",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "yan_shi",
+          "to": "zhang_juzheng",
+          "from_name": "严世蕃",
+          "to_name": "张居正"
+        },
+        {
+          "from": "yansen",
+          "to": "zhang_juzheng",
+          "from_name": "严嵩",
+          "to_name": "张居正"
+        },
+        {
+          "from": "lufang",
+          "to": "yan_shi",
+          "from_name": "吕芳",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "lufang",
+          "to": "yansen",
+          "from_name": "吕芳",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "lufang",
+          "to": "zhang_juzheng",
+          "from_name": "吕芳",
+          "to_name": "张居正"
+        },
+        {
+          "from": "jiajing",
+          "to": "yan_shi",
+          "from_name": "嘉靖",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "jiajing",
+          "to": "yansen",
+          "from_name": "嘉靖",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "jiajing",
+          "to": "zhang_juzheng",
+          "from_name": "嘉靖",
+          "to_name": "张居正"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "qijiguan",
+          "to": "tanglun",
+          "from_name": "戚继光",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "lisi_zhen",
+          "to": "qijiguan",
+          "from_name": "李时珍",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "lisi_zhen",
+          "to": "tanglun",
+          "from_name": "李时珍",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "hairei",
+          "to": "qijiguan",
+          "from_name": "海瑞",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "hairei",
+          "to": "lisi_zhen",
+          "from_name": "海瑞",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "hairei",
+          "to": "tanglun",
+          "from_name": "海瑞",
+          "to_name": "谭纶"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 14,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "qijiguan",
+          "to": "zhang_juzheng",
+          "from_name": "戚继光",
+          "to_name": "张居正"
+        },
+        {
+          "from": "qijiguan",
+          "to": "yang_jinshui",
+          "from_name": "戚继光",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "yang_jinshui",
+          "to": "zhang_juzheng",
+          "from_name": "杨金水",
+          "to_name": "张居正"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "zhang_juzheng",
+          "from_name": "胡宗宪",
+          "to_name": "张居正"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "qijiguan",
+          "from_name": "胡宗宪",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yang_jinshui",
+          "from_name": "胡宗宪",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "zhang_juzheng",
+          "from_name": "高翰文",
+          "to_name": "张居正"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "qijiguan",
+          "from_name": "高翰文",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "yang_jinshui",
+          "from_name": "高翰文",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "huzhongxian",
+          "from_name": "高翰文",
+          "to_name": "胡宗宪"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yansen",
+          "from_name": "严世蕃",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "yan_shi",
+          "to": "zhang_juzheng",
+          "from_name": "严世蕃",
+          "to_name": "张居正"
+        },
+        {
+          "from": "yansen",
+          "to": "zhang_juzheng",
+          "from_name": "严嵩",
+          "to_name": "张居正"
+        },
+        {
+          "from": "lufang",
+          "to": "yan_shi",
+          "from_name": "吕芳",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "lufang",
+          "to": "yansen",
+          "from_name": "吕芳",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "lufang",
+          "to": "zhang_juzheng",
+          "from_name": "吕芳",
+          "to_name": "张居正"
+        },
+        {
+          "from": "jiajing",
+          "to": "yan_shi",
+          "from_name": "嘉靖",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "jiajing",
+          "to": "yansen",
+          "from_name": "嘉靖",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "jiajing",
+          "to": "zhang_juzheng",
+          "from_name": "嘉靖",
+          "to_name": "张居正"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 15,
+      "active_count": 4,
+      "added_pairs_vs_prev": [
+        {
+          "from": "hairei",
+          "to": "qijiguan",
+          "from_name": "海瑞",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "hairei",
+          "to": "yang_jinshui",
+          "from_name": "海瑞",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "chunan_minbing",
+          "to": "qijiguan",
+          "from_name": "淳安县民兵",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "chunan_minbing",
+          "to": "yang_jinshui",
+          "from_name": "淳安县民兵",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "chunan_minbing",
+          "to": "hairei",
+          "from_name": "淳安县民兵",
+          "to_name": "海瑞"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "qijiguan",
+          "to": "zhang_juzheng",
+          "from_name": "戚继光",
+          "to_name": "张居正"
+        },
+        {
+          "from": "yang_jinshui",
+          "to": "zhang_juzheng",
+          "from_name": "杨金水",
+          "to_name": "张居正"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "zhang_juzheng",
+          "from_name": "胡宗宪",
+          "to_name": "张居正"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "qijiguan",
+          "from_name": "胡宗宪",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yang_jinshui",
+          "from_name": "胡宗宪",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "zhang_juzheng",
+          "from_name": "高翰文",
+          "to_name": "张居正"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "qijiguan",
+          "from_name": "高翰文",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "yang_jinshui",
+          "from_name": "高翰文",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "huzhongxian",
+          "from_name": "高翰文",
+          "to_name": "胡宗宪"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 6,
+        "existing_edges_within_chapter": 1,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 16,
+      "active_count": 4,
+      "added_pairs_vs_prev": [
+        {
+          "from": "hairei",
+          "to": "huzhongxian",
+          "from_name": "海瑞",
+          "to_name": "胡宗宪"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "qijiguan",
+          "from_name": "胡宗宪",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yang_jinshui",
+          "from_name": "胡宗宪",
+          "to_name": "杨金水"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "chunan_minbing",
+          "to": "qijiguan",
+          "from_name": "淳安县民兵",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "chunan_minbing",
+          "to": "yang_jinshui",
+          "from_name": "淳安县民兵",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "chunan_minbing",
+          "to": "hairei",
+          "from_name": "淳安县民兵",
+          "to_name": "海瑞"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 6,
+        "existing_edges_within_chapter": 3,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 17,
+      "active_count": 4,
+      "added_pairs_vs_prev": [
+        {
+          "from": "hairei",
+          "to": "yan_shi",
+          "from_name": "海瑞",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "hairei",
+          "to": "wang_yong",
+          "from_name": "海瑞",
+          "to_name": "王用"
+        },
+        {
+          "from": "hairei",
+          "to": "wang_yong_xi",
+          "from_name": "海瑞",
+          "to_name": "王用汲"
+        },
+        {
+          "from": "wang_yong",
+          "to": "yan_shi",
+          "from_name": "王用",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "wang_yong",
+          "to": "wang_yong_xi",
+          "from_name": "王用",
+          "to_name": "王用汲"
+        },
+        {
+          "from": "wang_yong_xi",
+          "to": "yan_shi",
+          "from_name": "王用汲",
+          "to_name": "严世蕃"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "qijiguan",
+          "to": "yang_jinshui",
+          "from_name": "戚继光",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "hairei",
+          "to": "qijiguan",
+          "from_name": "海瑞",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "hairei",
+          "to": "yang_jinshui",
+          "from_name": "海瑞",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "hairei",
+          "to": "huzhongxian",
+          "from_name": "海瑞",
+          "to_name": "胡宗宪"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "qijiguan",
+          "from_name": "胡宗宪",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yang_jinshui",
+          "from_name": "胡宗宪",
+          "to_name": "杨金水"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 6,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 18,
+      "active_count": 4,
+      "added_pairs_vs_prev": [
+        {
+          "from": "lufang",
+          "to": "zhang_juzheng",
+          "from_name": "吕芳",
+          "to_name": "张居正"
+        },
+        {
+          "from": "hairei",
+          "to": "lufang",
+          "from_name": "海瑞",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "hairei",
+          "to": "zhang_juzheng",
+          "from_name": "海瑞",
+          "to_name": "张居正"
+        },
+        {
+          "from": "hairei",
+          "to": "huang_jin",
+          "from_name": "海瑞",
+          "to_name": "黄锦"
+        },
+        {
+          "from": "huang_jin",
+          "to": "lufang",
+          "from_name": "黄锦",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "huang_jin",
+          "to": "zhang_juzheng",
+          "from_name": "黄锦",
+          "to_name": "张居正"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "hairei",
+          "to": "yan_shi",
+          "from_name": "海瑞",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "hairei",
+          "to": "wang_yong",
+          "from_name": "海瑞",
+          "to_name": "王用"
+        },
+        {
+          "from": "hairei",
+          "to": "wang_yong_xi",
+          "from_name": "海瑞",
+          "to_name": "王用汲"
+        },
+        {
+          "from": "wang_yong",
+          "to": "yan_shi",
+          "from_name": "王用",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "wang_yong",
+          "to": "wang_yong_xi",
+          "from_name": "王用",
+          "to_name": "王用汲"
+        },
+        {
+          "from": "wang_yong_xi",
+          "to": "yan_shi",
+          "from_name": "王用汲",
+          "to_name": "严世蕃"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 6,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 19,
+      "active_count": 4,
+      "added_pairs_vs_prev": [
+        {
+          "from": "hairei",
+          "to": "yansen",
+          "from_name": "海瑞",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "hairei",
+          "to": "huzhongxian",
+          "from_name": "海瑞",
+          "to_name": "胡宗宪"
+        },
+        {
+          "from": "hairei",
+          "to": "tanglun",
+          "from_name": "海瑞",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yansen",
+          "from_name": "胡宗宪",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "tanglun",
+          "from_name": "胡宗宪",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "tanglun",
+          "to": "yansen",
+          "from_name": "谭纶",
+          "to_name": "严嵩"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "lufang",
+          "to": "zhang_juzheng",
+          "from_name": "吕芳",
+          "to_name": "张居正"
+        },
+        {
+          "from": "hairei",
+          "to": "lufang",
+          "from_name": "海瑞",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "hairei",
+          "to": "zhang_juzheng",
+          "from_name": "海瑞",
+          "to_name": "张居正"
+        },
+        {
+          "from": "hairei",
+          "to": "huang_jin",
+          "from_name": "海瑞",
+          "to_name": "黄锦"
+        },
+        {
+          "from": "huang_jin",
+          "to": "lufang",
+          "from_name": "黄锦",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "huang_jin",
+          "to": "zhang_juzheng",
+          "from_name": "黄锦",
+          "to_name": "张居正"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 6,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 20,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yaowang",
+          "from_name": "严世蕃",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "lufang",
+          "to": "yan_shi",
+          "from_name": "吕芳",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "lufang",
+          "to": "yaowang",
+          "from_name": "吕芳",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "lufang",
+          "to": "tanglun",
+          "from_name": "吕芳",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "hairei",
+          "to": "yan_shi",
+          "from_name": "海瑞",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "hairei",
+          "to": "lufang",
+          "from_name": "海瑞",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "hairei",
+          "to": "yaowang",
+          "from_name": "海瑞",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "tanglun",
+          "to": "yan_shi",
+          "from_name": "谭纶",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "tanglun",
+          "to": "yaowang",
+          "from_name": "谭纶",
+          "to_name": "裕王朱载垕"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "hairei",
+          "to": "yansen",
+          "from_name": "海瑞",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "hairei",
+          "to": "huzhongxian",
+          "from_name": "海瑞",
+          "to_name": "胡宗宪"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "yansen",
+          "from_name": "胡宗宪",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "tanglun",
+          "from_name": "胡宗宪",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "tanglun",
+          "to": "yansen",
+          "from_name": "谭纶",
+          "to_name": "严嵩"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 1,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 21,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "zhang_juzheng",
+          "from_name": "严世蕃",
+          "to_name": "张居正"
+        },
+        {
+          "from": "jiajing",
+          "to": "yan_shi",
+          "from_name": "嘉靖",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "jiajing",
+          "to": "zhang_juzheng",
+          "from_name": "嘉靖",
+          "to_name": "张居正"
+        },
+        {
+          "from": "jiajing",
+          "to": "xujie",
+          "from_name": "嘉靖",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "xujie",
+          "to": "yan_shi",
+          "from_name": "徐阶",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "xujie",
+          "to": "zhang_juzheng",
+          "from_name": "徐阶",
+          "to_name": "张居正"
+        },
+        {
+          "from": "chenhong",
+          "to": "yan_shi",
+          "from_name": "陈洪",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "chenhong",
+          "to": "jiajing",
+          "from_name": "陈洪",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "chenhong",
+          "to": "zhang_juzheng",
+          "from_name": "陈洪",
+          "to_name": "张居正"
+        },
+        {
+          "from": "chenhong",
+          "to": "xujie",
+          "from_name": "陈洪",
+          "to_name": "徐阶"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yaowang",
+          "from_name": "严世蕃",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "lufang",
+          "to": "yan_shi",
+          "from_name": "吕芳",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "lufang",
+          "to": "yaowang",
+          "from_name": "吕芳",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "lufang",
+          "to": "tanglun",
+          "from_name": "吕芳",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "hairei",
+          "to": "yan_shi",
+          "from_name": "海瑞",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "hairei",
+          "to": "lufang",
+          "from_name": "海瑞",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "hairei",
+          "to": "yaowang",
+          "from_name": "海瑞",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "hairei",
+          "to": "tanglun",
+          "from_name": "海瑞",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "tanglun",
+          "to": "yan_shi",
+          "from_name": "谭纶",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "tanglun",
+          "to": "yaowang",
+          "from_name": "谭纶",
+          "to_name": "裕王朱载垕"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 22,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yansen",
+          "from_name": "严世蕃",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "xujie",
+          "to": "yansen",
+          "from_name": "徐阶",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "hairei",
+          "to": "yan_shi",
+          "from_name": "海瑞",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "hairei",
+          "to": "yansen",
+          "from_name": "海瑞",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "hairei",
+          "to": "xujie",
+          "from_name": "海瑞",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "hairei",
+          "to": "tanglun",
+          "from_name": "海瑞",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "tanglun",
+          "to": "yan_shi",
+          "from_name": "谭纶",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "tanglun",
+          "to": "yansen",
+          "from_name": "谭纶",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "tanglun",
+          "to": "xujie",
+          "from_name": "谭纶",
+          "to_name": "徐阶"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "zhang_juzheng",
+          "from_name": "严世蕃",
+          "to_name": "张居正"
+        },
+        {
+          "from": "jiajing",
+          "to": "yan_shi",
+          "from_name": "嘉靖",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "jiajing",
+          "to": "zhang_juzheng",
+          "from_name": "嘉靖",
+          "to_name": "张居正"
+        },
+        {
+          "from": "jiajing",
+          "to": "xujie",
+          "from_name": "嘉靖",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "xujie",
+          "to": "zhang_juzheng",
+          "from_name": "徐阶",
+          "to_name": "张居正"
+        },
+        {
+          "from": "chenhong",
+          "to": "yan_shi",
+          "from_name": "陈洪",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "chenhong",
+          "to": "jiajing",
+          "from_name": "陈洪",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "chenhong",
+          "to": "zhang_juzheng",
+          "from_name": "陈洪",
+          "to_name": "张居正"
+        },
+        {
+          "from": "chenhong",
+          "to": "xujie",
+          "from_name": "陈洪",
+          "to_name": "徐阶"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 1,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 23,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "yang_jinshui",
+          "to": "zhang_juzheng",
+          "from_name": "杨金水",
+          "to_name": "张居正"
+        },
+        {
+          "from": "hairei",
+          "to": "zhang_juzheng",
+          "from_name": "海瑞",
+          "to_name": "张居正"
+        },
+        {
+          "from": "hairei",
+          "to": "yang_jinshui",
+          "from_name": "海瑞",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "hairei",
+          "to": "huang_jin",
+          "from_name": "海瑞",
+          "to_name": "黄锦"
+        },
+        {
+          "from": "chenhong",
+          "to": "zhang_juzheng",
+          "from_name": "陈洪",
+          "to_name": "张居正"
+        },
+        {
+          "from": "chenhong",
+          "to": "yang_jinshui",
+          "from_name": "陈洪",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "chenhong",
+          "to": "hairei",
+          "from_name": "陈洪",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "chenhong",
+          "to": "huang_jin",
+          "from_name": "陈洪",
+          "to_name": "黄锦"
+        },
+        {
+          "from": "huang_jin",
+          "to": "zhang_juzheng",
+          "from_name": "黄锦",
+          "to_name": "张居正"
+        },
+        {
+          "from": "huang_jin",
+          "to": "yang_jinshui",
+          "from_name": "黄锦",
+          "to_name": "杨金水"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yansen",
+          "from_name": "严世蕃",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "xujie",
+          "to": "yan_shi",
+          "from_name": "徐阶",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "xujie",
+          "to": "yansen",
+          "from_name": "徐阶",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "hairei",
+          "to": "yan_shi",
+          "from_name": "海瑞",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "hairei",
+          "to": "yansen",
+          "from_name": "海瑞",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "hairei",
+          "to": "xujie",
+          "from_name": "海瑞",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "hairei",
+          "to": "tanglun",
+          "from_name": "海瑞",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "tanglun",
+          "to": "yan_shi",
+          "from_name": "谭纶",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "tanglun",
+          "to": "yansen",
+          "from_name": "谭纶",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "tanglun",
+          "to": "xujie",
+          "from_name": "谭纶",
+          "to_name": "徐阶"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 24,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yang_jinshui",
+          "from_name": "严世蕃",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "lufang",
+          "to": "yan_shi",
+          "from_name": "吕芳",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "lufang",
+          "to": "xujie",
+          "from_name": "吕芳",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "lufang",
+          "to": "yang_jinshui",
+          "from_name": "吕芳",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "jiajing",
+          "to": "yan_shi",
+          "from_name": "嘉靖",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "jiajing",
+          "to": "xujie",
+          "from_name": "嘉靖",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "jiajing",
+          "to": "yang_jinshui",
+          "from_name": "嘉靖",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "xujie",
+          "to": "yan_shi",
+          "from_name": "徐阶",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "xujie",
+          "to": "yang_jinshui",
+          "from_name": "徐阶",
+          "to_name": "杨金水"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "yang_jinshui",
+          "to": "zhang_juzheng",
+          "from_name": "杨金水",
+          "to_name": "张居正"
+        },
+        {
+          "from": "hairei",
+          "to": "zhang_juzheng",
+          "from_name": "海瑞",
+          "to_name": "张居正"
+        },
+        {
+          "from": "hairei",
+          "to": "yang_jinshui",
+          "from_name": "海瑞",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "hairei",
+          "to": "huang_jin",
+          "from_name": "海瑞",
+          "to_name": "黄锦"
+        },
+        {
+          "from": "chenhong",
+          "to": "zhang_juzheng",
+          "from_name": "陈洪",
+          "to_name": "张居正"
+        },
+        {
+          "from": "chenhong",
+          "to": "yang_jinshui",
+          "from_name": "陈洪",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "chenhong",
+          "to": "hairei",
+          "from_name": "陈洪",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "chenhong",
+          "to": "huang_jin",
+          "from_name": "陈洪",
+          "to_name": "黄锦"
+        },
+        {
+          "from": "huang_jin",
+          "to": "zhang_juzheng",
+          "from_name": "黄锦",
+          "to_name": "张居正"
+        },
+        {
+          "from": "huang_jin",
+          "to": "yang_jinshui",
+          "from_name": "黄锦",
+          "to_name": "杨金水"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 25,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "xujie",
+          "to": "yaowang",
+          "from_name": "徐阶",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "chenhong",
+          "to": "xujie",
+          "from_name": "陈洪",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "chenhong",
+          "to": "yaowang",
+          "from_name": "陈洪",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "chenhong",
+          "to": "gaogong",
+          "from_name": "陈洪",
+          "to_name": "高拱"
+        },
+        {
+          "from": "chenhong",
+          "to": "huang_jin",
+          "from_name": "陈洪",
+          "to_name": "黄锦"
+        },
+        {
+          "from": "gaogong",
+          "to": "xujie",
+          "from_name": "高拱",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "gaogong",
+          "to": "yaowang",
+          "from_name": "高拱",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "gaogong",
+          "to": "huang_jin",
+          "from_name": "高拱",
+          "to_name": "黄锦"
+        },
+        {
+          "from": "huang_jin",
+          "to": "xujie",
+          "from_name": "黄锦",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "huang_jin",
+          "to": "yaowang",
+          "from_name": "黄锦",
+          "to_name": "裕王朱载垕"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "yang_jinshui",
+          "from_name": "严世蕃",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "lufang",
+          "to": "yan_shi",
+          "from_name": "吕芳",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "lufang",
+          "to": "xujie",
+          "from_name": "吕芳",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "lufang",
+          "to": "yang_jinshui",
+          "from_name": "吕芳",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "jiajing",
+          "to": "yan_shi",
+          "from_name": "嘉靖",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "jiajing",
+          "to": "xujie",
+          "from_name": "嘉靖",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "jiajing",
+          "to": "yang_jinshui",
+          "from_name": "嘉靖",
+          "to_name": "杨金水"
+        },
+        {
+          "from": "xujie",
+          "to": "yan_shi",
+          "from_name": "徐阶",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "xujie",
+          "to": "yang_jinshui",
+          "from_name": "徐阶",
+          "to_name": "杨金水"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 26,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "fengbao",
+          "to": "yuqiang",
+          "from_name": "冯保",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "fengbao",
+          "to": "hairei",
+          "from_name": "冯保",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "fengbao",
+          "to": "gaohanwen",
+          "from_name": "冯保",
+          "to_name": "高翰文"
+        },
+        {
+          "from": "fengbao",
+          "to": "qijiating",
+          "from_name": "冯保",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "hairei",
+          "to": "yuqiang",
+          "from_name": "海瑞",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "hairei",
+          "to": "qijiating",
+          "from_name": "海瑞",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "yuqiang",
+          "from_name": "高翰文",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "hairei",
+          "from_name": "高翰文",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "qijiating",
+          "from_name": "高翰文",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "qijiating",
+          "to": "yuqiang",
+          "from_name": "齐大柱",
+          "to_name": "周云逸"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "xujie",
+          "to": "yaowang",
+          "from_name": "徐阶",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "chenhong",
+          "to": "xujie",
+          "from_name": "陈洪",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "chenhong",
+          "to": "yaowang",
+          "from_name": "陈洪",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "chenhong",
+          "to": "gaogong",
+          "from_name": "陈洪",
+          "to_name": "高拱"
+        },
+        {
+          "from": "chenhong",
+          "to": "huang_jin",
+          "from_name": "陈洪",
+          "to_name": "黄锦"
+        },
+        {
+          "from": "gaogong",
+          "to": "xujie",
+          "from_name": "高拱",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "gaogong",
+          "to": "yaowang",
+          "from_name": "高拱",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "gaogong",
+          "to": "huang_jin",
+          "from_name": "高拱",
+          "to_name": "黄锦"
+        },
+        {
+          "from": "huang_jin",
+          "to": "xujie",
+          "from_name": "黄锦",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "huang_jin",
+          "to": "yaowang",
+          "from_name": "黄锦",
+          "to_name": "裕王朱载垕"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 27,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "jiajing",
+          "to": "qijiguan",
+          "from_name": "嘉靖",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "jiajing",
+          "to": "tanglun",
+          "from_name": "嘉靖",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "jiajing",
+          "to": "qijiating",
+          "from_name": "嘉靖",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "qijiguan",
+          "to": "tanglun",
+          "from_name": "戚继光",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "jiajing",
+          "from_name": "胡宗宪",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "qijiguan",
+          "from_name": "胡宗宪",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "tanglun",
+          "from_name": "胡宗宪",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "qijiating",
+          "from_name": "胡宗宪",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "qijiating",
+          "to": "qijiguan",
+          "from_name": "齐大柱",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "qijiating",
+          "to": "tanglun",
+          "from_name": "齐大柱",
+          "to_name": "谭纶"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "fengbao",
+          "to": "yuqiang",
+          "from_name": "冯保",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "fengbao",
+          "to": "hairei",
+          "from_name": "冯保",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "fengbao",
+          "to": "gaohanwen",
+          "from_name": "冯保",
+          "to_name": "高翰文"
+        },
+        {
+          "from": "fengbao",
+          "to": "qijiating",
+          "from_name": "冯保",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "hairei",
+          "to": "yuqiang",
+          "from_name": "海瑞",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "hairei",
+          "to": "qijiating",
+          "from_name": "海瑞",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "yuqiang",
+          "from_name": "高翰文",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "hairei",
+          "from_name": "高翰文",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "gaohanwen",
+          "to": "qijiating",
+          "from_name": "高翰文",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "qijiating",
+          "to": "yuqiang",
+          "from_name": "齐大柱",
+          "to_name": "周云逸"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 28,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "zhang_juzheng",
+          "from_name": "严世蕃",
+          "to_name": "张居正"
+        },
+        {
+          "from": "lufang",
+          "to": "yan_shi",
+          "from_name": "吕芳",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "lufang",
+          "to": "zhang_juzheng",
+          "from_name": "吕芳",
+          "to_name": "张居正"
+        },
+        {
+          "from": "jiajing",
+          "to": "yan_shi",
+          "from_name": "嘉靖",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "jiajing",
+          "to": "zhang_juzheng",
+          "from_name": "嘉靖",
+          "to_name": "张居正"
+        },
+        {
+          "from": "huang_jin",
+          "to": "yan_shi",
+          "from_name": "黄锦",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "huang_jin",
+          "to": "lufang",
+          "from_name": "黄锦",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "huang_jin",
+          "to": "jiajing",
+          "from_name": "黄锦",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "huang_jin",
+          "to": "zhang_juzheng",
+          "from_name": "黄锦",
+          "to_name": "张居正"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "jiajing",
+          "to": "qijiguan",
+          "from_name": "嘉靖",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "jiajing",
+          "to": "tanglun",
+          "from_name": "嘉靖",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "jiajing",
+          "to": "qijiating",
+          "from_name": "嘉靖",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "qijiguan",
+          "to": "tanglun",
+          "from_name": "戚继光",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "jiajing",
+          "from_name": "胡宗宪",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "qijiguan",
+          "from_name": "胡宗宪",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "tanglun",
+          "from_name": "胡宗宪",
+          "to_name": "谭纶"
+        },
+        {
+          "from": "huzhongxian",
+          "to": "qijiating",
+          "from_name": "胡宗宪",
+          "to_name": "齐大柱"
+        },
+        {
+          "from": "qijiating",
+          "to": "qijiguan",
+          "from_name": "齐大柱",
+          "to_name": "戚继光"
+        },
+        {
+          "from": "qijiating",
+          "to": "tanglun",
+          "from_name": "齐大柱",
+          "to_name": "谭纶"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 29,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "yansen",
+          "to": "zhang_juzheng",
+          "from_name": "严嵩",
+          "to_name": "张居正"
+        },
+        {
+          "from": "lufang",
+          "to": "yansen",
+          "from_name": "吕芳",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "lufang",
+          "to": "xujie",
+          "from_name": "吕芳",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "xujie",
+          "to": "yansen",
+          "from_name": "徐阶",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "xujie",
+          "to": "zhang_juzheng",
+          "from_name": "徐阶",
+          "to_name": "张居正"
+        },
+        {
+          "from": "chenhong",
+          "to": "yansen",
+          "from_name": "陈洪",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "chenhong",
+          "to": "lufang",
+          "from_name": "陈洪",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "chenhong",
+          "to": "zhang_juzheng",
+          "from_name": "陈洪",
+          "to_name": "张居正"
+        },
+        {
+          "from": "chenhong",
+          "to": "xujie",
+          "from_name": "陈洪",
+          "to_name": "徐阶"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "yan_shi",
+          "to": "zhang_juzheng",
+          "from_name": "严世蕃",
+          "to_name": "张居正"
+        },
+        {
+          "from": "lufang",
+          "to": "yan_shi",
+          "from_name": "吕芳",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "jiajing",
+          "to": "yan_shi",
+          "from_name": "嘉靖",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "jiajing",
+          "to": "zhang_juzheng",
+          "from_name": "嘉靖",
+          "to_name": "张居正"
+        },
+        {
+          "from": "huang_jin",
+          "to": "yan_shi",
+          "from_name": "黄锦",
+          "to_name": "严世蕃"
+        },
+        {
+          "from": "huang_jin",
+          "to": "lufang",
+          "from_name": "黄锦",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "huang_jin",
+          "to": "jiajing",
+          "from_name": "黄锦",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "huang_jin",
+          "to": "zhang_juzheng",
+          "from_name": "黄锦",
+          "to_name": "张居正"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 1,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 30,
+      "active_count": 4,
+      "added_pairs_vs_prev": [
+        {
+          "from": "fengbao",
+          "to": "xujie",
+          "from_name": "冯保",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "fengbao",
+          "to": "hairei",
+          "from_name": "冯保",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "hairei",
+          "to": "xujie",
+          "from_name": "海瑞",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "chenhong",
+          "to": "fengbao",
+          "from_name": "陈洪",
+          "to_name": "冯保"
+        },
+        {
+          "from": "chenhong",
+          "to": "hairei",
+          "from_name": "陈洪",
+          "to_name": "海瑞"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "yansen",
+          "to": "zhang_juzheng",
+          "from_name": "严嵩",
+          "to_name": "张居正"
+        },
+        {
+          "from": "lufang",
+          "to": "yansen",
+          "from_name": "吕芳",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "lufang",
+          "to": "zhang_juzheng",
+          "from_name": "吕芳",
+          "to_name": "张居正"
+        },
+        {
+          "from": "lufang",
+          "to": "xujie",
+          "from_name": "吕芳",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "xujie",
+          "to": "yansen",
+          "from_name": "徐阶",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "xujie",
+          "to": "zhang_juzheng",
+          "from_name": "徐阶",
+          "to_name": "张居正"
+        },
+        {
+          "from": "chenhong",
+          "to": "yansen",
+          "from_name": "陈洪",
+          "to_name": "严嵩"
+        },
+        {
+          "from": "chenhong",
+          "to": "lufang",
+          "from_name": "陈洪",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "chenhong",
+          "to": "zhang_juzheng",
+          "from_name": "陈洪",
+          "to_name": "张居正"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 6,
+        "existing_edges_within_chapter": 1,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 31,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "fengbao",
+          "to": "lisi_zhen",
+          "from_name": "冯保",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "fengbao",
+          "to": "yaowang",
+          "from_name": "冯保",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "lisi_zhen",
+          "to": "yaowang",
+          "from_name": "李时珍",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "hairei",
+          "to": "lisi_zhen",
+          "from_name": "海瑞",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "hairei",
+          "to": "yaowang",
+          "from_name": "海瑞",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "chenhong",
+          "to": "lisi_zhen",
+          "from_name": "陈洪",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "chenhong",
+          "to": "yaowang",
+          "from_name": "陈洪",
+          "to_name": "裕王朱载垕"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "fengbao",
+          "to": "xujie",
+          "from_name": "冯保",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "hairei",
+          "to": "xujie",
+          "from_name": "海瑞",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "chenhong",
+          "to": "xujie",
+          "from_name": "陈洪",
+          "to_name": "徐阶"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 3,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 32,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "lufang",
+          "to": "xujie",
+          "from_name": "吕芳",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "jiajing",
+          "to": "xujie",
+          "from_name": "嘉靖",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "hairei",
+          "to": "lufang",
+          "from_name": "海瑞",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "hairei",
+          "to": "jiajing",
+          "from_name": "海瑞",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "hairei",
+          "to": "xujie",
+          "from_name": "海瑞",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "chenhong",
+          "to": "lufang",
+          "from_name": "陈洪",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "chenhong",
+          "to": "jiajing",
+          "from_name": "陈洪",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "chenhong",
+          "to": "xujie",
+          "from_name": "陈洪",
+          "to_name": "徐阶"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "fengbao",
+          "to": "lisi_zhen",
+          "from_name": "冯保",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "fengbao",
+          "to": "hairei",
+          "from_name": "冯保",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "fengbao",
+          "to": "yaowang",
+          "from_name": "冯保",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "lisi_zhen",
+          "to": "yaowang",
+          "from_name": "李时珍",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "hairei",
+          "to": "lisi_zhen",
+          "from_name": "海瑞",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "hairei",
+          "to": "yaowang",
+          "from_name": "海瑞",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "chenhong",
+          "to": "fengbao",
+          "from_name": "陈洪",
+          "to_name": "冯保"
+        },
+        {
+          "from": "chenhong",
+          "to": "lisi_zhen",
+          "from_name": "陈洪",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "chenhong",
+          "to": "yaowang",
+          "from_name": "陈洪",
+          "to_name": "裕王朱载垕"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 1,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 33,
+      "active_count": 4,
+      "added_pairs_vs_prev": [
+        {
+          "from": "fengbao",
+          "to": "hairei",
+          "from_name": "冯保",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "fengbao",
+          "to": "zhao_zhengji",
+          "from_name": "冯保",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "hairei",
+          "to": "zhao_zhengji",
+          "from_name": "海瑞",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "chenhong",
+          "to": "fengbao",
+          "from_name": "陈洪",
+          "to_name": "冯保"
+        },
+        {
+          "from": "chenhong",
+          "to": "zhao_zhengji",
+          "from_name": "陈洪",
+          "to_name": "赵贞吉"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "lufang",
+          "to": "xujie",
+          "from_name": "吕芳",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "jiajing",
+          "to": "xujie",
+          "from_name": "嘉靖",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "hairei",
+          "to": "lufang",
+          "from_name": "海瑞",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "hairei",
+          "to": "jiajing",
+          "from_name": "海瑞",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "hairei",
+          "to": "xujie",
+          "from_name": "海瑞",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "chenhong",
+          "to": "lufang",
+          "from_name": "陈洪",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "chenhong",
+          "to": "jiajing",
+          "from_name": "陈洪",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "chenhong",
+          "to": "xujie",
+          "from_name": "陈洪",
+          "to_name": "徐阶"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 6,
+        "existing_edges_within_chapter": 1,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 34,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "jiajing",
+          "to": "liji",
+          "from_name": "嘉靖",
+          "to_name": "李妃"
+        },
+        {
+          "from": "jiajing",
+          "to": "lisi_zhen",
+          "from_name": "嘉靖",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "jiajing",
+          "to": "yaowang",
+          "from_name": "嘉靖",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "liji",
+          "to": "lisi_zhen",
+          "from_name": "李妃",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "liji",
+          "to": "yaowang",
+          "from_name": "李妃",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "lisi_zhen",
+          "to": "yaowang",
+          "from_name": "李时珍",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "hairei",
+          "to": "jiajing",
+          "from_name": "海瑞",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "hairei",
+          "to": "liji",
+          "from_name": "海瑞",
+          "to_name": "李妃"
+        },
+        {
+          "from": "hairei",
+          "to": "lisi_zhen",
+          "from_name": "海瑞",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "hairei",
+          "to": "yaowang",
+          "from_name": "海瑞",
+          "to_name": "裕王朱载垕"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "fengbao",
+          "to": "hairei",
+          "from_name": "冯保",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "fengbao",
+          "to": "zhao_zhengji",
+          "from_name": "冯保",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "hairei",
+          "to": "zhao_zhengji",
+          "from_name": "海瑞",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "chenhong",
+          "to": "fengbao",
+          "from_name": "陈洪",
+          "to_name": "冯保"
+        },
+        {
+          "from": "chenhong",
+          "to": "hairei",
+          "from_name": "陈洪",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "chenhong",
+          "to": "zhao_zhengji",
+          "from_name": "陈洪",
+          "to_name": "赵贞吉"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 35,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "zhang_juzheng",
+          "to": "zhao_zhengji",
+          "from_name": "张居正",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "xujie",
+          "to": "zhang_juzheng",
+          "from_name": "徐阶",
+          "to_name": "张居正"
+        },
+        {
+          "from": "xujie",
+          "to": "zhao_zhengji",
+          "from_name": "徐阶",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "hairei",
+          "to": "zhang_juzheng",
+          "from_name": "海瑞",
+          "to_name": "张居正"
+        },
+        {
+          "from": "hairei",
+          "to": "xujie",
+          "from_name": "海瑞",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "hairei",
+          "to": "zhao_zhengji",
+          "from_name": "海瑞",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "chenhong",
+          "to": "zhang_juzheng",
+          "from_name": "陈洪",
+          "to_name": "张居正"
+        },
+        {
+          "from": "chenhong",
+          "to": "xujie",
+          "from_name": "陈洪",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "chenhong",
+          "to": "hairei",
+          "from_name": "陈洪",
+          "to_name": "海瑞"
+        },
+        {
+          "from": "chenhong",
+          "to": "zhao_zhengji",
+          "from_name": "陈洪",
+          "to_name": "赵贞吉"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "jiajing",
+          "to": "liji",
+          "from_name": "嘉靖",
+          "to_name": "李妃"
+        },
+        {
+          "from": "jiajing",
+          "to": "lisi_zhen",
+          "from_name": "嘉靖",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "jiajing",
+          "to": "yaowang",
+          "from_name": "嘉靖",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "liji",
+          "to": "lisi_zhen",
+          "from_name": "李妃",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "liji",
+          "to": "yaowang",
+          "from_name": "李妃",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "lisi_zhen",
+          "to": "yaowang",
+          "from_name": "李时珍",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "hairei",
+          "to": "jiajing",
+          "from_name": "海瑞",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "hairei",
+          "to": "liji",
+          "from_name": "海瑞",
+          "to_name": "李妃"
+        },
+        {
+          "from": "hairei",
+          "to": "lisi_zhen",
+          "from_name": "海瑞",
+          "to_name": "李时珍"
+        },
+        {
+          "from": "hairei",
+          "to": "yaowang",
+          "from_name": "海瑞",
+          "to_name": "裕王朱载垕"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 0,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 36,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "lufang",
+          "to": "xujie",
+          "from_name": "吕芳",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "jiajing",
+          "to": "xujie",
+          "from_name": "嘉靖",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "hairei",
+          "to": "lufang",
+          "from_name": "海瑞",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "hairei",
+          "to": "jiajing",
+          "from_name": "海瑞",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "chenhong",
+          "to": "lufang",
+          "from_name": "陈洪",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "chenhong",
+          "to": "jiajing",
+          "from_name": "陈洪",
+          "to_name": "嘉靖"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "zhang_juzheng",
+          "to": "zhao_zhengji",
+          "from_name": "张居正",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "xujie",
+          "to": "zhang_juzheng",
+          "from_name": "徐阶",
+          "to_name": "张居正"
+        },
+        {
+          "from": "xujie",
+          "to": "zhao_zhengji",
+          "from_name": "徐阶",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "hairei",
+          "to": "zhang_juzheng",
+          "from_name": "海瑞",
+          "to_name": "张居正"
+        },
+        {
+          "from": "hairei",
+          "to": "zhao_zhengji",
+          "from_name": "海瑞",
+          "to_name": "赵贞吉"
+        },
+        {
+          "from": "chenhong",
+          "to": "zhang_juzheng",
+          "from_name": "陈洪",
+          "to_name": "张居正"
+        },
+        {
+          "from": "chenhong",
+          "to": "zhao_zhengji",
+          "from_name": "陈洪",
+          "to_name": "赵贞吉"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 3,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 37,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "neige",
+          "to": "si_lijian",
+          "from_name": "内阁",
+          "to_name": "司礼监"
+        },
+        {
+          "from": "neige",
+          "to": "xujie",
+          "from_name": "内阁",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "si_lijian",
+          "to": "xujie",
+          "from_name": "司礼监",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "hairei",
+          "to": "neige",
+          "from_name": "海瑞",
+          "to_name": "内阁"
+        },
+        {
+          "from": "hairei",
+          "to": "si_lijian",
+          "from_name": "海瑞",
+          "to_name": "司礼监"
+        },
+        {
+          "from": "chenhong",
+          "to": "neige",
+          "from_name": "陈洪",
+          "to_name": "内阁"
+        },
+        {
+          "from": "chenhong",
+          "to": "si_lijian",
+          "from_name": "陈洪",
+          "to_name": "司礼监"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "lufang",
+          "to": "xujie",
+          "from_name": "吕芳",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "jiajing",
+          "to": "lufang",
+          "from_name": "嘉靖",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "jiajing",
+          "to": "xujie",
+          "from_name": "嘉靖",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "hairei",
+          "to": "lufang",
+          "from_name": "海瑞",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "hairei",
+          "to": "jiajing",
+          "from_name": "海瑞",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "chenhong",
+          "to": "lufang",
+          "from_name": "陈洪",
+          "to_name": "吕芳"
+        },
+        {
+          "from": "chenhong",
+          "to": "jiajing",
+          "from_name": "陈洪",
+          "to_name": "嘉靖"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 3,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 38,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "jiajing",
+          "to": "yuqiang",
+          "from_name": "嘉靖",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "hairei",
+          "to": "yuqiang",
+          "from_name": "海瑞",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "hairei",
+          "to": "jiajing",
+          "from_name": "海瑞",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "hairei",
+          "to": "huang_jin",
+          "from_name": "海瑞",
+          "to_name": "黄锦"
+        },
+        {
+          "from": "chenhong",
+          "to": "yuqiang",
+          "from_name": "陈洪",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "chenhong",
+          "to": "jiajing",
+          "from_name": "陈洪",
+          "to_name": "嘉靖"
+        },
+        {
+          "from": "chenhong",
+          "to": "huang_jin",
+          "from_name": "陈洪",
+          "to_name": "黄锦"
+        },
+        {
+          "from": "huang_jin",
+          "to": "yuqiang",
+          "from_name": "黄锦",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "huang_jin",
+          "to": "jiajing",
+          "from_name": "黄锦",
+          "to_name": "嘉靖"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "neige",
+          "to": "si_lijian",
+          "from_name": "内阁",
+          "to_name": "司礼监"
+        },
+        {
+          "from": "neige",
+          "to": "xujie",
+          "from_name": "内阁",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "si_lijian",
+          "to": "xujie",
+          "from_name": "司礼监",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "hairei",
+          "to": "neige",
+          "from_name": "海瑞",
+          "to_name": "内阁"
+        },
+        {
+          "from": "hairei",
+          "to": "si_lijian",
+          "from_name": "海瑞",
+          "to_name": "司礼监"
+        },
+        {
+          "from": "hairei",
+          "to": "xujie",
+          "from_name": "海瑞",
+          "to_name": "徐阶"
+        },
+        {
+          "from": "chenhong",
+          "to": "neige",
+          "from_name": "陈洪",
+          "to_name": "内阁"
+        },
+        {
+          "from": "chenhong",
+          "to": "si_lijian",
+          "from_name": "陈洪",
+          "to_name": "司礼监"
+        },
+        {
+          "from": "chenhong",
+          "to": "xujie",
+          "from_name": "陈洪",
+          "to_name": "徐阶"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 1,
+        "co_only_textual_pairs": 0
+      }
+    },
+    {
+      "chapter": 39,
+      "active_count": 5,
+      "added_pairs_vs_prev": [
+        {
+          "from": "jiajing",
+          "to": "yaowang",
+          "from_name": "嘉靖",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "hairei",
+          "to": "yaowang",
+          "from_name": "海瑞",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "chenhong",
+          "to": "yaowang",
+          "from_name": "陈洪",
+          "to_name": "裕王朱载垕"
+        },
+        {
+          "from": "huang_jin",
+          "to": "yaowang",
+          "from_name": "黄锦",
+          "to_name": "裕王朱载垕"
+        }
+      ],
+      "dropped_pairs_vs_prev": [
+        {
+          "from": "jiajing",
+          "to": "yuqiang",
+          "from_name": "嘉靖",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "hairei",
+          "to": "yuqiang",
+          "from_name": "海瑞",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "chenhong",
+          "to": "yuqiang",
+          "from_name": "陈洪",
+          "to_name": "周云逸"
+        },
+        {
+          "from": "huang_jin",
+          "to": "yuqiang",
+          "from_name": "黄锦",
+          "to_name": "周云逸"
+        }
+      ],
+      "chapter_internal_relationship_density": {
+        "co_mentioned_pairs": 10,
+        "existing_edges_within_chapter": 6,
+        "co_only_textual_pairs": 0
+      }
+    }
+  ]
+}
