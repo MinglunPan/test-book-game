@@ -1,0 +1,258 @@
+[
+  {
+    "subject": "阿瑟瑞克",
+    "relation": "create",
+    "object": "易魂装置",
+    "strength": "strong",
+    "description": "阿瑟瑞克制造并控制易魂装置与相关死灵装置系统。",
+    "id": "rel-001"
+  },
+  {
+    "subject": "易魂装置",
+    "relation": "located_in",
+    "object": "九神之墓",
+    "strength": "strong",
+    "description": "灵器主仓位于九神之墓深层。",
+    "id": "rel-002"
+  },
+  {
+    "subject": "阿瑟瑞克",
+    "relation": "builds",
+    "object": "九神之墓",
+    "strength": "strong",
+    "description": "九神之墓是其以迷宫与陷阱构建的核心场域。",
+    "id": "rel-003"
+  },
+  {
+    "subject": "死亡诅咒",
+    "relation": "affects",
+    "object": "死而复生者",
+    "strength": "strong",
+    "description": "复生对象在诅咒下逐步腐朽并最终失败。",
+    "id": "rel-004"
+  },
+  {
+    "subject": "辛德拉·席尔瓦因",
+    "relation": "initiates",
+    "object": "《湮灭之墓》",
+    "strength": "strong",
+    "description": "她将角色引向楚尔特并委托调查诅咒来源。",
+    "id": "rel-005"
+  },
+  {
+    "subject": "辛德拉·席尔瓦因",
+    "relation": "allied_with",
+    "object": "竖琴手同盟",
+    "strength": "medium",
+    "description": "她的情报来源包含竖琴手同盟。",
+    "id": "rel-006"
+  },
+  {
+    "subject": "瓦琳朵拉·暗影斗篷",
+    "relation": "serves",
+    "object": "塞扎斯坦",
+    "strength": "strong",
+    "description": "服务于萨扎斯坦的赤袍巫妖。",
+    "id": "rel-007"
+  },
+  {
+    "subject": "拉兹·纳斯",
+    "relation": "allied_with",
+    "object": "蛇人",
+    "strength": "strong",
+    "description": "转化后与蛇人组织形成军事联盟。",
+    "id": "rel-008"
+  },
+  {
+    "subject": "辛德拉·席尔瓦因",
+    "relation": "contacts",
+    "object": "交易亲王",
+    "strength": "medium",
+    "description": "在南扎路港通过贸易亲王体系获取资源。",
+    "id": "rel-009"
+  },
+  {
+    "subject": "亚图斯·辛伯",
+    "relation": "carries",
+    "object": "冬之戒",
+    "strength": "strong",
+    "description": "佩戴冬之戒并利用其保护与反踪能力。",
+    "id": "rel-010"
+  },
+  {
+    "subject": "亚图斯·辛伯",
+    "relation": "ally_of",
+    "object": "龙饵",
+    "strength": "strong",
+    "description": "两人形成长期互助关系。",
+    "id": "rel-011"
+  },
+  {
+    "subject": "南扎路港",
+    "relation": "contains",
+    "object": "贸易亲王",
+    "strength": "strong",
+    "description": "七位贸易亲王统摄主要贸易事务。",
+    "id": "rel-012"
+  },
+  {
+    "subject": "南扎路港",
+    "relation": "contains",
+    "object": "港务区",
+    "strength": "medium",
+    "description": "港口功能是角色首次接入楚尔特的入口。",
+    "id": "rel-013"
+  },
+  {
+    "subject": "奥姆城",
+    "relation": "contains",
+    "object": "禁城",
+    "strength": "strong",
+    "description": "禁城位于奥姆，连接到神殿与古代网络。",
+    "id": "rel-014"
+  },
+  {
+    "subject": "禁城",
+    "relation": "contains",
+    "object": "暗夜巨蛇神殿",
+    "strength": "strong",
+    "description": "两者在章节衔接上为前往神殿的关键入口。",
+    "id": "rel-015"
+  },
+  {
+    "subject": "暗夜巨蛇神殿",
+    "relation": "contains",
+    "object": "拉兹·纳斯",
+    "strength": "strong",
+    "description": "阴谋核心与蛇人政权行动点。",
+    "id": "rel-016"
+  },
+  {
+    "subject": "九神之墓",
+    "relation": "contains",
+    "object": "1层：腐朽大厅",
+    "strength": "strong",
+    "description": "地城第1层入口结构。",
+    "id": "rel-017"
+  },
+  {
+    "subject": "九神之墓",
+    "relation": "contains",
+    "object": "6层：死神摇篮",
+    "strength": "strong",
+    "description": "核心终局层，接近易魂装置与终局触发区。",
+    "id": "rel-018"
+  },
+  {
+    "subject": "九诡神亡魂",
+    "relation": "can_infest",
+    "object": "角色",
+    "strength": "strong",
+    "description": "附体将授予能力并附加缺点。",
+    "id": "rel-019"
+  },
+  {
+    "subject": "附录D",
+    "relation": "defines",
+    "object": "附录B",
+    "strength": "weak",
+    "description": "补充说明主生物与NPC以外规则。",
+    "id": "rel-020"
+  },
+  {
+    "subject": "附录C",
+    "relation": "defines",
+    "object": "随机发现",
+    "strength": "medium",
+    "description": "提供地城探索的发现体系与检定表。",
+    "id": "rel-021"
+  },
+  {
+    "subject": "附录E",
+    "relation": "defines",
+    "object": "玩家书面材料",
+    "strength": "medium",
+    "description": "用于现场给玩家的文本线索。",
+    "id": "rel-022"
+  },
+  {
+    "subject": "附录F",
+    "relation": "defines",
+    "object": "诡神附体机制",
+    "strength": "medium",
+    "description": "九诡神能力、缺点与偏向被集中描述。",
+    "id": "rel-023"
+  },
+  {
+    "subject": "阿瑟瑞克",
+    "relation": "enemy_of",
+    "object": "角色队伍",
+    "strength": "strong",
+    "description": "终局反派核心。",
+    "id": "rel-024"
+  },
+  {
+    "subject": "威瑟斯",
+    "relation": "serves",
+    "object": "阿瑟瑞克",
+    "strength": "strong",
+    "description": "施法者助手。",
+    "id": "rel-025"
+  },
+  {
+    "subject": "瓦琳朵拉·暗影斗篷",
+    "relation": "follows_order_from",
+    "object": "塞扎斯坦",
+    "strength": "strong",
+    "description": "代表红袍法师线向下达成行动。",
+    "id": "rel-026"
+  },
+  {
+    "subject": "辛德拉·席尔瓦因",
+    "relation": "suffers_from",
+    "object": "死亡诅咒",
+    "strength": "strong",
+    "description": "死亡诅咒直接推动其行动动机。",
+    "id": "rel-027"
+  },
+  {
+    "subject": "冬之戒",
+    "relation": "protects",
+    "object": "持有者",
+    "strength": "medium",
+    "description": "阻断部分定位魔法、抵抗极寒与衰老。",
+    "id": "rel-028"
+  },
+  {
+    "subject": "亚图斯·辛伯",
+    "relation": "seeks",
+    "object": "艾丽珊达",
+    "strength": "medium",
+    "description": "其个人动机之一。",
+    "id": "rel-029"
+  },
+  {
+    "subject": "萨迦·纳巴扎",
+    "relation": "located_in",
+    "object": "奥罗伦加城",
+    "strength": "weak",
+    "description": "巡守纳迦的据点关系。",
+    "id": "rel-030"
+  },
+  {
+    "subject": "贝路利安堡",
+    "relation": "commanded_by",
+    "object": "黎娅拉·波提尔",
+    "strength": "strong",
+    "description": "堡垒军事指挥。",
+    "id": "rel-031"
+  },
+  {
+    "subject": "港务长",
+    "relation": "controls",
+    "object": "港务处",
+    "strength": "weak",
+    "description": "南扎路港港务系统联络点，关联贸易与离港流程。",
+    "id": "rel-032"
+  }
+]

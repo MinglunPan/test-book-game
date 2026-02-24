@@ -1,0 +1,2067 @@
+[
+  {
+    "id": "entity-001",
+    "name_zh": "《湮灭之墓》",
+    "name_en": "Tomb of Annihilation",
+    "type": "adventure",
+    "category": "meta",
+    "aliases": [
+      "Tomb of Annihilation"
+    ],
+    "description": "D&D第5版长线冒险：从南扎路港开始进入楚尔特、穿越奥姆并深入九神之墓。",
+    "source": "全文",
+    "tags": []
+  },
+  {
+    "id": "entity-002",
+    "name_zh": "被遗忘国度",
+    "name_en": "Forgotten Realms",
+    "type": "campaign_world",
+    "category": "meta",
+    "aliases": [],
+    "description": "本书默认发生在被遗忘国度的环境。",
+    "source": "简介",
+    "tags": []
+  },
+  {
+    "id": "entity-003",
+    "name_zh": "费伦大陆",
+    "name_en": "Faerûn",
+    "type": "region",
+    "category": "meta",
+    "aliases": [],
+    "description": "被遗忘国度中的主要大陆，楚尔特半岛所在。",
+    "source": "简介",
+    "tags": []
+  },
+  {
+    "id": "entity-004",
+    "name_zh": "楚尔特",
+    "name_en": "Chult",
+    "type": "region",
+    "category": "geography",
+    "aliases": [],
+    "description": "热带半岛，主要环境为丛林、火山、高原与海岸。",
+    "source": "简介",
+    "tags": []
+  },
+  {
+    "id": "entity-005",
+    "name_zh": "南扎路港",
+    "name_en": "Port Nyanzaru",
+    "type": "location",
+    "category": "geography",
+    "aliases": [],
+    "description": "楚尔特南部海湾的主要港口与任务起始城市。",
+    "source": "目录/第1章",
+    "tags": []
+  },
+  {
+    "id": "entity-006",
+    "name_zh": "奥姆城",
+    "name_en": "Omu",
+    "type": "city",
+    "category": "geography",
+    "aliases": [],
+    "description": "楚尔特古城废墟，内含禁城生物与陵墓入口线索。",
+    "source": "第3章",
+    "tags": []
+  },
+  {
+    "id": "entity-007",
+    "name_zh": "禁城",
+    "name_en": "Forbidden City",
+    "type": "location",
+    "category": "dungeon",
+    "aliases": [],
+    "description": "奥姆中一处危险遗址，包含奥尔威克斯相关势力与地理线索。",
+    "source": "第3章",
+    "tags": []
+  },
+  {
+    "id": "entity-008",
+    "name_zh": "暗夜巨蛇神殿",
+    "name_en": "Fane of the Night Serpent",
+    "type": "dungeon",
+    "category": "dungeon",
+    "aliases": [],
+    "description": "第4章核心场景，蛇人谋略的核心舞台。",
+    "source": "第4章",
+    "tags": []
+  },
+  {
+    "id": "entity-009",
+    "name_zh": "九神之墓",
+    "name_en": "Tomb of the Nine Gods",
+    "type": "dungeon",
+    "category": "dungeon",
+    "aliases": [],
+    "description": "主线最终地点，分6层结构，并与易魂装置、萎缩者相关。",
+    "source": "第5章",
+    "tags": []
+  },
+  {
+    "id": "entity-010",
+    "name_zh": "诡神之墓",
+    "name_en": "Tomb of the Nine Gods",
+    "type": "alias_group",
+    "category": "alias",
+    "aliases": [
+      "九神之墓"
+    ],
+    "description": "与九神相关的术语映射。",
+    "source": "第5章",
+    "tags": []
+  },
+  {
+    "id": "entity-011",
+    "name_zh": "1层：腐朽大厅",
+    "name_en": "Rotten Halls",
+    "type": "location",
+    "category": "dungeon",
+    "aliases": [],
+    "description": "九神之墓第一层主区。",
+    "source": "第5章",
+    "tags": []
+  },
+  {
+    "id": "entity-012",
+    "name_zh": "2层：欺诈地牢",
+    "name_en": "Dungeon of Deception",
+    "type": "location",
+    "category": "dungeon",
+    "aliases": [],
+    "description": "九神之墓第二层主区。",
+    "source": "第5章",
+    "tags": []
+  },
+  {
+    "id": "entity-013",
+    "name_zh": "3层：映像宝库",
+    "name_en": "Vault of Reflection",
+    "type": "location",
+    "category": "dungeon",
+    "aliases": [],
+    "description": "九神之墓第三层主区。",
+    "source": "第5章",
+    "tags": []
+  },
+  {
+    "id": "entity-014",
+    "name_zh": "4层：恐怖之厅",
+    "name_en": "Chambers of Horror",
+    "type": "location",
+    "category": "dungeon",
+    "aliases": [],
+    "description": "九神之墓第四层主区。",
+    "source": "第5章",
+    "tags": []
+  },
+  {
+    "id": "entity-015",
+    "name_zh": "5层：憎恶齿轮",
+    "name_en": "Gears of Hate",
+    "type": "location",
+    "category": "dungeon",
+    "aliases": [],
+    "description": "九神之墓第五层主区。",
+    "source": "第5章",
+    "tags": []
+  },
+  {
+    "id": "entity-016",
+    "name_zh": "6层：死神摇篮",
+    "name_en": "Cradle of the Death God",
+    "type": "location",
+    "category": "dungeon",
+    "aliases": [],
+    "description": "九神之墓第六层核心。",
+    "source": "第5章",
+    "tags": []
+  },
+  {
+    "id": "entity-017",
+    "name_zh": "归档",
+    "name_en": "Archives",
+    "type": "section",
+    "category": "procedure",
+    "aliases": [],
+    "description": "冒险文本末端的附录系统。",
+    "source": "目录",
+    "tags": []
+  },
+  {
+    "id": "entity-018",
+    "name_zh": "附录A：角色背景",
+    "name_en": "Character Backgrounds",
+    "type": "appendix",
+    "category": "resource",
+    "aliases": [
+      "附录A"
+    ],
+    "description": "提供补充角色背景线索。",
+    "source": "目录",
+    "tags": []
+  },
+  {
+    "id": "entity-019",
+    "name_zh": "附录B：随机遭遇",
+    "name_en": "Random Encounters",
+    "type": "appendix",
+    "category": "resource",
+    "aliases": [
+      "附录B"
+    ],
+    "description": "各区域随机遭遇表与机制。",
+    "source": "目录",
+    "tags": []
+  },
+  {
+    "id": "entity-020",
+    "name_zh": "附录C：探索发现",
+    "name_en": "Discoveries",
+    "type": "appendix",
+    "category": "resource",
+    "aliases": [
+      "附录C"
+    ],
+    "description": "包含宝藏、宝箱、道具和随机发现内容。",
+    "source": "目录",
+    "tags": []
+  },
+  {
+    "id": "entity-021",
+    "name_zh": "附录D：怪物和非玩家角色",
+    "name_en": "Monsters and NPCs",
+    "type": "appendix",
+    "category": "resource",
+    "aliases": [
+      "附录D"
+    ],
+    "description": "新增怪物与关键NPC简表。",
+    "source": "目录",
+    "tags": []
+  },
+  {
+    "id": "entity-022",
+    "name_zh": "附录E：玩家书面材料",
+    "name_en": "Player Handouts",
+    "type": "appendix",
+    "category": "resource",
+    "aliases": [
+      "附录E"
+    ],
+    "description": "二十余张书面材料与传单类文本。",
+    "source": "目录",
+    "tags": []
+  },
+  {
+    "id": "entity-023",
+    "name_zh": "附录F：奥姆城诡神",
+    "name_en": "Trickster Gods of Omu",
+    "type": "appendix",
+    "category": "resource",
+    "aliases": [
+      "附录F"
+    ],
+    "description": "奥姆诡神资料与附体能力规则。",
+    "source": "目录",
+    "tags": []
+  },
+  {
+    "id": "entity-024",
+    "name_zh": "死亡诅咒",
+    "name_en": "Death Curse",
+    "type": "phenomenon",
+    "category": "theme",
+    "aliases": [],
+    "description": "影响所有死而复生者：灵魂无法返回、尸体快速腐朽。",
+    "source": "简介",
+    "tags": []
+  },
+  {
+    "id": "entity-025",
+    "name_zh": "易魂装置",
+    "name_en": "Soulmonger",
+    "type": "artifact",
+    "category": "artifact",
+    "aliases": [],
+    "description": "核心死灵装置，困住灵魂并是死亡诅咒关键来源。",
+    "source": "故事概述/附录D",
+    "tags": []
+  },
+  {
+    "id": "entity-026",
+    "name_zh": "命匣",
+    "name_en": "Soulmonger Reliquary",
+    "type": "object",
+    "category": "artifact",
+    "aliases": [],
+    "description": "承载易魂装置核心的容器或宿主结构。",
+    "source": "附录D",
+    "tags": []
+  },
+  {
+    "id": "entity-027",
+    "name_zh": "湮灭法球",
+    "name_en": "Sphere of Annihilation",
+    "type": "artifact",
+    "category": "artifact",
+    "aliases": [],
+    "description": "高风险空间抹除物，能移除于易魂装置控制下。",
+    "source": "附录D",
+    "tags": []
+  },
+  {
+    "id": "entity-028",
+    "name_zh": "秋之戒",
+    "name_en": "Ring of Winter",
+    "type": "artifact",
+    "category": "artifact",
+    "aliases": [],
+    "description": "使佩戴者年龄停止衰老并阻断多数定位手段。",
+    "source": "主线/亚图斯角色",
+    "tags": []
+  },
+  {
+    "id": "entity-029",
+    "name_zh": "死亡灵气",
+    "name_en": "Deathly Aura",
+    "type": "condition",
+    "category": "effect",
+    "aliases": [],
+    "description": "与死亡诅咒与灵魂流失相关的环境效应表现。",
+    "source": "故事概述",
+    "tags": []
+  },
+  {
+    "id": "entity-030",
+    "name_zh": "九诡神亡魂",
+    "name_en": "Spirits of the Nine Trickster Gods",
+    "type": "supernatural_entity",
+    "category": "spirit",
+    "aliases": [],
+    "description": "附体并影响角色行为与能力的亡魂实体。",
+    "source": "第5章/附录F",
+    "tags": []
+  },
+  {
+    "id": "entity-031",
+    "name_zh": "安魂法阵",
+    "name_en": "Soul Trap Mechanism",
+    "type": "process",
+    "category": "mechanism",
+    "aliases": [],
+    "description": "未显式列名装置，但文本多处描述灵魂被集中或转移机制。",
+    "source": "故事概述",
+    "tags": []
+  },
+  {
+    "id": "entity-032",
+    "name_zh": "绿鬼",
+    "name_en": "Greenghost",
+    "type": "monster",
+    "category": "monster",
+    "aliases": [],
+    "description": "与普普奶奶相关的楚尔特灵体类表述。",
+    "source": "主要NPC",
+    "tags": []
+  },
+  {
+    "id": "entity-033",
+    "name_zh": "赤红/红袍法师",
+    "name_en": "Red Wizards of Thay",
+    "type": "organization",
+    "category": "faction",
+    "aliases": [],
+    "description": "塞扎斯坦相关势力，瓦琳朵拉与其联系。",
+    "source": "第1-5章概述",
+    "tags": []
+  },
+  {
+    "id": "entity-034",
+    "name_zh": "竖琴手同盟",
+    "name_en": "Harpers",
+    "type": "organization",
+    "category": "faction",
+    "aliases": [],
+    "description": "与辛德拉前期情报交互的知识网络组织。",
+    "source": "第1章相关描述",
+    "tags": []
+  },
+  {
+    "id": "entity-035",
+    "name_zh": "交易亲王",
+    "name_en": "Merchant Princes",
+    "type": "organization",
+    "category": "faction",
+    "aliases": [],
+    "description": "南扎路港七位主要贸易首脑，掌管不同商品线。",
+    "source": "第1章",
+    "tags": []
+  },
+  {
+    "id": "entity-036",
+    "name_zh": "叶特凯社",
+    "name_en": "Ytepka Society",
+    "type": "organization",
+    "category": "faction",
+    "aliases": [],
+    "description": "南扎路港商业协会背景组织。",
+    "source": "第1章/角色文本",
+    "tags": []
+  },
+  {
+    "id": "entity-037",
+    "name_zh": "塞扎斯坦",
+    "name_en": "Szass Tam",
+    "type": "leader",
+    "category": "faction_leader",
+    "aliases": [],
+    "description": "来自符文世界的高级巫妖，派遣瓦琳朵拉阻挠冒险队。",
+    "source": "简介",
+    "tags": []
+  },
+  {
+    "id": "entity-038",
+    "name_zh": "阿瑟瑞克",
+    "name_en": "Acererak",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "大巫妖，易魂装置的创造者",
+    "source": "",
+    "tags": [
+      "反派主脑",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-039",
+    "name_zh": "亚图斯·辛伯",
+    "name_en": "Artus Cimber",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "人类探险家，佩戴冬之戒，主动协助角色寻找奥姆与易魂装置来源",
+    "source": "",
+    "tags": [
+      "位于楚尔特寻求失散爱人",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-040",
+    "name_zh": "阿莎尔",
+    "name_en": "Asharra",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "阿兰寇拉鹰人长老，位于基尔·萨巴隐修地",
+    "source": "",
+    "tags": [
+      "关键NPC",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-041",
+    "name_zh": "婀扎卡·风暴之牙",
+    "name_en": "Azaka Stormfang",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "南扎路港虎人向导",
+    "source": "",
+    "tags": [
+      "向导线索与交易可替代",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-042",
+    "name_zh": "钉包",
+    "name_en": "Bag of Nails",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "奥姆城疯癫斑猫猎人",
+    "source": "",
+    "tags": [
+      "奥姆城线索提供者",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-043",
+    "name_zh": "龙饵",
+    "name_en": "Dragonbait",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "帮助亚图斯的类蜴人圣武士",
+    "source": "",
+    "tags": [
+      "协同战斗与探索者支援",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-044",
+    "name_zh": "德鲁菲",
+    "name_en": "Drufi",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "搜寻冬之戒的霜巨人",
+    "source": "",
+    "tags": [
+      "与亚图斯及角色关系交织",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-045",
+    "name_zh": "艾珂内·阿法",
+    "name_en": "Ekene-Afa",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "贸易亲王，掌握武器、盾牌、独木舟等物资",
+    "source": "",
+    "tags": [
+      "南扎路港贸易亲王",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-046",
+    "name_zh": "依库",
+    "name_en": "Eku",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "经过伪装的羽蛇向导",
+    "source": "",
+    "tags": [
+      "地面引路与交易中介",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-047",
+    "name_zh": "伊洛克·加哈望",
+    "name_en": "Elok Jaharwon",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "海盗船“龙牙”号的野猪人船长",
+    "source": "",
+    "tags": [
+      "海域/航行相关联",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-048",
+    "name_zh": "法鲁尔",
+    "name_en": "Faroul",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "南扎路港人类向导",
+    "source": "",
+    "tags": [
+      "角色外部任务常见向导",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-049",
+    "name_zh": "芬萨札",
+    "name_en": "Fenthaza",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "奥姆城的蛇人魇语者",
+    "source": "",
+    "tags": [
+      "奥姆相关情报与对抗势力",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-050",
+    "name_zh": "酒瓶",
+    "name_en": "Flask of Wine",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "南扎路港斑猫人向导",
+    "source": "",
+    "tags": [
+      "短线向导位",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-051",
+    "name_zh": "冈多洛",
+    "name_en": "Gondolo",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "南扎路港半身人向导",
+    "source": "",
+    "tags": [
+      "短线向导位",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-052",
+    "name_zh": "格拉布斯塔布",
+    "name_en": "Grabstab",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "蚁噬地精部落女王",
+    "source": "",
+    "tags": [
+      "地精部落统治者",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-053",
+    "name_zh": "泽腾贝爷爷",
+    "name_en": "Grandfather Zitembe",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "萨弗拉斯神殿祭司",
+    "source": "",
+    "tags": [
+      "神殿与庇护网络关键角色",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-054",
+    "name_zh": "休·哈金斯顿",
+    "name_en": "Hew Hackinstone",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "南扎路港盾矮人向导",
+    "source": "",
+    "tags": [
+      "角色早期交通与探索帮助者",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-055",
+    "name_zh": "伊方·塔若阿",
+    "name_en": "Ifan Talro'a",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "贸易亲王（野兽交易）",
+    "source": "",
+    "tags": [
+      "南扎路港贸易亲王",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-056",
+    "name_zh": "婕萨敏",
+    "name_en": "Jessamine",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "贸易亲王（植物/毒药/暗杀线）",
+    "source": "",
+    "tags": [
+      "南扎路港贸易亲王",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-057",
+    "name_zh": "乔巴尔",
+    "name_en": "Jobal",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "贸易亲王（向导/雇佣兵）",
+    "source": "",
+    "tags": [
+      "南扎路港贸易亲王",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-058",
+    "name_zh": "克薇欧泽",
+    "name_en": "Kwayothe",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "贸易亲王（水果与驱虫剂线）",
+    "source": "",
+    "tags": [
+      "南扎路港贸易亲王",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-059",
+    "name_zh": "拉斯基拉尔",
+    "name_en": "Laskilar",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "海盗船“蚊蝠”号船长",
+    "source": "",
+    "tags": [
+      "水路线索相关",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-060",
+    "name_zh": "黎娅拉·波提尔",
+    "name_en": "Liara Portyr",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "贝路利安堡指挥官",
+    "source": "",
+    "tags": [
+      "军事/区域过境节点",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-061",
+    "name_zh": "穆沙瑞卜",
+    "name_en": "Musharib",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "南扎路港白矮人向导",
+    "source": "",
+    "tags": [
+      "向导与对话线索",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-062",
+    "name_zh": "姆瓦克丝娜瑞",
+    "name_en": "Mwaxanare",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "楚尔特人类公主，基尔·萨巴隐修地",
+    "source": "",
+    "tags": [
+      "身份与政治线索",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-063",
+    "name_zh": "纳",
+    "name_en": "Na",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "楚尔特人类王子",
+    "source": "",
+    "tags": [
+      "姆瓦克丝娜瑞的家族成员",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-064",
+    "name_zh": "普普奶奶",
+    "name_en": "Nanny Pu'pu",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "居于姆巴拉高原的绿鬼婆",
+    "source": "",
+    "tags": [
+      "地方灵体与本地情报提供点",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-065",
+    "name_zh": "奈尔斯·断骨",
+    "name_en": "Niles Breakbone",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "复仇营地指挥官、臂铠教团成员",
+    "source": "",
+    "tags": [
+      "征战与军队线索",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-066",
+    "name_zh": "鸥尔忒梅",
+    "name_en": "Ortimay",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "侏儒船长（“无耻飞马”号）",
+    "source": "",
+    "tags": [
+      "早期交通线索",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-067",
+    "name_zh": "奥尔威克斯·欧夸玛",
+    "name_en": "Orvex Ocrammas",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "红袍法师抄写员",
+    "source": "",
+    "tags": [
+      "敌对势力背景记录者",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-068",
+    "name_zh": "卡瓦沙",
+    "name_en": "Qawasha",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "贝路利安堡楚尔特人类德鲁伊向导",
+    "source": "",
+    "tags": [
+      "植物与奥姆线路",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-069",
+    "name_zh": "拉兹·纳斯",
+    "name_en": "Ras Nsi",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "蛇人死灵法师，军阀",
+    "source": "",
+    "tags": [
+      "主要敌对线主轴之一",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-070",
+    "name_zh": "河雾",
+    "name_en": "River Mist",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "南扎路港斑猫人向导",
+    "source": "",
+    "tags": [
+      "向导线索",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-071",
+    "name_zh": "萨迦·纳巴扎",
+    "name_en": "Saja N'baza",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "奥罗伦加城巡守纳迦",
+    "source": "",
+    "tags": [
+      "区域护卫与威胁点",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-072",
+    "name_zh": "萨莉达",
+    "name_en": "Salida",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "南扎路港蛇人向导",
+    "source": "",
+    "tags": [
+      "向导线索",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-073",
+    "name_zh": "鲨狗",
+    "name_en": "Shago",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "人类角斗士，贝路利安堡向导",
+    "source": "",
+    "tags": [
+      "战斗与运输线",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-074",
+    "name_zh": "辛德拉·席尔瓦因",
+    "name_en": "Syndra Silvane",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "受到死亡诅咒的人类大法师",
+    "source": "",
+    "tags": [
+      "冒险触发者，后续失踪/受困",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-075",
+    "name_zh": "瓦琳朵拉·暗影斗篷",
+    "name_en": "Valindra Shadowmantle",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "服务萨扎斯坦的塞尔精灵巫妖",
+    "source": "",
+    "tags": [
+      "反派势力前线指挥",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-076",
+    "name_zh": "瓦罗谭普·“瓦罗”·哲达",
+    "name_en": "Volothamp \"Volo\" Geddarm",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "著名探险家，售书巡回",
+    "source": "",
+    "tags": [
+      "商贸与情报节点",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-077",
+    "name_zh": "瓦康嘎·欧塔姆",
+    "name_en": "Wakanga O'tamu",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "贸易亲王（魔法与知识）",
+    "source": "",
+    "tags": [
+      "角色信息与资源枢纽",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-078",
+    "name_zh": "威瑟斯",
+    "name_en": "Withers",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "阿瑟瑞克属下的尸妖施法者",
+    "source": "",
+    "tags": [
+      "反派术士线索",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-079",
+    "name_zh": "臧妲拉",
+    "name_en": "Xandala",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "寻找冬之戒的半精灵术士",
+    "source": "",
+    "tags": [
+      "对抗拉兹·纳斯势力相关",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-080",
+    "name_zh": "约伯",
+    "name_en": "Yorb",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "奥姆城格龙蛙人酋长",
+    "source": "",
+    "tags": [
+      "奥姆原生族群关系点",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-081",
+    "name_zh": "扎尔柯蕊",
+    "name_en": "Zalkore",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "南吉落尔花园的美杜莎女王",
+    "source": "",
+    "tags": [
+      "地域怪物势力",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-082",
+    "name_zh": "扎如姆·艾萨亚克",
+    "name_en": "Zaroum Al-Saryak",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "“翡翠之眼”号船长",
+    "source": "",
+    "tags": [
+      "海域对抗节点",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-083",
+    "name_zh": "绛则",
+    "name_en": "Zhanthi",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "贸易亲王（珠宝与铠甲线）",
+    "source": "",
+    "tags": [
+      "南扎路港贸易亲王",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-084",
+    "name_zh": "金达尔",
+    "name_en": "Zindar",
+    "type": "person",
+    "category": "npc",
+    "aliases": [],
+    "description": "南扎路港半金龙港务长",
+    "source": "",
+    "tags": [
+      "港务与登岸流程管理",
+      "主要NPC"
+    ]
+  },
+  {
+    "id": "entity-085",
+    "name_zh": "辛德拉·席尔瓦因的同伴阿瑟瑞克",
+    "name_en": "Acererak’s Opponent",
+    "type": "npc",
+    "category": "person",
+    "aliases": [],
+    "description": "非正式连接名",
+    "source": "简介",
+    "tags": [
+      "关联"
+    ]
+  },
+  {
+    "id": "entity-086",
+    "name_zh": "白矮人",
+    "name_en": "Albino Dwarf",
+    "type": "monster",
+    "category": "生物",
+    "aliases": [],
+    "description": "楚尔特白矮人分支，强调自然与灵魂守护",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-087",
+    "name_zh": "龙虾人",
+    "name_en": "Aldani",
+    "type": "monster",
+    "category": "生物",
+    "aliases": [],
+    "description": "丛林湖泊生物，偏外向，具强大擒抱能力",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-088",
+    "name_zh": "独角兔",
+    "name_en": "Almiraj",
+    "type": "monster",
+    "category": "生物",
+    "aliases": [],
+    "description": "大型兔型生物，前额旋螺形独角，常见驯化对象",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-089",
+    "name_zh": "萎缩者",
+    "name_en": "Atropal",
+    "type": "monster",
+    "category": "生物",
+    "aliases": [],
+    "description": "高级不死生物，可能化身死神状态",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-090",
+    "name_zh": "怯蕴灵",
+    "name_en": "Chwinga",
+    "type": "monster",
+    "category": "生物",
+    "aliases": [],
+    "description": "自然精魂衍生的类人生物",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-091",
+    "name_zh": "魔王鹤",
+    "name_en": "Eblis",
+    "type": "monster",
+    "category": "生物",
+    "aliases": [],
+    "description": "天性凶猛的飞禽类生物",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-092",
+    "name_zh": "飞猴",
+    "name_en": "Flying Monkey",
+    "type": "monster",
+    "category": "生物",
+    "aliases": [],
+    "description": "大型元素类飞行生物",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-093",
+    "name_zh": "幻色蛇",
+    "name_en": "Jaculi",
+    "type": "monster",
+    "category": "生物",
+    "aliases": [],
+    "description": "大型凶猛爬行种族",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-094",
+    "name_zh": "六岐蛇豹",
+    "name_en": "Kamadan",
+    "type": "monster",
+    "category": "生物",
+    "aliases": [],
+    "description": "灵活肉搏种族，具视觉定位优势",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-095",
+    "name_zh": "翼手兽",
+    "name_en": "Pterafolk",
+    "type": "monster",
+    "category": "生物",
+    "aliases": [],
+    "description": "楚尔特常见飞行生物与区域哨戒者",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-096",
+    "name_zh": "苏怪",
+    "name_en": "Su-monster",
+    "type": "monster",
+    "category": "生物",
+    "aliases": [],
+    "description": "奇幻原型生物，具极高攻击性",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-097",
+    "name_zh": "斑猫人诗人",
+    "name_en": "Tabaxi Minstrel",
+    "type": "monster",
+    "category": "生物/社交",
+    "aliases": [],
+    "description": "斑猫人文化中的演艺型NPC",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-098",
+    "name_zh": "三花株",
+    "name_en": "Tri-flower Frond",
+    "type": "monster",
+    "category": "植物/生物",
+    "aliases": [],
+    "description": "危险发现生物群落中的关键植物",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-099",
+    "name_zh": "四臂猩猩僵尸",
+    "name_en": "Girallon Zombie",
+    "type": "monster",
+    "category": "生物",
+    "aliases": [],
+    "description": "强壮不死猩猩型敌对生物",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-100",
+    "name_zh": "佐博怪",
+    "name_en": "Zorbo",
+    "type": "monster",
+    "category": "生物",
+    "aliases": [],
+    "description": "怪异生物，常与水陆环境有关",
+    "source": "",
+    "tags": [
+      "附录D"
+    ]
+  },
+  {
+    "id": "entity-101",
+    "name_zh": "艾金（诡神）",
+    "name_en": "I'jin",
+    "type": "trickster_god",
+    "category": "spirit",
+    "aliases": [],
+    "description": "独角兔诡神分支，偏灵巧与随机行动，对应齐齐神话中的诡神亡魂附体源头。",
+    "source": "",
+    "tags": [
+      "附录F",
+      "alignment:CN"
+    ]
+  },
+  {
+    "id": "entity-102",
+    "name_zh": "库巴赞（诡神）",
+    "name_en": "Kubazan",
+    "type": "trickster_god",
+    "category": "spirit",
+    "aliases": [],
+    "description": "沼喉怪诡神分支，偏力量与冒险冲动，对应齐齐神话中的诡神亡魂附体源头。",
+    "source": "",
+    "tags": [
+      "附录F",
+      "alignment:CG"
+    ]
+  },
+  {
+    "id": "entity-103",
+    "name_zh": "莫阿（诡神）",
+    "name_en": "Moa",
+    "type": "trickster_god",
+    "category": "spirit",
+    "aliases": [],
+    "description": "幻色蛇诡神分支，偏真理与隐形能力，对应齐齐神话中的诡神亡魂附体源头。",
+    "source": "",
+    "tags": [
+      "附录F",
+      "alignment:LG"
+    ]
+  },
+  {
+    "id": "entity-104",
+    "name_zh": "娜浪（诡神）",
+    "name_en": "Nangnang",
+    "type": "trickster_god",
+    "category": "spirit",
+    "aliases": [],
+    "description": "格龙蛙人诡神分支，偏强夺资源与攀爬，对应齐齐神话中的诡神亡魂附体源头。",
+    "source": "",
+    "tags": [
+      "附录F",
+      "alignment:NE"
+    ]
+  },
+  {
+    "id": "entity-105",
+    "name_zh": "奥博娜卡（诡神）",
+    "name_en": "Obo'laka",
+    "type": "trickster_god",
+    "category": "spirit",
+    "aliases": [],
+    "description": "佐博怪诡神分支，偏偏执与魔法同调，对应齐齐神话中的诡神亡魂附体源头。",
+    "source": "",
+    "tags": [
+      "附录F",
+      "alignment:LN"
+    ]
+  },
+  {
+    "id": "entity-106",
+    "name_zh": "帕帕扎图（诡神）",
+    "name_en": "Papazotl",
+    "type": "trickster_god",
+    "category": "spirit",
+    "aliases": [],
+    "description": "魔王鹤诡神分支，偏支配与防御，对应齐齐神话中的诡神亡魂附体源头。",
+    "source": "",
+    "tags": [
+      "附录F",
+      "alignment:LE"
+    ]
+  },
+  {
+    "id": "entity-107",
+    "name_zh": "莎根比（诡神）",
+    "name_en": "Shagambi",
+    "type": "trickster_god",
+    "category": "spirit",
+    "aliases": [],
+    "description": "六岐蛇豹诡神分支，偏秩序打击不义，对应齐齐神话中的诡神亡魂附体源头。",
+    "source": "",
+    "tags": [
+      "附录F",
+      "alignment:NG"
+    ]
+  },
+  {
+    "id": "entity-108",
+    "name_zh": "安珂（诡神）",
+    "name_en": "Unkh",
+    "type": "trickster_god",
+    "category": "spirit",
+    "aliases": [],
+    "description": "连枷蜗牛诡神分支，偏体质强化，对应齐齐神话中的诡神亡魂附体源头。",
+    "source": "",
+    "tags": [
+      "附录F",
+      "alignment:N/A"
+    ]
+  },
+  {
+    "id": "entity-109",
+    "name_zh": "望戈（诡神）",
+    "name_en": "Wongo",
+    "type": "trickster_god",
+    "category": "spirit",
+    "aliases": [],
+    "description": "苏怪诡神分支，偏心灵打击，对应齐齐神话中的诡神亡魂附体源头。",
+    "source": "",
+    "tags": [
+      "附录F",
+      "alignment:CE"
+    ]
+  },
+  {
+    "id": "entity-110",
+    "name_zh": "附录E：楚尔特玩家地图",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号1。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-111",
+    "name_zh": "附录E：婀扎卡·风暴之牙",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号2。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-112",
+    "name_zh": "附录E：依库Eku",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号3。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-113",
+    "name_zh": "附录E：法鲁尔和冈多洛",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号4。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-114",
+    "name_zh": "附录E：休·哈金斯顿",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号5。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-115",
+    "name_zh": "附录E：穆沙瑞卜",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号6。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-116",
+    "name_zh": "附录E：卡瓦沙和库帕鲁艾",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号7。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-117",
+    "name_zh": "附录E：河雾和酒瓶",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号8。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-118",
+    "name_zh": "附录E：萨莉达",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号9。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-119",
+    "name_zh": "附录E：鲨狗",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号10。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-120",
+    "name_zh": "附录E：谜题方块",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号11。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-121",
+    "name_zh": "附录E：奥姆玩家地图",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号12。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-122",
+    "name_zh": "附录E：布里克斯顿勋爵的信",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号13。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-123",
+    "name_zh": "附录E：艾金的拼图地板",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号14。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-124",
+    "name_zh": "附录E：帕帕扎图的谜语",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号15。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-125",
+    "name_zh": "附录E：帕帕扎图的拼图线索",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号16。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-126",
+    "name_zh": "附录E：阿瑟瑞克的第一警示",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号17。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-127",
+    "name_zh": "附录E：阿瑟瑞克的第二警示",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号18。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-128",
+    "name_zh": "附录E：阿瑟瑞克的第三警示",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号19。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-129",
+    "name_zh": "附录E：阿瑟瑞克的第四警示",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号20。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-130",
+    "name_zh": "附录E：戴夫林的日记片段",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号21。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-131",
+    "name_zh": "附录E：威瑟斯的日记片段",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号22。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-132",
+    "name_zh": "附录E：象形符号地板",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号23。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-133",
+    "name_zh": "附录E：控制台",
+    "name_en": null,
+    "type": "handout",
+    "category": "document",
+    "aliases": [],
+    "description": "冒险辅助书面材料，序号24。",
+    "source": "",
+    "tags": [
+      "附录E"
+    ]
+  },
+  {
+    "id": "entity-134",
+    "name_zh": "灵魂提灯",
+    "name_en": "Ghost Lantern",
+    "type": "equipment",
+    "category": "object",
+    "aliases": [],
+    "description": "Ghost Lantern",
+    "source": "",
+    "tags": [
+      "规则/物品"
+    ]
+  },
+  {
+    "id": "entity-135",
+    "name_zh": "冬之戒",
+    "name_en": "Ring of Winter",
+    "type": "equipment",
+    "category": "object",
+    "aliases": [],
+    "description": "Ring of Winter",
+    "source": "",
+    "tags": [
+      "规则/物品"
+    ]
+  },
+  {
+    "id": "entity-136",
+    "name_zh": "法术卷轴",
+    "name_en": "Spell Scroll",
+    "type": "equipment",
+    "category": "object",
+    "aliases": [],
+    "description": "Spell Scrolls",
+    "source": "",
+    "tags": [
+      "规则/物品"
+    ]
+  },
+  {
+    "id": "entity-137",
+    "name_zh": "暴龙竞技场",
+    "name_en": "Dinosaur Racing",
+    "type": "equipment",
+    "category": "object",
+    "aliases": [],
+    "description": "Dinosaur Racing",
+    "source": "",
+    "tags": [
+      "规则/物品"
+    ]
+  },
+  {
+    "id": "entity-138",
+    "name_zh": "楚尔特人",
+    "name_en": "Chultans",
+    "type": "ethnic_group",
+    "category": "group",
+    "aliases": [],
+    "description": "楚尔特地区的人群名称。",
+    "source": "",
+    "tags": [
+      "补充"
+    ]
+  },
+  {
+    "id": "entity-139",
+    "name_zh": "阿兰寇拉鹰人",
+    "name_en": "Aarakocra",
+    "type": "ethnic_group",
+    "category": "group",
+    "aliases": [],
+    "description": "当地外来/原生鹰人后裔",
+    "source": "",
+    "tags": [
+      "补充"
+    ]
+  },
+  {
+    "id": "entity-140",
+    "name_zh": "死而复生者",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-141",
+    "name_zh": "贸易亲王",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-142",
+    "name_zh": "角色队伍",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-143",
+    "name_zh": "港务长",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-144",
+    "name_zh": "奥罗伦加城",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-145",
+    "name_zh": "角色",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-146",
+    "name_zh": "附录C",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-147",
+    "name_zh": "附录B",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-148",
+    "name_zh": "附录D",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-149",
+    "name_zh": "附录F",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-150",
+    "name_zh": "诡神附体机制",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-151",
+    "name_zh": "蛇人",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-152",
+    "name_zh": "艾丽珊达",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-153",
+    "name_zh": "港务处",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-154",
+    "name_zh": "玩家书面材料",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-155",
+    "name_zh": "持有者",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-156",
+    "name_zh": "港务区",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-157",
+    "name_zh": "贝路利安堡",
+    "name_en": null,
+    "type": "concept",
+    "category": "reference",
+    "aliases": [],
+    "description": "",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-158",
+    "name_zh": "附录E",
+    "name_en": null,
+    "type": "appendix",
+    "category": "resource",
+    "aliases": [],
+    "description": "衍生关系映射名称",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  },
+  {
+    "id": "entity-159",
+    "name_zh": "随机发现",
+    "name_en": null,
+    "type": "appendix",
+    "category": "resource",
+    "aliases": [],
+    "description": "衍生关系映射名称",
+    "source": "",
+    "tags": [
+      "auto补齐"
+    ]
+  }
+]
